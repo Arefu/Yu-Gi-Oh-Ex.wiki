@@ -1,4 +1,3 @@
-# 0x14005D120 - Get_NumberOfCardsAllowedInHand(int a1)
 
 ```cpp
 __int64 __fastcall Get_NumberOfCardsAllowedInHand(int a1)
