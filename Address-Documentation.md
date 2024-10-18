@@ -1,0 +1,9 @@
+Most of these are either taken from the Cheat Table that is a part of this repository, or found and documented inside the IDA Database I have of the game, they should be taken lightly and I might misinterpret their use, or meaning.
+
+
+| Address | Name | Description |
+|---|---|---|
+| `0x140D29F1C` | g_isVSyncEnabled | Whether vSync is on or not |
+| `0x140D31E60` | g_hWnd | *Unknown* |
+| `0x14332D420` | g_hDlg | *Unknown* |
+| `0x14332D450` | g_isWindowFullScreen | Is the game/window full-screen |
