@@ -7,3 +7,5 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x140D31E60` | g_hWnd | *Unknown* |
 | `0x14332D420` | g_hDlg | *Unknown* |
 | `0x14332D450` | g_isWindowFullScreen | Is the game/window full-screen |
+| `0x140D2A0D4` | g_iDefaultSwapChainWidth | Set as part of the game window setup |
+| `0x140D2A0D8` | g_iDefaultSwapChianHeight | Set as part of the game window setup |
