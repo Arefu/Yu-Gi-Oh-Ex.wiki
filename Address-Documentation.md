@@ -10,3 +10,5 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x140D2A0D4` | g_iDefaultSwapChainWidth | Set as part of the game window setup |
 | `0x140D2A0D8` | g_iDefaultSwapChianHeight | Set as part of the game window setup |
 | `0x14332A344` | g_iGameLanguageID | Language ID from Game->Properties in Steam |
+| `0x14278EF18` | g_iDuelStuck | *Unknown* |
+
