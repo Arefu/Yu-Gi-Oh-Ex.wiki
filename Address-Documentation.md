@@ -15,4 +15,4 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x14332A348` | g_bUseJpLogo | If >1 the JP Logo will be used instead of US on the opening screen |
 | `0x140C8D1C9` | g_bEngineRules | 1 = 2020 / 0 = 2019 Engine Rules |
 | `0x140C8D370` | g_iStartLifePoints | Determines the solo starting life points |
-| `0x140C8D1EA` | g_bIsTutorialDuel | 1 = Yes / 0 = No |
+| `0x140C8D1EA` | g_bIsTutorialDuel | 1 = Yes / 0 = No will determine if duel is a tutorial |
