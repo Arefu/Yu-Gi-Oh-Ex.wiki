@@ -14,3 +14,4 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x140C91C48` | g_bOnPageFirst | Will show once opening sequence is finished alongside a debug message |
 | `0x14332A348` | g_bUseJpLogo | If >1 the JP Logo will be used instead of US |
 | `0x140C8D1C9` | g_bEngineRules | 1 = 2020 / 0 = 2019 Engine Rules |
+| `0x140C8D370` | g_iStartLifePoints | Determines the solo starting life points |
