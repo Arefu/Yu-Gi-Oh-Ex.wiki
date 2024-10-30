@@ -11,7 +11,8 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x140D2A0D8` | g_iDefaultSwapChianHeight | Set as part of the game window setup |
 | `0x14332A344` | g_iGameLanguageID | Language ID from Game->Properties in Steam |
 | `0x14278EF18` | g_iDuelStuck | *Unknown* |
-| `0x140C91C48` | g_bOnPageFirst | Will show once opening sequence is finished alongside a debug message |
-| `0x14332A348` | g_bUseJpLogo | If >1 the JP Logo will be used instead of US |
+| `0x140C91C48` | g_bOnPageFirst | Will go high once opening sequence is finished alongside a debug message |
+| `0x14332A348` | g_bUseJpLogo | If >1 the JP Logo will be used instead of US on the opening screen |
 | `0x140C8D1C9` | g_bEngineRules | 1 = 2020 / 0 = 2019 Engine Rules |
 | `0x140C8D370` | g_iStartLifePoints | Determines the solo starting life points |
+| `0x` | g_bIsTutorialDuel | 1 = Yes / 0 = No |
