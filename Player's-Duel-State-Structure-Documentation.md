@@ -25,7 +25,7 @@ Position of Card has the following valid values;
 |`PLAYER + 0xC` | 4 Bytes | Number of Cards in Hand | The game does not process values above 24. |
 |`PLAYER + 0x10` | 4 Bytes | Number of Cards in Deck | This value should not go above 120. |
 |`PLAYER + 0x14` | 4 Bytes | Number of Cards in Graveyard | This value should not go above 150. |
-|`PLAYER + 0x18` | 4 Bytes | Number of Cards in Extra Pile | |
+|`PLAYER + 0x18` | 4 Bytes | Number of Cards in Extra Pile | This value should not go above 145. |
 |`PLAYER + 0x1C` | 4 Bytes | Number of Cards in Discard Pile | |
 
 ***
