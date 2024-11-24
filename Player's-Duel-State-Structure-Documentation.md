@@ -110,6 +110,21 @@ Given the nature of this being dynamically sized based on Player's Deck size, th
 |`PLAYER + 0x468` | 2 Bytes | Player's Sixtieth Card | Card ID |
 |`PLAYER + 0x46A` | 2 Bytes | Player's Sixtieth Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 
+
+***
+
+### Player's Extra Cards
+Given the nature of this being dynamically sized based on the Player's Extra Deck size, this series of data should be parsed in accordance with how many cards is in `PLAYER + 0x18`, to a max of 150 cards. The first starts at + `0x55C`, I have demonstrated the 1st, 5th and 10th card accordingly.
+
+| Address | Size| Name | *Notes* | 
+|---	|---	|---	|---	|
+|`PLAYER + 0x55C` | 2 Bytes | First Extra Deck Card | Card ID |
+|`PLAYER + 0x55E` | 2 Bytes | First Extra Deck Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`PLAYER + 0x56C` | 2 Bytes | Fifth Card in Extra Deck | Card ID |
+|`PLAYER + 0x56E` | 2 Bytes | Fifth Card in Extra Deck PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`PLAYER + 0x580` | 2 Bytes | Extra Deck's Tenth Card | Card ID |
+|`PLAYER + 0x582` | 2 Bytes | Extra Deck 's Tenth Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+
 ***
 
 ### Player's Graveyard Cards
