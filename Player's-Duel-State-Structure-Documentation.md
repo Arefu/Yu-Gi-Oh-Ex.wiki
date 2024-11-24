@@ -11,6 +11,7 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 
 * g_Player1 = 0x143497C40 
 
+### Number of Cards in different areas of play.
 | Address | Size| Name | *Notes* | 
 |---	|---	|---	|---	|
 |`0x143497C40 + 0xC` | 4 Bytes | Number of Cards in Hand | The game does not process values above 24. |
@@ -18,6 +19,14 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 |`0x143497C40 + 0x14` | 4 Bytes | Number of Cards in Graveyard | |
 |`0x143497C40 + 0x18` | 4 Bytes | Number of Cards in Extra Pile | |
 |`0x143497C40 + 0x1C` | 4 Bytes | Number of Cards in Discard Pile | |
+
+***
+
+### Player's Monster Zone Cards.
+This does not include Extra Monster Zone Cards.
+
+| Address | Size| Name | *Notes* | 
+|---	|---	|---	|---	|
 |`0x143497C40 + 0x4C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 1 | Assumed to be `0x00` if Card does not exist in slot |
 |`0x143497C40 + 0x4E` | 2 Bytes | Card PIC_Unknown Slot 1 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`0x143497C40 + 0x50` | 2 Bytes | Unknown | Unknown |
@@ -34,5 +43,21 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 |`0x143497C40 + 0x96` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`0x143497C40 + 0x98` | 2 Bytes | Unknown | Unknown |
 |`0x143497C40 + 0x9A` | 2 Bytes | Slot 4 Position | Position on Field - Face Down/Def/Atk/Etc |
-
 |`0x143497C40 + 0xAC` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 5 | Assumed to be `0x00` if Card does not exist in slot |
+|`0x143497C40 + 0xAE` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`0x143497C40 + 0xB0` | 2 Bytes | Unknown | Unknown |
+|`0x143497C40 + 0xB2` | 2 Bytes | Slot 4 Position | Position on Field - Face Down/Def/Atk/Etc |
+
+***
+
+### Player's Deck Cards
+Given the nature of this being dynamically sized based on Player's Deck size, this series of data should be parsed in accordance with how many cards is in `PLAYER + 0x10`, to a max of 120 cards. The first starts at + `0x37C`, I have demonstrated the 1st, 40th and 60th card accordingly.
+
+| Address | Size| Name | *Notes* | 
+|---	|---	|---	|---	|
+|`0x143497C40 + 0x37C` | 2 Bytes | Player's First Card | Card ID |
+|`0x143497C40 + 0x37E` | 2 Bytes | Player's First Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`0x143497C40 + 0x418` | 2 Bytes | Player's Fortieth Card | Card ID |
+|`0x143497C40 + 0x41A` | 2 Bytes | Player's Fortieth Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`0x143497C40 + 0x468` | 2 Bytes | Player's Sixtieth Card | Card ID |
+|`0x143497C40 + 0x46A` | 2 Bytes | Player's Sixtieth Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
