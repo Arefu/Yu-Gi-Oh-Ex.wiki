@@ -9,7 +9,7 @@
     3. [Spell/Trap Zone](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-spelltrap-zone-cards)
     4. [Field Spell](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#player-field-spell-card)
     5. [Player Deck](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-deck-cards)
-    6. [Player Extra Deck](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player%27s-Duel-State-Structure-Documentation/_edit#players-extra-cards)
+    6. [Player Extra Deck](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-extra-cards)
     7. [Player Graveyard](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-graveyard-cards)
 * File Formats
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
