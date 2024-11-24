@@ -16,18 +16,4 @@ File Name - bpack_BattlePack1.bin
 
 We've converted ``62 70 61 63 6B 5F 42 61 74 74 6C 65 50 61 63 6B 31 2E 62 69 6E`` to ASCII, like I said, I include the remaining bytes, but I am unsure if the game reserves these for anything else, so be warned for possible undefined behavior.
 
-There is a 10 byte gap of `0x00` between the Contents and where the File Data starts in the 'archive', when extracting files their size is already been padded to 4 bytes so you do not need to calculate this yourself, when packing however you should pack the file to four bytes, do not alter the original file's size, instead pad it with `0x00` until the size is dividable by 4 with no remainder (mod/%).not make chunks bigger then 40 bytes, names should be trimmed accordingly
-```
-00 00 09 11 00 00 04 18 62 70 61 63 6B 5F 42 61 74 74 6C 65 50 61 63 6B 31 2E 62 69 6E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-```
-
-This is broken down like this
-```
-File Start - 0x911 
-File Size - 0x418
-File Name - bpack_BattlePack1.bin
-```
-
-We've converted ``62 70 61 63 6B 5F 42 61 74 74 6C 65 50 61 63 6B 31 2E 62 69 6E`` to ASCII, like I said, I include the remaining bytes, but I am unsure if the game reserves these for anything else, so be warned for possible undefined behavior.
-
 There is a 10 byte gap of `0x00` between the Contents and where the File Data starts in the 'archive', when extracting files their size is already been padded to 4 bytes so you do not need to calculate this yourself, when packing however you should pack the file to four bytes, do not alter the original file's size, instead pad it with `0x00` until the size is dividable by 4 with no remainder (mod/%).
