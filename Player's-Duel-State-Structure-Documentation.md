@@ -11,6 +11,7 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 
 * g_Player1 = 0x143497C40
 
+
 ### Number of Cards in different areas of play.
 | Address | Size| Name | *Notes* | 
 |---	|---	|---	|---	|
@@ -22,7 +23,7 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 
 ***
 
-### Player's Monster Zone Cards.
+## Player's Monster Zone Cards
 This does not include Extra Monster Zone Cards.
 
 | Address | Size| Name | *Notes* | 
@@ -61,6 +62,8 @@ Given the nature of this being dynamically sized based on Player's Deck size, th
 |`PLAYER + 0x41A` | 2 Bytes | Player's Fortieth Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x468` | 2 Bytes | Player's Sixtieth Card | Card ID |
 |`PLAYER + 0x46A` | 2 Bytes | Player's Sixtieth Card PIC_Unknown | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+
+***
 
 ### Player's Graveyard Cards
 Given the nature of this being dynamically sized based on Player's Graveyard size, this series of data should be parsed in accordance with how many cards is in `PLAYER + 0x14`, to a max of 150 cards. The first starts at + `0x7B4`, I have demonstrated the 1st, 40th and 60th card accordingly.
