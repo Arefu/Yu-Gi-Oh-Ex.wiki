@@ -86,6 +86,18 @@ This includes Pendulum monsters that can be summoned on the 'left' and 'right' o
 
 ***
 
+### Player Field Spell Card
+Since both players can have a spell active at the same time this card isn't unique to both players.
+
+| Address | Size| Name | *Notes* | 
+|---	|---	|---	|---	|
+|`PLAYER + 0x16C` | 2 Bytes | Card ID of the Field Spell in *Player*'s Slot | Card ID (Yugioh-Card Database ID) |
+|`PLAYER + 0x16E` | 2 Bytes | Card PIC_Unknown Slot 1 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`PLAYER + 0x170` | 2 Bytes | Unknown | Unknown |
+|`PLAYER + 0x172` | 2 Bytes | Slot 1 Position | *Position of Card* |
+
+***
+
 ### Player's Deck Cards
 Given the nature of this being dynamically sized based on Player's Deck size, this series of data should be parsed in accordance with how many cards is in `PLAYER + 0x10`, to a max of 120 cards. The first starts at + `0x37C`, I have demonstrated the 1st, 40th and 60th card accordingly.
 
