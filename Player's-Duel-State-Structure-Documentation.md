@@ -35,23 +35,23 @@ This does not include Extra Monster Zone Cards.
 
 | Address | Size| Name | *Notes* | 
 |---	|---	|---	|---	|
-|`PLAYER + 0x4C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 1 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x4C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 1 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x4E` | 2 Bytes | Card PIC_Unknown Slot 1 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x50` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x52` | 2 Bytes | Slot 1 Position | *Position of Card* |
-|`PLAYER + 0x64` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 2 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x64` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 2 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x66` | 2 Bytes | Card PIC_Unknown Slot 2 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x68` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x6A` | 2 Bytes | Slot 2 Position | *Position of Card* |
-|`PLAYER + 0x7C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 3 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x7C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 3 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x7E` | 2 Bytes | Card PIC_Unknown Slot 3 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x80` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x82` | 2 Bytes | Slot 3 Position | *Position of Card* |
-|`PLAYER + 0x94` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 4 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x94` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 4 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x96` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x98` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x9A` | 2 Bytes | Slot 4 Position | *Position of Card* |
-|`PLAYER + 0xAC` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 5 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0xAC` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 5 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0xAE` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0xB0` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0xB2` | 2 Bytes | Slot 4 Position | *Position of Card* |
@@ -63,23 +63,23 @@ This includes Pendulum monsters that can be summoned on the 'left' and 'right' o
 
 | Address | Size| Name | *Notes* | 
 |---	|---	|---	|---	|
-|`PLAYER + 0xF4` | 2 Bytes | Card ID of the Card in *Player*'s Slot 1 | Assumed to be `0x00` if Card does not exist in slot, can also be Pendulum Monster. |
+|`PLAYER + 0xF4` | 2 Bytes | Card ID of the Card in *Player*'s Slot 1 | Card ID (Yugioh-Card Database ID), can also be Pendulum Monster. |
 |`PLAYER + 0xF6` | 2 Bytes | Card PIC_Unknown Slot 1 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0xF8` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0xFA` | 2 Bytes | Slot 1 Position | *Position of Card* |
-|`PLAYER + 0x10C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 2 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x10C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 2 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x10E` | 2 Bytes | Card PIC_Unknown Slot 2 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x110` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x112` | 2 Bytes | Slot 2 Position | *Position of Card* |
-|`PLAYER + 0x124` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 3 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x124` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 3 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x126` | 2 Bytes | Card PIC_Unknown Slot 3 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x128` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x12A` | 2 Bytes | Slot 3 Position | *Position of Card* |
-|`PLAYER + 0x13C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 4 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x13C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 4 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x13E` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x140` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x142` | 2 Bytes | Slot 4 Position | *Position of Card* |
-|`PLAYER + 0x154` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 5 | Assumed to be `0x00` if Card does not exist in slot |
+|`PLAYER + 0x154` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 5 | Card ID (Yugioh-Card Database ID) |
 |`PLAYER + 0x156` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`PLAYER + 0x158` | 2 Bytes | Unknown | Unknown |
 |`PLAYER + 0x15A` | 2 Bytes | Slot 4 Position | *Position of Card* |
