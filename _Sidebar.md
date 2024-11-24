@@ -4,6 +4,12 @@
 
 * [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
 * [Duel State Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation)
+    1. [Number of Cards in X](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#number-of-cards-in-different-areas-of-play)
+    2. [Monster Zone](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-monster-zone-cards)
+    3. [Spell/Trap Zone](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-spelltrap-zone-cards)
+    4. [Field Spell](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#player-field-spell-card)
+    5. [Player Deck](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-deck-cards)
+    6. [Player Graveyard](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-graveyard-cards)
 * File Formats
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
 
