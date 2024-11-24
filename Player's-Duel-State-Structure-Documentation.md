@@ -2,7 +2,7 @@ When you start a Duel with AI (Yet to document verify for MP), the address start
 
 The previous duel's information will stay in memory until you go to start a new duel. Before the Rock Paper Scissors (Janken) mini-game, the game will `memset` the area of memory of anything previously in it. Once the screen fades to white  it will start setting up the new information. If you are yet to enter a duel, or have just launched the game, this area of memory should be assumed to be `NULL`.
 
-* I've not had a chance to try out MP to find out where the Side Deck is located, one should logically presume it resides somewhere in this data.*
+*I've not had a chance to try out MP to find out where the Side Deck is located, one should logically presume it resides somewhere in this data.*
 
 This information here has been implemented and tested using [Yu-Gi-Oh-Ex](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/Dependencies/Yu-Gi-Oh-Ex).
 
