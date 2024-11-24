@@ -9,6 +9,8 @@ This information here has been implemented and tested using [Yu-Gi-Oh-Ex](https:
 *The Addresses are Documented using the current Player's Address As The Base Offset.*.\
 E.G. If you are adapting this to Player 2, do not change the +HEX offset, change the base 0x143497C40 to Player 2's base.
 
+* g_Player1 = 0x143497C40 
+
 | Address | Size| Name | *Notes* | 
 |---	|---	|---	|---	|
 |`0x143497C40 + 0xC` | 4 Bytes | Number of Cards in Hand | The game does not process values above 24. |
@@ -19,11 +21,18 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 |`0x143497C40 + 0x4C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 1 | Assumed to be `0x00` if Card does not exist in slot |
 |`0x143497C40 + 0x4E` | 2 Bytes | Card PIC_Unknown Slot 1 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`0x143497C40 + 0x50` | 2 Bytes | Unknown | Unknown |
-|`0x143497C40 + 0x52`| 2 Bytes | Slot 1 Position | Position on Field - Face Down/Def/Atk/Etc |
+|`0x143497C40 + 0x52` | 2 Bytes | Slot 1 Position | Position on Field - Face Down/Def/Atk/Etc |
 |`0x143497C40 + 0x64` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 2 | Assumed to be `0x00` if Card does not exist in slot |
 |`0x143497C40 + 0x66` | 2 Bytes | Card PIC_Unknown Slot 2 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
 |`0x143497C40 + 0x68` | 2 Bytes | Unknown | Unknown |
-|`0x143497C40 + 0x6A`| 2 Bytes | Slot 2 Position | Position on Field - Face Down/Def/Atk/Etc |
+|`0x143497C40 + 0x6A` | 2 Bytes | Slot 2 Position | Position on Field - Face Down/Def/Atk/Etc |
 |`0x143497C40 + 0x7C` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 3 | Assumed to be `0x00` if Card does not exist in slot |
+|`0x143497C40 + 0x7E` | 2 Bytes | Card PIC_Unknown Slot 3 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`0x143497C40 + 0x80` | 2 Bytes | Unknown | Unknown |
+|`0x143497C40 + 0x82` | 2 Bytes | Slot 3 Position | Position on Field - Face Down/Def/Atk/Etc |
 |`0x143497C40 + 0x94` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 4 | Assumed to be `0x00` if Card does not exist in slot |
+|`0x143497C40 + 0x96` | 2 Bytes | Card PIC_Unknown Slot 4 | Unique value per card, unsure of whole purpose, controls what picture/frame loads. |
+|`0x143497C40 + 0x98` | 2 Bytes | Unknown | Unknown |
+|`0x143497C40 + 0x9A` | 2 Bytes | Slot 4 Position | Position on Field - Face Down/Def/Atk/Etc |
+
 |`0x143497C40 + 0xAC` | 2 Bytes | Card ID of the Monster in *Player*'s Slot 5 | Assumed to be `0x00` if Card does not exist in slot |
