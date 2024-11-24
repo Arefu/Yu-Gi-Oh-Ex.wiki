@@ -12,12 +12,12 @@ E.G. If you are adapting this to Player 2, do not change the +HEX offset, change
 * g_Player1 = 0x143497C40
 
 Position of Card has the following valid values;
-``
+```
 0 = Face Down Attack
 1 = Face Down Defense
 256 = Attack
 257 = Defense
-``
+```
 
 ### Number of Cards in different areas of play.
 | Address | Size| Name | *Notes* | 
