@@ -13,5 +13,6 @@
     7. [Player Graveyard](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-graveyard-cards)
 * File Formats
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
+    * [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
     * [Anims List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Anims-List-%E2%80%90-Documentation)
 
