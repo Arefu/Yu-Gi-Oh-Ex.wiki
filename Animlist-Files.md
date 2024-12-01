@@ -4,7 +4,7 @@ There's not much to these files, however it is important to note, that you seemi
 If I see a way to do so, I'll update this documentation, but for now it's safe to assume you're stuck on the 23 the game gives you.
 
 
-## AnimsList Cropped
+## AnimList Cropped
 
 For this example, I am going to use Thunder Giant's opening screen as an example of how to read the format.
 
@@ -13,7 +13,7 @@ side, 1
 Thunder_Giant0_BG, 0, 0, 0
 ```
 
-Luckily this opening AnimsList only has one element, however the same logic applies to other cards with more elements, such as Red Eyes Black Dragon.\
+Luckily this opening AnimList only has one element, however the same logic applies to other cards with more elements, such as Red Eyes Black Dragon.\
 It can be read like so;
 ``slide, 1`` Tells the game to slide the selected object vertically, the amount is determined by the third column in the numbers.
 ``Thunder_Giant0_BG, 0, 0, 0`` The first part is the asset image to be loaded, followed by XY position on screen (LEFT, TOP), finally the amount the image should 'slide' for.
