@@ -16,5 +16,5 @@
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
     * [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
     * [DFYMOO Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DFYMOO-Files)
-    * [Anims List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Anims-List-%E2%80%90-Documentation)
+    * [Anims List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animslist-Files)
 
