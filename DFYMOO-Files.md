@@ -1,4 +1,4 @@
-These files are similar in nature to the [Animslist](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animslist-Files) files. They allow you to have one large image act as a sprite sheet for multiple smaller images, sort-of reminiscent of GBA days where animation frames used to be part of one big image. \
+These files are similar in nature to the [Animlist](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animlist-Files) files. They allow you to have one large image act as a sprite sheet for multiple smaller images, sort-of reminiscent of GBA days where animation frames used to be part of one big image. \
 [Dfymoo](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/File%20Type%20Libraries/Dfymoo) is my current implementation of Loading/Saving the file format. Since there is not a great deal happening in this format this document will cover what I know and limitations of what the game is able to handle.
 
 The file is split into sections denoted by a `~`, there are a few different 'keys' I will denote below as I work out what their meaning is.
