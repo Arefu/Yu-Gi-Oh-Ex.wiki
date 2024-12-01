@@ -28,4 +28,16 @@ RedEyesBlackDragon_Red Eye.cropped, 0, 105, 30
 
 The Dragon, and its Eyes will follow the same slide motion of 30 up and 30 down, whereas the BG will stay stationary.
 
- 
+ ## AnimList 
+These files exist for some arenas, they add dynamic objects to the field. Their files are laid out the same way above, however they move along the axis without needing the `slide` directive.\
+An example from the `blimp` arena is as follows;
+```ground, 0, 0, 0
+cloud, 85, 47, 50
+cloud, 1398, 159, 10
+cloud, -50, 725, 30
+cloud, 1492, 642, 20
+platform, 0, 0, 0
+```
+
+Inside the directory with this animlist file are the files this references, it is safe to assume the contents are split into columns again.
+`ground` being the filename, then the numbers `0, 0, 0` the first two are assumed to be TOP and LEFT respectively, and then the third is the amount the "object" will move along.
