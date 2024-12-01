@@ -10,6 +10,7 @@ These plugins **should not** hook the DirectX present function if working alongs
 
 They will also need to ensure that they Export a Function at [ordinal one](https://github.com/microsoft/detours/wiki/DetourCreateProcessWithDlls#remarks). If this function not exported the Game will not load.
 
+These DLLs are also loaded and thus executed before any of the game has loaded, so if you are wanting to hook calls that happen inside the game early you will want to use this approach.
 
 ## Yu-Gi-Oh-GUI Plugins
 
@@ -26,6 +27,8 @@ The DLL should export ProcessWindow, this function is called inside the hooked P
 3. ProcessDetours
 This function is only called when the "Load Plugins" button is clicked inside the "Yu-Gi-Oh-GUI" window. Your DLL should export and implement all Detours within this function.
 
+
+These DLLs are loaded once the user clicks "Load Plugins", there will be an option to allow automatically loading plugins at a later date, this however, will still mean these plugins will at the earliest be loaded upon the hooking and implementation of the Yu-Gi-Oh-GUI hooked Present function.
 
 ***
 
