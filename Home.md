@@ -1,1 +1,1 @@
-Welcome to the Yu-Gi-Oh-Ex wiki!
+Welcome to Wolf2 Electric Boogaloo, this repo is my attempt at recreating my previous Wolf tools but a bit more in-depth and comprehensive as the second game includes all DLC and all round has more benefits. 
