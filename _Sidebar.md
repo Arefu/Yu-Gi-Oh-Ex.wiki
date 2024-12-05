@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
 * Functions
     * [InitializeRandomSeed](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/0x140877120-Set-Random-Seed)
 * Making My Own Stuff
