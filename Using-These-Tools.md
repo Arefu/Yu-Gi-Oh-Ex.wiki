@@ -1,0 +1,6 @@
+It might at first seem daunting to think you can mod the game, however I've tried to make my programs easier to use this time around, instead of nonsensical names I've opted to put all the program functionality in separate DLLs and essentially write my own event driven Form (WolfX) to integrate all of them.
+
+Once Card Effects and Custom Card related information is documented and worked out how to do at a Detours level these tools will serve as a foundation for editing custom content that will be loaded/injected adjacently to the base game, more information on this will be provided as it is reverse engineered.
+
+***
+ [Pre-compiled](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/x64) builds are now available as part of the repo, you will need to have the latest [VC++ Redistribs](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) installed and the latest [.NET](https://dotnet.microsoft.com/en-us/). Please also ensure that you run the Yu-Gi-Oh_Launcher as Administrator as it may need the privileges to setup the Detours within the game.
