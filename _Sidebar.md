@@ -1,5 +1,6 @@
 * [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
 * [How to Use these Tools](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools)
+* [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
 * Functions
     * [InitializeRandomSeed](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/0x140877120-Set-Random-Seed)
 * Making My Own Stuff
