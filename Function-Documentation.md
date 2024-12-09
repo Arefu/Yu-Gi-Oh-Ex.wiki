@@ -4,3 +4,7 @@ These are the entry point for a function that I am certain of the purpose for, m
 | Address | Name | Description |
 |---|---|---|
 `0x1407F93E0`| GAME::Store::TakeCurrencyFromPlayer | a1 = The location of the struct containing the current Wallet / a2 = The amount to deduct by.
+
+| Address | Name | Description |
+|---|---|---|
+`0x14005FD90` | _Not Named_ | Set's up the SP duel, checks to see if some values are set (Halves LP and limits Max number of cards)|
