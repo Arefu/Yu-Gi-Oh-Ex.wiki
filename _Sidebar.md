@@ -1,12 +1,11 @@
 * [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
 * [How to Use these Tools](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools)
 * [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
-* Functions
-    * [InitializeRandomSeed](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/0x140877120-Set-Random-Seed)
+* [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
 * Making My Own Stuff
     * [YGO_Loader vs YGO-GUI Plugins](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh%E2%80%90GUI-Plugins-vs-Yu%E2%80%90Gi%E2%80%90Oh_Loader-Plugins-%E2%80%90-What-Do-They-Do)
 * [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
-* [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
+
 * [Duel State Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation)
     1. [Number of Cards in X](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#number-of-cards-in-different-areas-of-play)
     2. [Monster Zone](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation#players-monster-zone-cards)
