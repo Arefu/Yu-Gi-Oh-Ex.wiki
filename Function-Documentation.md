@@ -8,3 +8,11 @@ These are the entry point for a function that I am certain of the purpose for, m
 | Address | Name | Description |
 |---|---|---|
 `0x14005FD90` | _Not Named_ | Set's up the SP duel, checks to see if some values are set (Halves LP and limits Max number of cards)|
+
+
+## Duel Setup Functions
+The functions in this table in someway relate to setting up a duel. E.G. Setup Field, Set Duel Timer... Etc.
+
+| Address | Name | Description
+|---|---|---|
+|`0x140769750`| YGO::DuelSetup:::Setup_DuelTimer | Set's the Duel Timer Timeout (_MP Only_).|
