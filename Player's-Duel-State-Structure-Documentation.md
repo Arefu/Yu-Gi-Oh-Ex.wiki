@@ -98,6 +98,19 @@ Since both players can have a spell active at the same time this card isn't uniq
 
 ***
 
+## Player Hand Cards
+The game doesn't process above 24 it seems, so you should remember that when implementing it yourself. Here is an example of the First, Fifth, and Tenth.
+| Address | Size| Name | *Notes* | 
+|---	|---	|---	|---	|
+| `PLAYER + 0x19C` | 2 Bytes | CardID | The Card ID for the Card |
+| `PLAYER + 0x19E` | 2 Bytes UNK | Something to do with Card properties |
+| `PLAYER + 0x1AC` | 2 Bytes | CardID | The Card ID for the Card |
+| `PLAYER + 0x1AE` | 2 Bytes UNK | Something to do with Card properties |
+| `PLAYER + 0x1C0` | 2 Bytes | CardID | The Card ID for the Card |
+| `PLAYER + 0x1C2` | 2 Bytes UNK | Something to do with Card properties |
+
+***
+
 ### Player's Deck Cards
 Given the nature of this being dynamically sized based on Player's Deck size, this series of data should be parsed in accordance with how many cards is in `PLAYER + 0x10`, to a max of 120 cards. The first starts at + `0x37C`, I have demonstrated the 1st, 40th and 60th card accordingly.
 
