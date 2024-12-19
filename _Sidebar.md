@@ -1,5 +1,5 @@
 * [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
-* [How to Use these Tools](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools)
+* [How to Use WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide)
     1. [Extracting the Game](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---extracting-the-game)
     2. [Viewing Card Information](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---opening--previewing-cards)
     3. [Managing ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---managing-zib-files)
