@@ -2,14 +2,18 @@ Some tools may expect things in certain places, this isn't a how to use them, mo
 
 Due to the haphazard nature of my development style to say the least I have decided to not bother with a default config maker in any program, instead I will try to jot the ones down here that are noteworthy that might cause annoyance to some users if shipped by default.
 
+You you should have the `Config.ini` file where the game is installed. E.G. `C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh! Legacy of the Duelist Link Evolution`.
+
+The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu-Gi-Oh-GUI].
+
 | Name | Values | Description | _Plugin_
 |---|---|---|---|
-|PluginsPath| String | This should be where the WolfX tools are being executed from if edited manually, Yu-Gi-Oh_Launcher _should_ set this | Yu-Gi-Oh-GUI |
+|PluginsPath| String | This should be where the WolfX tools are being executed from, Yu-Gi-Oh_Launcher _should_ set this | Yu-Gi-Oh-GUI |
 |AutoLoadPlugins| BOOL | If you want Yu-Gi-Oh-GUI to automatically load plugins | Yu-Gi-Oh-GUI |
 |Speed | INT | Desired Speed Hacks default Speed | Yu-Gi-Oh-SpeedHacks |
+|NoAnimations | INT | Disable Duel Phase Animations | Yu-Gi-Oh-SpeedHacks |
 |FreeStore| BOOL | Disables Charging for Card Shop | Yu-Gi-Oh-PatchMeOut |
 |NoBan| BOOL | Disables PDLimits | Yu-Gi-Oh-PatchMeOut |
 |AutoPause| BOOL | Stops the game pausing on loss of focus | Yu-Gi-Oh-PatchMeOut |
 |UseJP| BOOL | Forces the JP Logo on title screen (does not set font) disabled by default. | Yu-Gi-Oh-PatchMeOut |
 
-If you're wanting to set these yourself, the configuration should reside next to the game.
