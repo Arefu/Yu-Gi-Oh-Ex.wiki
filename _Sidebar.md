@@ -3,6 +3,8 @@
     1. [Extracting the Game](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---extracting-the-game)
     2. [Viewing Card Information](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---opening--previewing-cards)
     3. [Managing ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---managing-zib-files)
+    4. [DFYMOO Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---dfymoo-files)
+    5. [Strings/BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Using-These-Tools#wolfx---bnd--string-files)
 * [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
 * [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
 * Making My Own Stuff
