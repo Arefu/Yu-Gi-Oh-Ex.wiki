@@ -30,3 +30,17 @@ The game uses ZIB files as a way of flat packing a bunch of files as a sub-archi
 
 https://github.com/user-attachments/assets/0d457c99-83e7-472b-b5ed-35701c3a7220
 
+# WolfX - Dfymoo Files
+
+These files are to aid the game in splitting up one large PNG into numerous smaller ones sort of like how a sprite-sheet of yesteryear would have worked. This editor isn't super easy to use, but it is simple. You open the DFYMOO and once opened in the original window you will have the DFYMOO Pos and Size, adjust these values to wrap the pink box around the object you want chopped out for the name you selected. The majority of DFYMOO files are in the `YGO_2020\pdui` folder, but there are a few scattered in subfolders they should be treated all the same.
+
+https://github.com/user-attachments/assets/1ae24031-3afe-440c-98ee-15838eea6e63
+
+
+# WolfX - BND / String Files 
+
+This area of the program again is currently not complete, it is supposed to handle credits and save files back, my testing shows me that should work, but don't expect credit parsing to work right away. You can find all the normal BND files in `YGO_2020\strings`. 
+
+https://github.com/user-attachments/assets/1d08cd09-def5-455f-994b-ca813fa4bcf7
+
+
