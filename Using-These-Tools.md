@@ -16,3 +16,11 @@ Open WolfX, then from the banner at the top of the screen click Tools -> Extract
 
 https://github.com/user-attachments/assets/c994666c-7c4c-4ce5-8721-b6c06971b8e0
 
+# WolfX - Opening / Previewing Cards
+
+This feature is still considered under development and is currently only read-only.
+
+Click on Open Cards from the Options menu when you are on the Card Manager tab, then open the Card_INDX_*.bin, where * is your chosen Language. (It can be chosen in the Tools menu) The default location is `YGO_2020\bin\CARD_Indx_*.bin"`, you will be then prompted to open the image bust file, as this program hasn't yet had support for loading the uncensored card art you will need to choose `2020.full.illust_j.jpg.zib` not `2020.full.illust_a.jpg.zib`, the default location is `YGO_2020\2020.full.illust_j.jpg.zib`.
+
+https://github.com/user-attachments/assets/ea184a88-5ae1-4f76-abb8-3193a8ac9b42
+
