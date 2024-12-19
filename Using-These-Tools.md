@@ -24,3 +24,9 @@ Click on Open Cards from the Options menu when you are on the Card Manager tab, 
 
 https://github.com/user-attachments/assets/ea184a88-5ae1-4f76-abb8-3193a8ac9b42
 
+# WolfX - Managing ZIB Files
+
+The game uses ZIB files as a way of flat packing a bunch of files as a sub-archive of the massive DAT file. If you use the Archive Manager tab in WolfX you are able to view/extract/pack content back into the archive for the game to use, I highly suggest not using picture previews to load the large zib with all card art, your computer will suffer. If you click on "Open" you will be prompted to open a ZIB. Choose your desired one. The default location for all the game uses is in the base of `YGO_2020`.
+
+https://github.com/user-attachments/assets/0d457c99-83e7-472b-b5ed-35701c3a7220
+
