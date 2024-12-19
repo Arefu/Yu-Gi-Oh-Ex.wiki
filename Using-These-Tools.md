@@ -4,3 +4,15 @@ Once Card Effects and Custom Card related information is documented and worked o
 
 ***
  [Pre-compiled](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/x64) builds are now available as part of the repo, you will need to have the latest [VC++ Redistribs](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) installed and the latest [.NET](https://dotnet.microsoft.com/en-us/). Please also ensure that you run the Yu-Gi-Oh_Launcher as Administrator as it may need the privileges to setup the Detours within the game.
+
+***
+
+# WolfX - Extracting the game
+
+This is the first step to get access to all files referenced in this document, you will want to use WolfX as a front-end to extract the game context.
+You're welcome to use Yami-Yugi directly from the command line, but if you're reading this chances are you're not up to speed on doing that just yet.
+
+Open WolfX, then from the banner at the top of the screen click Tools -> Extract Game (Or press CTRL+E.), then navigate to where you've installed the game, choose the ***YGO_2020.dat***. You can find the extracted content in the directory you ran WolfX from.
+
+https://github.com/user-attachments/assets/c994666c-7c4c-4ce5-8721-b6c06971b8e0
+
