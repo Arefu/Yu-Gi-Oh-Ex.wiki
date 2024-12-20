@@ -1,0 +1,1 @@
+There appears to be a sort of "effect builder" that goes through an assortment of lists and conditional checks to ensure that effects are able to resolve, information is currently in the early stages of understanding and documenting, expect issues and inconsistencies of understanding.
