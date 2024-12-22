@@ -9,7 +9,7 @@ struct YGO::Cards::XYZSummonRequirements
 };
 ```
 
-You can see the [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards)and [YGO::Cards::CardEffectRestrictions](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-YGO::Cards::CardEffectRestrictions) data types here, I would suggest not taking Cards as the full list in the game, I will be updating that internally until I've traversed the whole game, so ensure you keep going back to it if you wonder what a specific card is.
+You can see the [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards) and [YGO::Cards::CardEffectRestrictions](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-YGO::Cards::CardEffectRestrictions) data types here, I would suggest not taking Cards as the full list in the game, I will be updating that internally until I've traversed the whole game, so ensure you keep going back to it if you wonder what a specific card is.
 
 <details>
   <summary>XYZ Summon List</summary>
