@@ -16,3 +16,4 @@ It should be assumed if additional cards want to use this effect they will need 
 | `0x140ACD7D0` | 32 | YGO::Effects::CannotBeDestroyedByEffect |
 | `0x140ACEF20` | 138 | YGO::Effects::OnEquipMonsterGainAtkOrDef |
 | `0x140ACF260` | 12 | YGO::Effects::MonsterThatActsAsEquipToGainAtkOrDef |
+| `0x140ACF2E0` | 220 | [YGO::Effects::XYZSummonRequirements](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/XYZ-Summon-List) |
