@@ -1,1 +1,13 @@
 There appears to be a sort of "effect builder" that goes through an assortment of lists and conditional checks to ensure that effects are able to resolve, information is currently in the early stages of understanding and documenting, expect issues and inconsistencies of understanding.
+
+I would like to also thank "Very Sleepy Anna" on Discord for the massive amount of work they put into this stuff using HxD. It has helped my understanding beyond words even if they won't accept proper credit I am still putting them here as a thank you for the help.
+
+***
+
+This table is a basic layout of "lists" and "maps" of various effects, it is how the game seemingly bundles card effects together to ensure certain things happen on certain in game events, like can only activate during draw phase etc. All sizes are sourced from IDA+1, and names may change.
+
+It should be assumed if additional cards want to use this effect they will need to be either a part of this list, or do a similar check to what the game does to expect the same behavior.
+
+| **Start **| **Size **| **Name **|
+|---|---|---|
+| `0x140ACD778` | 22 | YGO::Effects::CardsThatPreventChangeOfBattlePosition |
