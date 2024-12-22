@@ -27,5 +27,4 @@
     * [AnimList](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animlist-Files)
     * [BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/BND-Files-(UI-Strings))
 * [Card Effects](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
-    * [Spell Token Removal List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Spell-Token-Removal-List)
-    * [Card Draw List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Draw-List)
+    * [XYZ List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/XYZ-Summon-List)
