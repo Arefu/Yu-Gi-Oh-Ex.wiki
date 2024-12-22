@@ -11,3 +11,5 @@ It should be assumed if additional cards want to use this effect they will need 
 | Start | Size | Name |
 |---|---|---|
 | `0x140ACD778` | 22 | YGO::Effects::CardsThatPreventChangeOfBattlePosition |
+| `0x140ACD7A4` | 2 | *Not Named Currently* |
+| `0x140ACD7A8` | 22 | YGO::Effects::CardsThatDisallowSpecialSummonAfterActivation |
