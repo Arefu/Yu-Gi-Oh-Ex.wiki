@@ -3,9 +3,9 @@ Starting at `0x140ACF2E0` there is a 220 long list of XYZ Monsters and their res
 ```cpp
 struct YGO::Cards::XYZSummonRequirements
 {
-  Cards _Card;
-  YGO::Cards::CardEffectRestrictions Requires;
-  __int16 Required;
+  Cards _Card; //ID of the Card
+  YGO::Cards::CardEffectRestrictions Requires; //What type of card it requiest to summon, E.G. DARK, Aqua, Etc.
+  __int16 Required; //Number of Cards. (NOT LEVEL!)
 };
 ```
 
