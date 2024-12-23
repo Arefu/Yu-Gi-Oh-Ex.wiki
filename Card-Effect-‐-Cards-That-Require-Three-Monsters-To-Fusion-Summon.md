@@ -8,8 +8,8 @@ struct YGO::Effects::CardsThatRequireThreeMonstersToFusionSummon
 {
   Cards Summons;
   Cards _TargetOne;
-  Cards _TargetOne;
-  Cards _TargetOne;
+  Cards _TargetTwo;
+  Cards _TargetThree;
 };
 ```
 
@@ -19,8 +19,8 @@ struct YGO::Effects::CardsThatRequireThreeMonstersToFusionSummon
 {
   Cards Summons;
   __int16 _TargetOne;
-  __int16 _TargetOne;
-  __int16 _TargetOne;
+  __int16 _TargetTwo;
+  __int16 _TargetThree;
 };
 ```
 
