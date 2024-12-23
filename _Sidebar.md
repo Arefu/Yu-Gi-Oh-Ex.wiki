@@ -5,6 +5,7 @@
     3. [Managing ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---managing-zib-files)
     4. [DFYMOO Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---dfymoo-files)
     5. [Strings/BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---bnd--string-files)
+* [File Handling Libraries]()
 * [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
 * [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
 * Making My Own Stuff
