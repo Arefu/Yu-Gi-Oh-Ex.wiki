@@ -23,5 +23,5 @@
     * [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards)
     * [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes)
 * [Card Effects](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
-    * [XYZ Summon List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/XYZ-Summon-List)
+    * [XYZ Summon List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effect-%E2%80%90-XYZ-Summon-List)
     * [Cards That Negate Damage On Effect](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Cards-That-Negate-Damage-On-Effect)
