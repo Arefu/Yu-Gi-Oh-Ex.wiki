@@ -1,3 +1,5 @@
+This list is similar to Types & Attributes, however, this is more used in some Card Effect code, it may have the same values, it may not. I assume it is a new type not a reused type casted one.
+
 ```cpp
 enum __shex YGO::Cards::CardEffectRestrictions : __int16
 {
