@@ -9,7 +9,7 @@ Once Card Effects and Custom Card related information is documented and worked o
 
 # WolfX - Setup
 
-It is suggested to run the program as Administrator and, click "Tools" -> "Set Game Path" this will write the game's installation path to the registry. Then you should follow the section to extract the game's files.
+It is suggested to run the program as Administrator and, click "Tools" -> "Set Game Path" this will write the game's installation path to the registry. Then you should follow the section to extract the game's files. I would also highly suggest using the "Tools" -> "Load Game" option to prevent excess dialog boxes opening while using this tool, it has been designed to be isolated but interoperable with each component, as a result almost all buttons you press will ask you to open the specific files they need if you do not set this before doing anything.
 
 # WolfX - Extracting the game
 
