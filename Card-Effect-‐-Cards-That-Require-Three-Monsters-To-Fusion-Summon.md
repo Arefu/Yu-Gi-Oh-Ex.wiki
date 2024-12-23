@@ -30,29 +30,29 @@ The game has the following table in the relative locations in memory, if you're 
 
 | Address |  Summons | Requirements |
 |   ---   |    ---   |     ---      |  
-| 140ACCAD0 | TF_SIX_Centaur_Min | 0E7Dh, 0E7Eh, 0 | 
-| 140ACCAD8 | TF_SIX_Cenozoic_Fossil_Knight_Skullge | 47h, 61h, 0 | 
-| 140ACCAE0 | TF_SIX_Mesozoic_Fossil_Knight_Skullknigh | 47h, 61h, 0 | 
-| 140ACCAE8 | TF_SIX_Battle_Fusio | 47h, 61h, 0 | 
-| 140ACCAF0 | TF_SIX_Final_Fusio | 47h, 61h, 0 | 
-| 140ACCAF8 | TF_SIX_Satellite_Laser_X_06S_Balsa | 12ACh, 12ACh, 12ACh | 
-| 140ACCB00 | Flame_Swordsma | 1034h, 10CBh, 0 | 
-| 140ACCB08 | Zombie_Warrio | 0FBEh, 100Ah, 0 | 
-| 140ACCB10 | Gaia_the_Dragon_Champio | 0FCCh, 0FCDh, 0 | 
-| 140ACCB18 | Karbonala_Warrio | 1046h, 1047h, 0 | 
-| 140ACCB20 | Thousand_Drago | 0FB6h, 0FAAh, 0 | 
-| 140ACCB28 | Baro | 106Fh, 0FABh, 0 | 
-| 140ACCB30 | Rabid_Horsema | 0FC0h, 1001h, 0 | 
+| 140ACCAD0 | TF_SIX_Centaur_Mina | 0E7Dh, 0E7Eh, 0 | 
+| 140ACCAD8 | TF_SIX_Cenozoic_Fossil_Knight_Skullger | 47h, 61h, 0 | 
+| 140ACCAE0 | TF_SIX_Mesozoic_Fossil_Knight_Skullknight | 47h, 61h, 0 | 
+| 140ACCAE8 | TF_SIX_Battle_Fusion | 47h, 61h, 0 | 
+| 140ACCAF0 | TF_SIX_Final_Fusion | 47h, 61h, 0 | 
+| 140ACCAF8 | TF_SIX_Satellite_Laser_X_06S_Balsam | 12ACh, 12ACh, 12ACh | 
+| 140ACCB00 | Flame_Swordsman | 1034h, 10CBh, 0 | 
+| 140ACCB08 | Zombie_Warrior | 0FBEh, 100Ah, 0 | 
+| 140ACCB10 | Gaia_the_Dragon_Champion | 0FCCh, 0FCDh, 0 | 
+| 140ACCB18 | Karbonala_Warrior | 1046h, 1047h, 0 | 
+| 140ACCB20 | Thousand_Dragon | 0FB6h, 0FAAh, 0 | 
+| 140ACCB28 | Barox| 106Fh, 0FABh, 0 | 
+| 140ACCB30 | Rabid_Horseman| 0FC0h, 1001h, 0 | 
 | 140ACCB38 | Kamionwizar | 0FA8h, 100Eh, 0 | 
-| 140ACCB40 | Charubin_the_Fire_Knigh | 1039h, 1078h, 0 | 
-| 140ACCB48 | Darkfire_Drago | 1043h, 106Eh, 0 | 
-| 140ACCB50 | Fusionis | 1076h, 10C0h, 0 | 
-| 140ACCB58 | Flame_Ghos | 0FBEh, 109Ah, 0 | 
-| 140ACCB60 | B_Skull_Drago | 0FBCh, 0FF8h, 0 | 
-| 140ACCB68 | Roaring_Ocean_Snak | 1129h, 122Dh, 0 | 
+| 140ACCB40 | Charubin_the_Fire_Knight| 1039h, 1078h, 0 | 
+| 140ACCB48 | Darkfire_Dragon | 1043h, 106Eh, 0 | 
+| 140ACCB50 | Fusionist | 1076h, 10C0h, 0 | 
+| 140ACCB58 | Flame_Ghost | 0FBEh, 109Ah, 0 | 
+| 140ACCB60 | B_Skull_Dragon | 0FBCh, 0FF8h, 0 | 
+| 140ACCB68 | Roaring_Ocean_Snake | 1129h, 122Dh, 0 | 
 | 140ACCB70 | Rare_Fish | 1063h, 10A1h, 0 | 
-| 140ACCB78 | Mavelu | 0FB3h, 100Bh, 0 | 
-| 140ACCB80 | Dragoness_the_Wicked_Knigh | 1052h, 10CEh, 0 | 
+| 140ACCB78 | Mavelus | 0FB3h, 100Bh, 0 | 
+| 140ACCB80 | Dragoness_the_Wicked_Knight | 1052h, 10CEh, 0 | 
 | 140ACCB88 | Labyrinth_Tan | 1142h, 11A6h, 0 | 
 | 140ACCB90 | Blue_Eyes_Ultimate_Drago | 0FA7h, 0FA7h, 0FA7h | 
 | 140ACCB98 | Bickuribo | 1005h, 101Eh, 0 | 
