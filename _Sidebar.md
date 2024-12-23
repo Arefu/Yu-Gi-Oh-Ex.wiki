@@ -28,4 +28,4 @@
     * [BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/BND-Files-(UI-Strings))
 * [Card Effects](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
     * [XYZ Summon List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/XYZ-Summon-List)
-    * [Cards that](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Cards-That-Negate-Damage-On-Effect)
+    * [Cards That Negate Damage On Effect](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Cards-That-Negate-Damage-On-Effect)
