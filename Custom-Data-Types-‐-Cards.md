@@ -10187,4 +10187,5 @@ enum Cards : __int16
   NOT_IN_GAME_Number_F0_Utopic_Draco_Future = 0x3A6E,
   NOT_IN_GAME_Virtual_World_Dragon_Longlong = 0x3B81,
   NOT_IN_GAME_Melffy_Mommy = 0x3BAF,
-};```
+};
+```
