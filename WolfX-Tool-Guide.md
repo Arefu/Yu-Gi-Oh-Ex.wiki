@@ -34,6 +34,8 @@ The game uses ZIB files as a way of flat packing a bunch of files as a sub-archi
 
 https://github.com/user-attachments/assets/0d457c99-83e7-472b-b5ed-35701c3a7220
 
+When you are wanting to pack a ZIB file, the programs expect the folder to start with a `!` and end with `.zib`, you don't need to load one in order to repack an already extracted archive, but you _do_ need to load an archive to extract it. 
+
 # WolfX - Dfymoo Files
 
 These files are to aid the game in splitting up one large PNG into numerous smaller ones sort of like how a sprite-sheet of yesteryear would have worked. This editor isn't super easy to use, but it is simple. You open the DFYMOO and once opened in the original window you will have the DFYMOO Pos and Size, adjust these values to wrap the pink box around the object you want chopped out for the name you selected. The majority of DFYMOO files are in the `YGO_2020\pdui` folder, but there are a few scattered in subfolders they should be treated all the same.
