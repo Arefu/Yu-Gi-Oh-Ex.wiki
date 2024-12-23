@@ -20,7 +20,7 @@
     * [AnimList](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animlist-Files)
     * [BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/BND-Files-(UI-Strings))
 * Game Types
-    * [Types & Attributes]()
+    * [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes)
 * [Card Effects](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
     * [XYZ Summon List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/XYZ-Summon-List)
     * [Cards That Negate Damage On Effect](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Cards-That-Negate-Damage-On-Effect)
