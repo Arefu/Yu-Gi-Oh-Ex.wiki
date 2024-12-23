@@ -9,8 +9,6 @@
 * [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
 * Making My Own Stuff
     * [YGO_Loader vs YGO-GUI Plugins](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh%E2%80%90GUI-Plugins-vs-Yu%E2%80%90Gi%E2%80%90Oh_Loader-Plugins-%E2%80%90-What-Do-They-Do)
-    * [File Handling Library API and Usage Documentation
-](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/File-Handling-Library-API-and-Usage-Documentation)
 * [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
 * [Duel State Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation)
 * File Formats
