@@ -17,7 +17,7 @@ enum Type : __int16
 };
 ```
 ## Attributes
-SPECIAL isn't something TCG/OCG uses, instead it appears to be that the game's code will determine what it is, E.G.[Swamp Mirrorer](https://yugipedia.com/wiki/Swamp_Mirrorer)'s effect means it will act like a chosen type.
+SPECIAL isn't something TCG/OCG uses, instead it appears to be that the game's code will determine what it is, E.G. [Swamp Mirrorer](https://yugipedia.com/wiki/Swamp_Mirrorer)'s effect means it will act like a chosen type.
 ```cpp
 enum Attribute : __int16
 {
