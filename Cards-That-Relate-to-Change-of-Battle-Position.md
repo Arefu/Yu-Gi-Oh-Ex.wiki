@@ -1,4 +1,4 @@
-Starting at `0x140ACD778` there is a 22 long list of cards that prevent cards changing battle positions, there is no function or other IDs relating to this, it is just a 22 long list of 2 byte identifiers which are card IDs.
+Starting at `0x140ACD778` there is a 22 long list of cards that relate to changing battle positions, or summoning in a specific position, there is no function or other IDs relating to this, it is just a 22 long list of 2 byte identifiers which are card IDs. I'm currently working out a more suitable name and definitive link for this series of data.
 
 | Card Name |  
 |-----------|  
