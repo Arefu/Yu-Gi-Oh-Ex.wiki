@@ -1,5 +1,6 @@
-Starting at `0x140ACE000` there is a 220 long list of XYZ Monsters and their respective summoning conditions. I've created my own structure with the assumed form of;
+Starting at `0x140ACE000` there is a 54 long list of Spells or Traps that act like monsters, this is different then them summoning tokens, or specific monsters, this is a predefined list of stats for the monster it acts like. You can use [Crusadia Krawler](https://yugipedia.com/wiki/Crusadia_Krawler) as an example as it is also in this list.
 
+I've created my own structure with the assumed form of;
 ```cpp
 struct YGO::Effects::Spell_or_Trap_ThatActsLikeAmonster
 {
