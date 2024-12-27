@@ -8,6 +8,8 @@ This table is a basic layout of "lists" and "maps" of various effects, it is how
 
 It should be assumed if additional cards want to use this effect they will need to be either a part of this list, or do a similar check to what the game does to expect the same behavior.
 
+Once the region of the program dedicated to effect Lists and Tables is completely documented I hope to be able to extend lists with additional cards and apply the [C.R.U.D](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) philosophy to them.
+
 | Start | Size | Name |
 |---|---|---|
 | `0x140ACD778` | 22 | YGO::Effects::CardsThatPreventChangeOfBattlePosition |
