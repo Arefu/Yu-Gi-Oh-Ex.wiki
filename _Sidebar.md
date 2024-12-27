@@ -24,4 +24,4 @@
 * [Card Effects](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
     * [XYZ Summon List](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effect-%E2%80%90-XYZ-Summon-List)
     * [Cards That Negate Damage On Effect](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Cards-That-Negate-Damage-On-Effect)
-    * [Card ID With Number of Cards to Draw](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
+    * [Card ID With Number of Cards to Draw](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-ID-With-Number-of-Cards-to-Draw)
