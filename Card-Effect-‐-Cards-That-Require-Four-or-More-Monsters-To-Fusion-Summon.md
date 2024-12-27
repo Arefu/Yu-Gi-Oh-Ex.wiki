@@ -30,6 +30,8 @@ struct YGO::Effects::CardsThatRequireFourPlusMonstersToFusionSummon
 
 
 If you're unsure what a Requirement means, check out the [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes) Page, or the [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards) Page.
+
+E.G. 1 Is a [Dragon](https://yugipedia.com/wiki/Dragon) Monster.
 | Address |  Summons | Requirement #1 | Requirement #2 | Requirement #3 | Requirement #4 | Requirement #5 |
 |   ---   |    ---   |     ---      |       ---      |       ---      |       ---      |       ---      |  
  | `0x140ACD4D0` | Five_Headed_Dragon | 1 | 1 | 1 | 1 | 1 |
