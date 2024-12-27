@@ -6,7 +6,7 @@ Starting at `0x140ACD778` there is a 22 long list of cards that prevent cards ch
 | [Curse of Anubis](https://yugipedia.com/wiki/Curse_of_Anubis) |  
 | [The Grave of Enkindling](https://yugipedia.com/wiki/The_Grave_of_Enkindling) |  
 | [Blizzard Dragon](https://yugipedia.com/wiki/Blizzard_Dragon) |  
-| [Lyla Lightsworn Sorceress](https://yugipedia.com/wiki/Lyla_Lightsworn_Sorceress) |  
+| [Lyla, Lightsworn Sorceress](https://yugipedia.com/wiki/Lyla,_Lightsworn_Sorceress) |  
 | [Battle Mania](https://yugipedia.com/wiki/Battle_Mania) |  
 | [Descending Lost Star](https://yugipedia.com/wiki/Descending_Lost_Star) |  
 | [Reptilianne Gorgon](https://yugipedia.com/wiki/Reptilianne_Gorgon) |  
@@ -17,7 +17,7 @@ Starting at `0x140ACD778` there is a 22 long list of cards that prevent cards ch
 | [Madolche Baaple](https://yugipedia.com/wiki/Madolche_Baaple) |  
 | [Stonehenge Methods](https://yugipedia.com/wiki/Stonehenge_Methods) |  
 | [Xyz Remora](https://yugipedia.com/wiki/Xyz_Remora) |  
-| [Stand Off](https://yugipedia.com/wiki/Stand_Off) |  
+| [Stand-Off](https://yugipedia.com/wiki/Stand-Off) |  
 | [Command Performance](https://yugipedia.com/wiki/Command_Performance) |  
 | [Rocket Hand](https://yugipedia.com/wiki/Rocket_Hand) |  
 | [Prediction Princess Petalelf](https://yugipedia.com/wiki/Prediction_Princess_Petalelf) |  
