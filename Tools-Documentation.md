@@ -1,6 +1,10 @@
 Some tools may expect things in certain places, this isn't a how to use them, more to help you work out why something is happening that you might not expect.
 
-Due to the haphazard nature of my development style to say the least I have decided to not bother with a default config maker in any program, instead I will try to jot the ones down here that are noteworthy that might cause annoyance to some users if shipped by default.
+Due to the haphazard nature of my development style to say the least ~~I have decided to not bother with a default config maker in any program, instead I will try to jot the ones down here that are noteworthy that might cause annoyance to some users if shipped by default~~. I have changed my mind! WolfX now has a basic Config Editor that will expose the options I create in my tools.
+
+
+https://github.com/user-attachments/assets/16965a1d-68f5-43ab-a08b-d37f8903d93c
+
 
 You you should have the `Config.ini` file where the game is installed. E.G. `C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh! Legacy of the Duelist Link Evolution`.
 
@@ -8,7 +12,7 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 
 | Name | Values | Description | _Plugin_
 |---|---|---|---|
-|PluginsPath| String | This should be where the WolfX tools are being executed from, Yu-Gi-Oh_Launcher _should_ set this | Yu-Gi-Oh-GUI |
+|PluginsPath| String | This should be where the WolfX tools are being executed from, Yu-Gi-Oh_Launcher _should_ set this **IT IS MANDATORY** | Yu-Gi-Oh-GUI |
 |AutoLoadPlugins| BOOL | If you want Yu-Gi-Oh-GUI to automatically load plugins | Yu-Gi-Oh-GUI |
 |Speed | INT | Desired Speed Hacks default Speed | Yu-Gi-Oh-SpeedHacks |
 |NoAnimations | INT | Disable Duel Phase Animations | Yu-Gi-Oh-SpeedHacks |
