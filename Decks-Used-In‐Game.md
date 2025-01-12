@@ -1,19 +1,20 @@
 Inside `decks.zib` there is 711 decks assembled for the story characters as well as things like Battle Packs or Draft Duels.
 
-This table will highlight usage in the game, and when you should expect to verse it, it is helpful to know these things so if you're wanting to create your own story arc this page will help you understand when and where each deck is already used to hopefully help you balance out the deck you provide the player.
+This table will highlight usage in the game, and when you should expect to verse it, it is helpful to know these things so if you're wanting to create your own story arc this page will help you understand when and where each deck is already used to hopefully help you balance out the deck you provide the player. I will also include links to characters if it is their first time appearing in any table, and also any relevant things that may require a note, E.G. `hard` decks are the ones the AI will use if the Player chooses to use a Custom Deck.
 
-| *Deck File Name* | *Character Who Uses* | *Where Is It Used* |
+## Yu-Gi-Oh - Classic
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| 1classic_01a_yugimuto.ydc | 
-| 1classic_01b_joey.ydc | 
-| 1classic_02a_yamiyugi.ydc | 
-| 1classic_02b_seto.ydc | 
-| 1classic_03a_yamiyugi.ydc | 
-| 1classic_03b_weevil.ydc | 
-| 1classic_04a_joey.ydc | 
-| 1classic_04b_mai.ydc | 
-| 1classic_05a_yamiyugi.ydc | 
-| 1classic_05b_mako.ydc | 
+| 1classic_01a_yugimuto.ydc | [Yugi Muto](https://yugipedia.com/wiki/Yugi_Muto) | The Duelist Kingdom
+| 1classic_01b_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | The Duelist Kingdom
+| 1classic_02a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Heart of the Cards
+| 1classic_02b_seto.ydc | [Seto Kaiba](https://yugipedia.com/wiki/Seto_Kaiba) | The Heart of the Cards
+| 1classic_03a_yamiyugi.ydc | Yami Yugi | The Ultimate Great Moth
+| 1classic_03b_weevil.ydc | [Weevil Underwood](https://yugipedia.com/wiki/Weevil_Underwood) | The Ultimate Great Moth
+| 1classic_04a_joey.ydc | Joey Wheeler | The Harpie Lady
+| 1classic_04b_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | The Harpie Lady
+| 1classic_05a_yamiyugi.ydc | Yami Yugi | Attack from the Deep
+| 1classic_05b_mako.ydc | [Mako Tsunami](https://yugipedia.com/wiki/Mako_Tsunami) | Attack from the Deep
 | 1classic_06a_joey.ydc | 
 | 1classic_06b_rex.ydc | 
 | 1classic_06_2a_yamiyugi.ydc | 
@@ -80,6 +81,10 @@ This table will highlight usage in the game, and when you should expect to verse
 | 1classic_hard_yugimuto.ydc | 
 | 1classic_unlockdeck_1.ydc | 
 | 1classic_unlockdeck_2.ydc | 
+
+## Yu-Gi-Oh - GX
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
+| ------|  ------|  ------|
 | 2gx_01a_jadenyuki.ydc | 
 | 2gx_01b_crowler.ydc | 
 | 2gx_02a_jaden.ydc | 
@@ -168,6 +173,10 @@ This table will highlight usage in the game, and when you should expect to verse
 | 2gx_hard_zane.ydc | 
 | 2gx_unlockdeck_1.ydc | 
 | 2gx_unlockdeck_2.ydc | 
+
+## Yu-Gi-Oh - 5DS
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
+| ------|  ------|  ------|
 | 3_5ds_01a_yuseifudo.ydc | 
 | 3_5ds_01b_tetsu.ydc | 
 | 3_5ds_02a_yusei.ydc | 
@@ -263,6 +272,10 @@ This table will highlight usage in the game, and when you should expect to verse
 | 3_5ds_hard_zone.ydc | 
 | 3_5ds_unlockdeck_1.ydc | 
 | 3_5ds_unlockdeck_2.ydc | 
+
+## Yu-Gi-Oh - Zexal
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
+| ------|  ------|  ------|
 | 4zexal_01a_yumatsukumo.ydc | 
 | 4zexal_01b_shark.ydc | 
 | 4zexal_02a_yuma.ydc | 
@@ -345,6 +358,10 @@ This table will highlight usage in the game, and when you should expect to verse
 | 4zexal_hard_zexaliii.ydc | 
 | 4zexal_unlockdeck_1.ydc | 
 | 4zexal_unlockdeck_2.ydc | 
+
+## Yu-Gi-Oh - Arc-V
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
+| ------|  ------|  ------|
 | arcv_01a_yuya.ydc | 
 | arcv_01b_sledgehammer.ydc | 
 | arcv_02a_yuya.ydc | 
@@ -503,6 +520,89 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_yugo_synchro_yugo_duelchaser227_b.ydc | 
 | arcv_yuya_crow_yuya_crowhogan_a.ydc | 
 | arcv_yuya_crow_yuya_crowhogan_b.ydc | 
+
+## Yu-Gi-Oh - VRAINS
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
+| ------|  ------|  ------|
+| vrains_01a_playmaker.ydc | 
+| vrains_01b_knightofhanoi.ydc | 
+| vrains_02a_playmaker.ydc | 
+| vrains_02b_gore.ydc | 
+| vrains_03a_playmaker.ydc | 
+| vrains_03b_blueangel.ydc | 
+| VRAINS_04a_Playmaker.ydc | 
+| VRAINS_04b_VarisVer1.ydc | 
+| VRAINS_05a_Playmaker.ydc | 
+| VRAINS_05b_GhostGal.ydc | 
+| VRAINS_06a_Playmaker.ydc | 
+| VRAINS_06b_AkiraZaizen.ydc | 
+| VRAINS_07a_VarisVer1.ydc | 
+| VRAINS_07b_GhostGal.ydc | 
+| VRAINS_08a_Specter.ydc | 
+| VRAINS_08b_BlueAngel.ydc | 
+| VRAINS_09a_Playmaker.ydc | 
+| VRAINS_09b_Specter.ydc | 
+| VRAINS_10a_VarisVer1.ydc | 
+| VRAINS_10b_Gore.ydc | 
+| VRAINS_11a_Playmaker.ydc | 
+| VRAINS_11b_VarisVer1.ydc | 
+| VRAINS_13a_Playmaker.ydc | 
+| VRAINS_13b_BloodShepherd.ydc | 
+| VRAINS_14a_Soulburner.ydc | 
+| VRAINS_14b_BlueGirl.ydc | 
+| VRAINS_15a_VarisVer2.ydc | 
+| VRAINS_15b_Windy.ydc | 
+| VRAINS_16a_BloodShepherd.ydc | 
+| VRAINS_16b_GhostGal.ydc | 
+| VRAINS_17a_VarisVer2.ydc | 
+| VRAINS_17b_BloodShepherd.ydc | 
+| VRAINS_19a_Lightning.ydc | 
+| VRAINS_19b_Specter.ydc | 
+| VRAINS_20a_Soulburner.ydc | 
+| VRAINS_20b_Windy.ydc | 
+| VRAINS_21a_Bohman.ydc | 
+| VRAINS_21b_BlueMaiden.ydc | 
+| VRAINS_22a_Bohman.ydc | 
+| VRAINS_22b_Soulburner.ydc | 
+| VRAINS_23a_VarisVer2.ydc | 
+| VRAINS_23b_Lightning.ydc | 
+| VRAINS_24a_Playmaker.ydc | 
+| VRAINS_24b_Bohman.ydc | 
+| VRAINS_25a_Roboppi.ydc | 
+| VRAINS_25b_GhostGal.ydc | 
+| VRAINS_26a_Ai.ydc | 
+| VRAINS_26b_GoreBountyHunter.ydc | 
+| VRAINS_27a_Ai.ydc | 
+| VRAINS_27b_BlueMaiden.ydc | 
+| VRAINS_28a_Soulburner.ydc | 
+| VRAINS_28b_Roboppi.ydc | 
+| VRAINS_29a_Soulburner.ydc | 
+| VRAINS_29b_VarisVer2.ydc | 
+| VRAINS_30a_Playmaker.ydc | 
+| VRAINS_30b_Ai.ydc | 
+| VRAINS_hard_Ai.ydc | 
+| VRAINS_hard_AkiraZaizen.ydc | 
+| VRAINS_hard_BloodShepherd.ydc | 
+| vrains_hard_blueangel.ydc | 
+| VRAINS_hard_BlueGirl.ydc | 
+| VRAINS_hard_BlueMaiden.ydc | 
+| VRAINS_hard_Bohman.ydc | 
+| VRAINS_hard_GhostGal.ydc | 
+| vrains_hard_gore.ydc | 
+| VRAINS_hard_GoreBountyHunter.ydc | 
+| vrains_hard_knightofhanoi.ydc | 
+| VRAINS_hard_Lightning.ydc | 
+| vrains_hard_playmaker.ydc | 
+| VRAINS_hard_Roboppi.ydc | 
+| VRAINS_hard_Soulburner.ydc | 
+| VRAINS_hard_Specter.ydc | 
+| VRAINS_hard_VarisVer1.ydc | 
+| VRAINS_hard_VarisVer2.ydc | 
+| VRAINS_hard_Windy.ydc | 
+
+## Yu-Gi-Oh - Other
+| *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
+| ------|  ------|  ------|
 | bp1_draft_eu001.ydc | 
 | bp1_draft_eu002.ydc | 
 | bp1_draft_eu003.ydc | 
@@ -630,81 +730,6 @@ This table will highlight usage in the game, and when you should expect to verse
 | initialdeck_5arcv.ydc | 
 | placeholder_deck_a.ydc | 
 | placeholder_deck_b.ydc | 
-| vrains_01a_playmaker.ydc | 
-| vrains_01b_knightofhanoi.ydc | 
-| vrains_02a_playmaker.ydc | 
-| vrains_02b_gore.ydc | 
-| vrains_03a_playmaker.ydc | 
-| vrains_03b_blueangel.ydc | 
-| VRAINS_04a_Playmaker.ydc | 
-| VRAINS_04b_VarisVer1.ydc | 
-| VRAINS_05a_Playmaker.ydc | 
-| VRAINS_05b_GhostGal.ydc | 
-| VRAINS_06a_Playmaker.ydc | 
-| VRAINS_06b_AkiraZaizen.ydc | 
-| VRAINS_07a_VarisVer1.ydc | 
-| VRAINS_07b_GhostGal.ydc | 
-| VRAINS_08a_Specter.ydc | 
-| VRAINS_08b_BlueAngel.ydc | 
-| VRAINS_09a_Playmaker.ydc | 
-| VRAINS_09b_Specter.ydc | 
-| VRAINS_10a_VarisVer1.ydc | 
-| VRAINS_10b_Gore.ydc | 
-| VRAINS_11a_Playmaker.ydc | 
-| VRAINS_11b_VarisVer1.ydc | 
-| VRAINS_13a_Playmaker.ydc | 
-| VRAINS_13b_BloodShepherd.ydc | 
-| VRAINS_14a_Soulburner.ydc | 
-| VRAINS_14b_BlueGirl.ydc | 
-| VRAINS_15a_VarisVer2.ydc | 
-| VRAINS_15b_Windy.ydc | 
-| VRAINS_16a_BloodShepherd.ydc | 
-| VRAINS_16b_GhostGal.ydc | 
-| VRAINS_17a_VarisVer2.ydc | 
-| VRAINS_17b_BloodShepherd.ydc | 
-| VRAINS_19a_Lightning.ydc | 
-| VRAINS_19b_Specter.ydc | 
-| VRAINS_20a_Soulburner.ydc | 
-| VRAINS_20b_Windy.ydc | 
-| VRAINS_21a_Bohman.ydc | 
-| VRAINS_21b_BlueMaiden.ydc | 
-| VRAINS_22a_Bohman.ydc | 
-| VRAINS_22b_Soulburner.ydc | 
-| VRAINS_23a_VarisVer2.ydc | 
-| VRAINS_23b_Lightning.ydc | 
-| VRAINS_24a_Playmaker.ydc | 
-| VRAINS_24b_Bohman.ydc | 
-| VRAINS_25a_Roboppi.ydc | 
-| VRAINS_25b_GhostGal.ydc | 
-| VRAINS_26a_Ai.ydc | 
-| VRAINS_26b_GoreBountyHunter.ydc | 
-| VRAINS_27a_Ai.ydc | 
-| VRAINS_27b_BlueMaiden.ydc | 
-| VRAINS_28a_Soulburner.ydc | 
-| VRAINS_28b_Roboppi.ydc | 
-| VRAINS_29a_Soulburner.ydc | 
-| VRAINS_29b_VarisVer2.ydc | 
-| VRAINS_30a_Playmaker.ydc | 
-| VRAINS_30b_Ai.ydc | 
-| VRAINS_hard_Ai.ydc | 
-| VRAINS_hard_AkiraZaizen.ydc | 
-| VRAINS_hard_BloodShepherd.ydc | 
-| vrains_hard_blueangel.ydc | 
-| VRAINS_hard_BlueGirl.ydc | 
-| VRAINS_hard_BlueMaiden.ydc | 
-| VRAINS_hard_Bohman.ydc | 
-| VRAINS_hard_GhostGal.ydc | 
-| vrains_hard_gore.ydc | 
-| VRAINS_hard_GoreBountyHunter.ydc | 
-| vrains_hard_knightofhanoi.ydc | 
-| VRAINS_hard_Lightning.ydc | 
-| vrains_hard_playmaker.ydc | 
-| VRAINS_hard_Roboppi.ydc | 
-| VRAINS_hard_Soulburner.ydc | 
-| VRAINS_hard_Specter.ydc | 
-| VRAINS_hard_VarisVer1.ydc | 
-| VRAINS_hard_VarisVer2.ydc | 
-| VRAINS_hard_Windy.ydc | 
 | wd_joey_joeywheeler_maivalentine_a.ydc | 
 | wd_joey_joeywheeler_maivalentine_b.ydc | 
 | wd_joey_joeywheeler_valon_a.ydc | 
