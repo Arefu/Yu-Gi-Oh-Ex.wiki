@@ -1,4 +1,4 @@
-You're able to use [WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/Tools/WolfX) as a front-end for [YDC](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/File%20Type%20Libraries/YDC). This allows you to edit the decks the in-game [story uses](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-AI-Deck-Information).
+You're able to use [WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/Tools/WolfX) as a front-end for [YDC](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/File%20Type%20Libraries/YDC). This allows you to edit the decks the in-game [story uses](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Decks-Used-In%E2%80%90Game).
 
 ***
 
