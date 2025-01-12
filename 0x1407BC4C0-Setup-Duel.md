@@ -1,1 +1,0 @@
-Seems to zero out the last duel, setup some basic stuff.... //todo document more
