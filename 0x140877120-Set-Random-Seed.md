@@ -1,1 +1,0 @@
-Sets the game's random seed.
