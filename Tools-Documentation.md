@@ -20,5 +20,7 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 |NoBan| BOOL | Disables PDLimits | Yu-Gi-Oh-PatchMeOut |
 |AutoPause| BOOL | Stops the game pausing on loss of focus | Yu-Gi-Oh-PatchMeOut |
 |UseJP| BOOL | Forces the JP Logo on title screen (does not set font) disabled by default. | Yu-Gi-Oh-PatchMeOut |
+| NoJanken | BOOL | Disables the Rock, Paper, Scissor, mini-game to decide who starts a duel | Yu-Gi-Oh-PatchMeOut |
+| PlayerOneStart | BOOL | *Not Yet Implemented*, Will determine if P1 always starts, or if it's AI. | Yu-Gi-Oh-PatchMeOut |
 |Archive| STRING | Tells the game which Archive to use, E.G. YGO_2020, or say, if you wanted to have [Requiem](https://www.nexusmods.com/yugiohlegacyoftheduelistlinkevolution/mods/2) installed alongside the vanilla game, or another visual overhaul you can change this to match what you call the TOC/DAT files.| Yu-Gi-Oh-BetterLoad |
 
