@@ -20,3 +20,4 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x14332A391` |  g_IsRunning | Is the game currently 'running' |
 | `0x140C8D364` | YGO::DuelSetup::_DuelTimerIncrement | The "step" for the timer setup function, if >0 the timer is enabled. |
 | `0x140C8D368` | YGO::Duel::g_DuelTimeLimt | The time limit value (milliseconds)
+| `0x140C8D384` | g_iStartingPlayer | The player who will start the duel, 0 for Player, 1 for AI. |
