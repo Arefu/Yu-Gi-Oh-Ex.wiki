@@ -25,3 +25,26 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 | AllowMultiInstance | BOOL | Removes the Mutex Call in WinMain, you can have as many instances open as you like. | Yu-Gi-Oh-BetterLoad |
 
 
+
+## Yu-Gi-Oh-Console's Logging Feature
+
+Yu-Gi-Oh-Console has got a little bit of a face lift recently, I've been thinking of doing it for awhile, and instead of working on fun stuff I'm doing easy things. This is more a QoL feature, as eventually I plan on exposing all the configs above, and some game variables to it and allow you to tweak values at runtime
+
+Any program wishing to use, I'd suggest using this basic code.
+```cpp
+#define MODULE_NAME "<MODULE NAME>"
+void _WriteLog(std::string Message, std::string Module, int LogLevel){}
+void (*WriteLog)(std::string Message, std::string Module, int LogLevel) = _WriteLog;
+void SetupLogger()
+{
+	WriteLog = (void (*)(std::string, std::string, int))GetProcAddress(GetModuleHandleA("Yu-Gi-Oh-Console.dll"), "WriteLog");
+	if (WriteLog == nullptr)
+	{
+		WriteLog = _WriteLog;
+	}
+}
+```
+
+You can then call `WriteLog` with the Message you want, the Module it's coming from, E.G. `Yu-Gi-Oh-MoreCards`, and then the Message Level, valid values are 0 for Info (Light Blue), 1 for Warn (Light Yellow), and 2 for Error (Light red).
+
+
