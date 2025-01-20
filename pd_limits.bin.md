@@ -21,6 +21,7 @@ There are three categories in the file.
 1. [Forbidden](https://yugipedia.com/wiki/Forbidden)
 2. [Limited](https://yugipedia.com/wiki/Limited)
 3. [Semi-Limited](https://yugipedia.com/wiki/Semi-Limited)
+
 Each start with the number of cards in that category, so when you're parsing the file, you should only read the amount that is returned by this read to not include over top of other ban lists.
 
 
