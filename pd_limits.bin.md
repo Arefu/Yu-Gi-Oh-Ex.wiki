@@ -8,20 +8,20 @@ short NumberOfForbidden
 short Forbidden[NumberOfForbidden]
 short NumberOfLimited
 short Limited[NumberOfLimited]
+short NumberOfSemiLimited
+short SemiLimited[NumberOfSemiLimited]
 ```
 All entries in `Forbidden` and `Limited` are two bytes long, and are the card ID once converted from Little Endian [Hex to Dec](https://www.save-editor.com/tools/wse_hex.html)
 
 ***
 
-The file has no fixed size, it starts with a 2-Byte number of cards that are in that category, using [Yugipedia](https://yugipedia.com/wiki/Cannon_Soldier) and `A6 11` (Little Endian DEC: `4518`), you can assume the first category is [Forbidden](https://yugipedia.com/wiki/Forbidden). As  mentioned before, there is no fixed size on how big or small this file can be, you should *always* read in 2 Byte increments until you reach the value returned on the first read. I.E (Thanks [PDLimits!](https://github.com/Arefu/Yu-Gi-Oh-Ex/tree/main/File%20Type%20Libraries/PDLimits)):
-```csharp
-_ForbiddenCount = _Reader.ReadUInt16();
+The file seemingly has no fixed size so you can make it as large as you'd like, E.G. You may want to play with cards from the first season of Yu-Gi-Oh with friends, or make your own complex ban list.
 
-_Forbidden = new List<int>();
-for (int i = 0; i < _ForbiddenCount; i++)
-{
-    _Forbidden.Add(_Reader.ReadUInt16());
-}
-```
+There are three categories in the file.
+1. [Forbidden](https://yugipedia.com/wiki/Forbidden)
+2. [Limited](https://yugipedia.com/wiki/Limited)
+3. [Semi-Limited](https://yugipedia.com/wiki/Semi-Limited)
+Each start with the number of cards in that category, so when you're parsing the file, you should only read the amount that is returned by this read to not include over top of other ban lists.
 
-There is no delimiter between lists, it just continues on to then read the Limited list.
+
+The file is encoded using Big Endian, and should be converted to Little when parsing data, and all Card IDs are Yu-Gi-Oh's, Not the game's [INTL](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh-Card-IDs-to-Internal-IDs) one.
