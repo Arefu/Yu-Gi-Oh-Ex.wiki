@@ -11,7 +11,7 @@ short Limited[NumberOfLimited]
 short NumberOfSemiLimited
 short SemiLimited[NumberOfSemiLimited]
 ```
-All entries in `Forbidden` and `Limited` are two bytes long, and are the card ID once converted from Little Endian [Hex to Dec](https://www.save-editor.com/tools/wse_hex.html)
+All entries in `Forbidden`/`Limited`/`Semi-Limited` are two bytes long, and are the card ID once converted from Little Endian [Hex to Dec](https://www.save-editor.com/tools/wse_hex.html)
 
 ***
 
