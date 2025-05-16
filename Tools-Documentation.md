@@ -21,9 +21,11 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 |AutoPause| BOOL | Stops the game pausing on loss of focus | Yu-Gi-Oh-PatchMeOut |
 |UseJP| BOOL | Forces the JP Logo on title screen (does not set font) disabled by default. | Yu-Gi-Oh-PatchMeOut |
 | NoJanken | BOOL | Disables the Rock, Paper, Scissor, mini-game to decide who starts a duel | Yu-Gi-Oh-PatchMeOut |
+| StartingLP | INT | Determines the starting LP of each player in a SP Duel. | Yu-Gi-Oh-PatchMeOut |
 |Archive| STRING | Tells the game which Archive to use, E.G. YGO_2020, or say, if you wanted to have [Requiem](https://www.nexusmods.com/yugiohlegacyoftheduelistlinkevolution/mods/2) installed alongside the vanilla game, or another visual overhaul you can change this to match what you call the TOC/DAT files.| Yu-Gi-Oh-BetterLoad |
 | AllowMultiInstance | BOOL | Removes the Mutex Call in WinMain, you can have as many instances open as you like. | Yu-Gi-Oh-BetterLoad |
 | LoadOrder | String | Determines which order to inject DLLs^ | Yu-Gi-Oh-Loader |
+
 
 ^ Likely doesn't actually do much as Detours creates the process in a suspended state and waits for all DLLs to be injected before resuming, however, might come in handy one day if someone else does stuff that requires a DLL to load other DLLs or significant changes in future require it.
 
