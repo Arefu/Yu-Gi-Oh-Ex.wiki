@@ -19,6 +19,8 @@
     * [AnimList](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animlist-Files)
     * [BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/BND-Files-(UI-Strings))
     * [PDLimits](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/pd_limits.bin)
+    * Card Props
+        * [CARD_Same.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Same.bin)
 * Game Types
     * [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards)
     * [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes)
