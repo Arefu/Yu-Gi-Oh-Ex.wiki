@@ -2,7 +2,7 @@
 
 This file's format is easy to understand, it groups all Cards by Konami's ID number, if you're not I mean, it has the following data structure:
 ```3F 0F 3E 0F 00 00```
-It is broken down to two chunks, the primary card, and all that are similar to it, in this case, the `00 00` denotes the end of that grouping, the chunks are:
+It is broken down to two chunks, the primary card, and all that are similar to it, in this case, the `00 00` denotes that the grouped cards always act of the target card, regardless of effect, like so:
 
 `3F 0F`
 `3E 0F`
