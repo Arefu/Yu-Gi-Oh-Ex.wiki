@@ -1,4 +1,5 @@
 * [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
+* [Content Structure](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content)
 * [How to Use WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide)
     1. [Extracting the Game](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---extracting-the-game)
     2. [Viewing Card Information](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---opening--previewing-cards)
