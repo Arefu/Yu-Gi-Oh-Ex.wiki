@@ -7,6 +7,12 @@ Once Card Effects and Custom Card related information is documented and worked o
 
 ***
 
+# WolfX - Downloading 
+
+![image](https://github.com/user-attachments/assets/dd738d26-86ba-479a-939a-03cff53e535a)
+
+Get the latest tested build here, you can also run copies in the `Binaries` folder, however those may contain issues or incomplete features. I would suggest using the Releases build as those will be marked for safe release that a feature I was working on is finished vs in development from the Binaries folder.
+
 # WolfX - Setup
 
 It is suggested to run the program as Administrator and, click "Tools" -> "Set Game Path" this will write the game's installation path to the registry. Then you should follow the section to extract the game's files. I would also highly suggest using the "Tools" -> "Load Game" option to prevent excess dialog boxes opening while using this tool, it has been designed to be isolated but interoperable with each component, as a result almost all buttons you press will ask you to open the specific files they need if you do not set this before doing anything.
