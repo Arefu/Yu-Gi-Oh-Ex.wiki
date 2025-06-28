@@ -14,6 +14,8 @@ For example;
 If the first entry in CARD_Indx is:
 `04 00 00 00 04 00 00 00`
 
+Convert each to big endian: `04 00 00 00` -> `00 00 00 04`
+
 Then:
 - The name starts at byte 4 of CARD_Name_{Language}.bin
 - The description starts at byte 4 of CARD_Desc_{Language}.bin
