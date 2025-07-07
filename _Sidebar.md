@@ -24,6 +24,7 @@
         * [CARD_Same.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Same.bin)
         * [CARD_Indx.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Indx.bin)
         * [CARD_Pass.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Pass.bin)
+        * [CARD_Kana.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Kana.bin)
 * Game Types
     * [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards)
     * [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes)
