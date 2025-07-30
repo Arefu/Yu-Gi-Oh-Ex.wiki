@@ -18,3 +18,10 @@ The functions in this table in someway relate to setting up a duel. E.G. Setup F
 |---|---|---|---|
 | `0x140769750` | YGO::DuelSetup:::Setup_DuelTimer | `int` | Set's the Duel Timer Timeout (_MP Only_). |
 | `0x140769710` | YGO::DuelSetup::Set_LifePoints | `int` | A1 = Value to set the Match's Life Points to. |
+
+## Card Information
+These functions are mostly utility based, currently it is mostly stuff that is about retrieval of specific properties for Cards.
+
+| Address | Name | Parameter Type | Description |
+|---|---|---|---|
+| `0x14076D0F0` | YGO::CARDS::Get_CardNameFromID | `short` | This retreives the passed Konami ID's name |
