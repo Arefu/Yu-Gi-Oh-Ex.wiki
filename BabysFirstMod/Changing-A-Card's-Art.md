@@ -6,7 +6,7 @@ This covers the **PC version (Steam)** only — it's not tested, but it *should 
 
 You’ll Need
 
-- **WolfX** (same tool used earlier)
+- **WolfX**
 - An image editing program (e.g., Photoshop, GIMP, Paint.NET)
 
 The technical specification of the images are *recommended\** to be;

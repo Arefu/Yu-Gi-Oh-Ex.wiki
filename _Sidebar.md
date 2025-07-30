@@ -15,7 +15,7 @@
 * [Duel State Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation)
 * Baby's First Mod
     * [Extracting The Game](Extracting-The-Game)
-* File Formats
+    * [Changing A Card's Art](Changing-A-Card's-Art)
 * File Formats
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
     * [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
