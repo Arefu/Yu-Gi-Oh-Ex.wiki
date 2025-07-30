@@ -27,7 +27,7 @@ From there, select the `YGO_2020.toc` file, and click "Open".
 
 ![Yami-Yugi Extracting Files](.RES/YamiYugi_ExtractingFiles.png)
 
-You will then have to wait while WolfX's sister program Yami-Yugi extracts the content from the DAT file. You can find the extracted files in the same directory you ran WolfX from, inside the newly created YGO_2020 folder. Refer to [this](Game's-File-Strucutre-for-Content) page if you wish to know what each follder inside it is likely to contain.
+You will then have to wait while WolfX's sister program Yami-Yugi extracts the content from the DAT file. You can find the extracted files in the same directory you ran WolfX from, inside the newly created YGO_2020 folder. Refer to [this](Game's-File-Strucutre-for-Content) page if you wish to know what each folder inside it is likely to contain.
 
 Continue with:  
 Baby's First Mod – [Changing a Card’s Art](Changing-A-Card's-Art)

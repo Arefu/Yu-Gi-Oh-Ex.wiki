@@ -1,9 +1,19 @@
 ![YuGiOh Legacy of the Duelist Link Evolution](https://cdn.ygorganization.com/2020/02/Yugioh-Legacy-of-the-Duelist-Link-Evolution-Siliconera-2-800x400-1.jpg)
 
 # Wolf 2 - Electric Boogaloo
-The first thing you will need to do if you don't own the game through proper means (E.G. **Steam**.) You will need to set your Game's Path. This can be done via [WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---setup). If you don't want to use a tool to do it, my `Yu-Gi-Oh_Loader.exe` looks in the Registry path `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 1150640`, at the `InstallLocation` key, set this to where your game is installed.
 
-Past that, the game is your oyster, I suggest checking out the side bar for all the important information.\
-Generally speaking, the [WolfX - Tool Guide](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide) page is a good place to start, it is the core editing tool for the content provided by the game, I highly suggest also backing up your original `YGO_2020.dat` and `YGO_2020.toc` if you're not willing to redownload it in the event of something going wrong with what you decide to pack.
+If you don’t own the game through proper means (e.g., [Steam](https://store.steampowered.com/app/1150640/YuGiOh_Legacy_of_the_Duelist__Link_Evolution/)), the first thing you’ll need to do is set your game’s path.
 
-You should get familiar with how the game lays out its content, the [File Structure for Content](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content) page covers this, also be sure to check out any links in the sidebar that have a title close to what you want to do. If you're confused at any point either open an issue here, or checkout the Requiem Discord.
+You can do this easily using [WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide#wolfx---setup). If you don’t want to use a tool, my `Yu-Gi-Oh_Loader.exe` looks in the registry at:
+
+`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 1150640`
+
+For the `InstallLocation` key and set it to wherever your game is installed. This is required if you want the launcher to run the game without needing to manually specify a path. **You must do this** if you don't own a legit copy.
+
+Once that’s done, the game’s your oyster. Check out the sidebar for all the important info.
+
+A great place to start is the [WolfX - Tool Guide](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide), which covers the core editing tool for game content. I also strongly recommend backing up your original `YGO_2020.dat` and `YGO_2020.toc` files in case anything goes wrong — you probably don’t want to re-download the whole thing.
+
+Get familiar with how the game stores its content — the [File Structure for Content](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content) page covers that. Also, keep an eye on any sidebar links that seem relevant to what you're trying to do.
+
+If you get stuck, either open an issue on the GitHub or check out the Requiem Discord.
