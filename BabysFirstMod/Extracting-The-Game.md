@@ -1,5 +1,3 @@
-# Extracting the Game Files & Locating Them
-
 Welcome to the first step of modding Yu-Gi-Oh! Legacy of the Duelist: Link Evolution.
 
 This covers the **PC version (Steam)** only — it's not tested, but it *should work for dumped Switch files* if you know where to look. This guide assumes you’re using the **WolfX** tool. If you haven't already, get the latest [Release](https://github.com/Arefu/Yu-Gi-Oh-Ex/releases), be sure to run from the **Release** folder! 
