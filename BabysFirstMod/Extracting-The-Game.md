@@ -4,7 +4,7 @@ This covers the **PC version (Steam)** only — it's not tested, but it *should 
 
 ---
 
-## 🔧 Step 1: Open WolfX
+## Step 1: Open WolfX
 
 Start up **WolfX** — it’s the main tool used for exploring and unpacking game data.
 
@@ -16,7 +16,7 @@ Click the **"Extract Game"** button, you can also use the shortcut as seen `Ctrl
 
 ---
 
-## 📁 Step 2: Find Your Game Folder
+## Step 2: Find Your Game Folder
 
 Navigate to where Steam installs your games. Unless you’ve changed the install location, it’s usually:
 >C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh! Legacy of the Duelist Link Evolution\  
