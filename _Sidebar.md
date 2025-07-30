@@ -13,6 +13,7 @@
     * [YGO_Loader vs YGO-GUI Plugins](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh%E2%80%90GUI-Plugins-vs-Yu%E2%80%90Gi%E2%80%90Oh_Loader-Plugins-%E2%80%90-What-Do-They-Do)
 * [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
 * [Duel State Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation)
+* [Baby's First Mod](BabysFirstMod/Extracting%20The%20Game.md)
 * File Formats
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
     * [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
