@@ -23,3 +23,17 @@ Once the region of the program dedicated to effect Lists and Tables is completel
 | `0x140ACF2E0` | 220 | [YGO::Effects::XYZSummonRequirements](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effect-%E2%80%90-XYZ-Summon-List) |
 | `0x140ACF808` | 16 | [YGO::Effects::MakeMonsterActLikeTunerOnEffect](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/YGO::Effects::MakeMonsterActLikeTunerOnEffect) |
 | `0x140B15110` | 470 | [YGO::Effects::CardID_WithNumberOfCardsToDraw](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-ID-With-Number-of-Cards-to-Draw) |
+
+---
+
+For most effects, there are functions, this table aims to not compile the, but serve as a point of understanding, refinements will be made as more are discovered, as these are just in a struct in the .TEXT region, so they're not intended to be ran as is, expected parameters are missing. 
+
+You can read the table like so;  
+`Address` - The offset in the game's EXE where this function starts.  
+`Effect` - Description of what takes part in game when you have this effect.  
+`Information` - Ideally I aim to have one page per effect sort to describage usage, and how you can call it.
+
+| Address | Effect | Information |
+|  ---   |  ---   |  ---   |
+| `0x14016D5A0` | Search your Deck | |
+| `0x14015E570` | Alter Opponent Life Points | |
