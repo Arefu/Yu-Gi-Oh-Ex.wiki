@@ -36,4 +36,4 @@ You can read the table like so;
 | Address | Effect | Information |
 |  ---   |  ---   |  ---   |
 | `0x14016D5A0` | Search your Deck | |
-| `0x14015E570` | Alter Opponent Life Points | |
+| `0x14015E570` | Alter Opponent Life Points | [0x14015E570](0x14015E570) |
