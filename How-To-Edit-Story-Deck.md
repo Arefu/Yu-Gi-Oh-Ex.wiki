@@ -1,4 +1,4 @@
-You may wish to change a Deck used in the Story, you can view [Decks in Stories]() to see where each is used, and by who. This guide assumes that you want to **change** a default story deck.
+You may wish to change a Deck used in the Story, you can view [Decks in Stories](Decks-Used-In‐Game) to see where each is used, and by who. This guide assumes that you want to **change** a default story deck.
 
 You can do so within WolfX, you will need an extracted copy of `decks.zib`, you can follow [Changing a Card's Art](Changing-A-Card's-Art#step-1-locate-the-card-art) for extracting ZIB files.
 
