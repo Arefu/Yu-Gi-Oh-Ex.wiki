@@ -35,6 +35,8 @@ You do this within WolfX's Archive Manager Tab. You can optionally Show Pictures
 
 Once you have an Archive opened, click `Extract Content`, you will notice a folder called the name of the archive you just extracted prefixed with a `!`. E.G. `!busts.zib`. 
 
+*You are also able to extract Busts, Decks and Packs in this same way, and modify them using their respective editors*
+
 ## Step 2: Replace The Card Art
 
 Once you've extracted the ZIB, you can open up the extracted folder and find the Konami ID of the card that you wish to replace, you can use `Card Manager` for this, if you're unsure, or if you use [Yugipedia](https://yugipedia.com/), you see it at the bottom of any Card. 
@@ -50,4 +52,6 @@ When you've changed the Art of the Card(s) you wish to modify, you can then Pack
 
 ![WolfX -> Archive Manager -> Pack](.RES/WolfX_ArchiveManager_PackContent.png)
 
-Navigate to your previously extracted ZIB, and select "Select Folder", let it repack, then copy the newly created archive back into `YGO_2020`, from the Extracted Game's files, then [Pack the Game](Packing-and-Extracting-The-Game#Packing The Game), and try out seeing your new card.
+Navigate to your previously extracted ZIB, and select "Select Folder", let it repack, then copy the newly created archive back into `YGO_2020`, from the Extracted Game's files, then [Pack the Game](Packing-and-Extracting-The-Game#step-2-packing-the-game), and try out seeing your new card.
+
+![YuGiOh Card Preview](.RES/YuGiOh_PogOfGreed_Preview.png)
