@@ -21,7 +21,7 @@ The technical specification of the images are *recommended\** to be;
 
 ## Step 1: Locate the Card Art
 
-Once you’ve extracted the game, you will now need to extract the card illustration ZIB. Depending on if you wish to change a censored art or not is which one you will open. `2020.full.illust_j.jpg.zib` is the original artwork for cards, `2020.full.illust_a.jpg.zib` contains cards that have censored art.
+Once you’ve [extracted the game](Packing-and-Extracting-The-Game#step-2-extracting-the-game), you will now need to extract the card illustration ZIB. Depending on if you wish to change a censored art or not is which one you will open. `2020.full.illust_j.jpg.zib` is the original artwork for cards, `2020.full.illust_a.jpg.zib` contains cards that have censored art.
 
 You do this within WolfX's Archive Manager Tab.
 ![WolfX -> Archive Manager -> Open](.RES/WolfX_ArchiveManager_OpenArchive.png)
