@@ -11,6 +11,7 @@
 * Baby's First Mod
     * [Extracting The Game](Packing-and-Extracting-The-Game)
     * [Changing A Card's Art](Changing-A-Card's-Art)
+    * [Editing Story Deck](How-To-Edit-Story-Deck)
 * File Formats
     * [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
     * [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
