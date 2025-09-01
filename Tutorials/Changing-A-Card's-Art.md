@@ -30,7 +30,7 @@ Once you’ve [extracted the game](Packing-and-Extracting-The-Game#step-2-extrac
 You do this within WolfX's Archive Manager Tab. You can optionally Show Pictures, although Helpful, keep in mind that the game expects them to be named for their Konami ID. 
 
 *Showing pictures likely will slow the program down*
-![WolfX -> Archive Manager -> Open](.RES/WolfX_ArchiveManager_OpenArchive.png)
+![WolfX -> Archive Manager -> Open](../.RES/WolfX_ArchiveManager_OpenArchive.png)
 
 
 Once you have an Archive opened, click `Extract Content`, you will notice a folder called the name of the archive you just extracted prefixed with a `!`. E.G. `!busts.zib`. 
@@ -41,17 +41,17 @@ Once you have an Archive opened, click `Extract Content`, you will notice a fold
 
 Once you've extracted the ZIB, you can open up the extracted folder and find the Konami ID of the card that you wish to replace, you can use `Card Manager` for this, if you're unsure, or if you use [Yugipedia](https://yugipedia.com/), you see it at the bottom of any Card. 
 
-![YugiPedi Konami ID](.RES/YuGiPedia_CardID.png)
+![YugiPedi Konami ID](../.RES/YuGiPedia_CardID.png)
 
 For example, I am replacing Pot of Greed, I have made my sample image adhere to the specifications above using [Gimp](http://gimp.org/), and named it `4844.jpg` ([4844](https://yugipedia.com/wiki/4844)).
 
-![Pog Of Greed](.RES/PogOfGreed.png)
+![Pog Of Greed](../.RES/PogOfGreed.png)
 
 When you've changed the Art of the Card(s) you wish to modify, you can then Pack them back into a ZIB preparation for the game to load them. You do this by selecting `Pack Content`.  
 *You can always pack an archive without loading one.*
 
-![WolfX -> Archive Manager -> Pack](.RES/WolfX_ArchiveManager_PackContent.png)
+![WolfX -> Archive Manager -> Pack](../.RES/WolfX_ArchiveManager_PackContent.png)
 
 Navigate to your previously extracted ZIB, and select "Select Folder", let it repack, then copy the newly created archive back into `YGO_2020`, from the Extracted Game's files, then [Pack the Game](Packing-and-Extracting-The-Game#step-2-packing-the-game), and try out seeing your new card.
 
-![YuGiOh Card Preview](.RES/YuGiOh_PogOfGreed_Preview.png)
+![YuGiOh Card Preview](../.RES/YuGiOh_PogOfGreed_Preview.png)
