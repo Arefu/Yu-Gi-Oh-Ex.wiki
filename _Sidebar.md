@@ -1,7 +1,6 @@
 * [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
 * [Content Structure](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content)
 * [How to Use WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide)
-* [File Handling Libraries](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/File-Handling-Libraries)
 * [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
 * [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
 * Making My Own Stuff
