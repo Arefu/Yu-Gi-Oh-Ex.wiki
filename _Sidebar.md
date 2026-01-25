@@ -19,6 +19,7 @@
     * [BND Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/BND-Files-(UI-Strings))
     * [PDLimits](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/pd_limits.bin)
     * Card Props
+        * [CARD_Prop.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Prop.bin)
         * [CARD_Same.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Same.bin)
         * [CARD_Indx.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Indx.bin)
         * [CARD_Pass.bin](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Pass.bin)
