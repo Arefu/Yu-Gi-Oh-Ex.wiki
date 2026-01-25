@@ -16,6 +16,7 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 |AutoLoadPlugins| BOOL | If you want Yu-Gi-Oh-GUI to automatically load plugins | Yu-Gi-Oh-GUI |
 |Speed | INT | Desired Speed Hacks default Speed | Yu-Gi-Oh-SpeedHacks |
 |NoAnimations | INT | Disable Duel Phase Animations | Yu-Gi-Oh-SpeedHacks |
+|NoMovies| INT | Disable Movie Animations | Yu-Gi-Oh-SpeedHacks |
 |FreeStore| BOOL | Disables Charging for Card Shop | Yu-Gi-Oh-PatchMeOut |
 |NoBan| BOOL | Disables PDLimits | Yu-Gi-Oh-PatchMeOut |
 |AutoPause| BOOL | Stops the game pausing on loss of focus | Yu-Gi-Oh-PatchMeOut |
