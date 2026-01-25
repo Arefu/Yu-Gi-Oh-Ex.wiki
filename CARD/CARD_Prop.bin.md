@@ -113,7 +113,7 @@ The final sum is 5, which the game treats internally as an [Earth](https://yugip
 
 When translated back you get 1, this is the Monster's [Level](https://yugipedia.com/wiki/Level).
 
-You would now have `00001000001010000` Left over as your bytes. The next value is the Card's Icon. The max value is 7, which needs 3 bytes to represent, `000`. Since they are all zero, there is nothing to sum, the resultant value is therefor 0. Moving onto the next value, its max value is 31 which needs 5 bits to represent, `01010`, this value is the Cards' [Type](https://yugipedia.com/wiki/Type), the table is
+You would now have `00001000001010000` Left over as your bytes. The next value is the Card's [Property](https://yugipedia.com/wiki/Property) It is only used for Spell and Trap cards. The max value is 7, which needs 3 bytes to represent, `000`. Since they are all zero, there is nothing to sum, the resultant value is therefor 0. Moving onto the next value, its max value is 31 which needs 5 bits to represent, `01010`, this value is the Cards' [Type](https://yugipedia.com/wiki/Type), the table is
 
 `0`: Position 8 = Off
 `1`: Position 4 = On
