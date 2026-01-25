@@ -2,22 +2,7 @@
 
 This file is probably the one everyone wants to know what it does, and how to edit it, and all that fun stuff without actually knowing what it is. It is the most complicated file out of all CARD information files purely based on the fact it uses [Bit shifting](https://en.wikipedia.org/wiki/Bitwise_operation#Bit_shifts) as a way to pack the data to keep the file small. This of course, makes it almost impossible to read as a human, and about as impossible to edit as a human, as changing one byte will have effects you might not expect, or worse.
 
-The structure of the file is each card gets 8 bytes to define its properties.
-
-```
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].CardID = v22;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].ATK = (*(v18 - 1) >> 9) & 511;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].DEF = *(v18 - 1) & 511;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].Kind = (*v18 >> 25) & 63;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].Attribute = (*v18 >> 21) & 15;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].Level = (*v18 >> 17) & 15;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].Icon = (*v18 >> 14) & 7;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].Type = (*v18 >> 9) & 31;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].Field_12 = (*v18 >> 5) & 15;
-YGO::CARDS::KONAMI_ID_CARD_PROPS[v23].LimitedStatus = (*v18 >> 3) & 3;
-```
-
-This is taken from my IDA Database, you can can also look at the [CARD_Props](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/File%20Type%20Libraries/CARD_Props/CARD_Props.cs#L236) implementation, this might still be hard to read, that is the nature of bit shifting. You're not dumb.
+The structure of the file is each card gets 8 bytes to define its properties. You can can also look at the [CARD_Props](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/File%20Type%20Libraries/CARD_Props/CARD_Props.cs#L236) implementation, this might still be hard to read, that is the nature of bit shifting. You're not dumb.
 
 You should consider it like this, we'll use the Insect Monster Token as an example to decode it. Given the way the game works this is done in two sections from the 8 bytes, so the following is broken into those two sections.
 
