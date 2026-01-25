@@ -98,15 +98,21 @@ The final sum is 5, which the game treats internally as an [Earth](https://yugip
 
 When translated back you get 1, this is the Monster's [Level](https://yugipedia.com/wiki/Level).
 
-You would now have `00001000001010000` Left over as your bytes. The next value is the Card's [Property](https://yugipedia.com/wiki/Property) It is only used for Spell and Trap cards. The max value is 7, which needs 3 bytes to represent, `000`. Since they are all zero, there is nothing to sum, the resultant value is therefor 0. Moving onto the next value, its max value is 31 which needs 5 bits to represent, `01010`, this value is the Cards' [Type](https://yugipedia.com/wiki/Type), the table is
+You would now have `00001000001010000` Left over as your bytes. The next value is the Card's [Property](https://yugipedia.com/wiki/Property) It is only used for Spell and Trap cards. The max value is 7, which needs 3 bytes to represent, `000`. This is only valid for Spell and Trap cards, it determines which icon will show for the type of Card it is.
+
+Since they are all zero, there is nothing to sum, the resultant value is therefor 0. Moving onto the next value, its max value is 31 which needs 5 bits to represent, `01010`, this value is the Cards' [Type](https://yugipedia.com/wiki/Type), the table is
 
 `0`: Position 8 = Off
 `1`: Position 4 = On
 `0`: Position 2 = Off
 `1`: Position 1 = On
 
-With a result value of 10, which translates back to [Insect](https://yugipedia.com/wiki/Insect) in the game. The last bits are now `000010000`, with these two having a max value of 15, which needs 4 bits to represent, the first of which would be `0000`, resulting in 0, and the next would be `0001` which would result in 1.
+With a result value of 10, which translates back to [Insect](https://yugipedia.com/wiki/Insect) in the game.
 
-My disassembly has this showing differently however, I believe this is altered later in the game's loading, I'll update this once I find out where, and how.
+The last bits are now `000010000`, with one having a max value of 15, which needs 4 bits to represent, which would be `0000` resulting in 0. This is the Monster's [Pendulum Scale](https://yugipedia.com/wiki/Pendulum_Scale), as this is a Token it has none (0).
+
+The last value has a max of 3, and only needs 2 bits to represent, which would be `01` which would result in 1.
+
+I am not sure what this field relates to currently, as it does switch for some cards. This is taken from the `0x14076BFC0` method and does differ slightly to what WolfX loads, but this is how you unpack the CARD_Prop.bin file.
 
 You can see, here though that we have got all the properties you expect to find on cards, you will need to read in 8 byte chunks to progress through the file, the first 8 empty bytes are the "empty" card found at index zero most times, and it is not considered a valid card. You can use the Konami ID of the card to know which one you are one for any properties.
