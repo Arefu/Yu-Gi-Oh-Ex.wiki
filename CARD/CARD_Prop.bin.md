@@ -73,7 +73,7 @@ These bytes are a bit confusing, they discard 1 bit at the start of each card, I
 
 `0000100000101000000010101001010`
 
-From here we take from the right, the first value is the [Type of Card](https://yugipedia.com/wiki/Card_Type) of card it is, with a max value of 63 which needs 6 bits to represent, so we have `001010`, which when we calculate the logic on
+From here we take from the right, the first value is the [Type of Card](https://yugipedia.com/wiki/Card_type) of card it is, with a max value of 63 which needs 6 bits to represent, so we have `001010`, which when we calculate the logic on
 
 ```
 `0`: Position 32 = Off
