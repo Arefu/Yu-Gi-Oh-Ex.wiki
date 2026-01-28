@@ -21,20 +21,20 @@ So once we have our 14 bits, we're left with;
 That can be translated back into decimal by calculating all the bits that are on and their position, when read from left to right the bits are assigned from highest to lowest like so:
 
 ```
-`0`: Position 8192 = Off
-`0`: Position 4096 = Off
-`1`: Position 2048 = On
-`1`: Position 1024 = On
-`1`: Position 512 = On
-`1`: Position 256 = On
-`0`: Position 128 = Off
-`0`: Position 64 = Off
-`1`: Position 32 = On
-`1`: Position 16 = On
-`1`: Position 8 = On
-`1`: Position 4 = On
-`0`: Position 2 = Off
-`0`: Position 1 = Off
+0: Position 8192 = Off
+0: Position 4096 = Off
+1: Position 2048 = On
+1: Position 1024 = On
+1: Position 512 = On
+1: Position 256 = On
+0: Position 128 = Off
+0: Position 64 = Off
+1: Position 32 = On
+1: Position 16 = On
+1: Position 8 = On
+1: Position 4 = On
+0: Position 2 = Off
+0: Position 1 = Off
 ```
 
 When we sum all the `On` values, 4, 8, 16, 32, 256, 512, 1024, 2048 we get `3900` the Konami Id for [Insect Monster Token](https://yugipedia.com/wiki/3900) as we expected.
@@ -52,15 +52,15 @@ The first 9 bits are
 `000001010`
 
 ```
-`0`: Position 256 = Off
-`0`: Position 128 = Off
-`0`: Position 64 = Off
-`0`: Position 32 = Off
-`0`: Position 16 = Off
-`1`: Position 8 = On
-`0`: Position 4 = Off
-`1`: Position 2 = On
-`0`: Position 1 = Off
+0: Position 256 = Off
+0: Position 128 = Off
+0: Position 64 = Off
+0: Position 32 = Off
+0: Position 16 = Off
+1: Position 8 = On
+0: Position 4 = Off
+1: Position 2 = On
+0: Position 1 = Off
 ```
 
 The result value is 10, and since Insect Monster Token has 100 attack/defense, we know this when times it by 10 is `100`.
@@ -76,12 +76,12 @@ These bytes are a bit confusing, they discard 1 bit at the start of each card, I
 From here we take from the right, the first value is the [Type of Card](https://yugipedia.com/wiki/Card_type) of card it is, with a max value of 63 which needs 6 bits to represent, so we have `001010`, which when we calculate the logic on
 
 ```
-`0`: Position 32 = Off
-`0`: Position 16 = Off
-`1`: Position 8 = On
-`0`: Position 4 = Off
-`1`: Position 2 = On
-`0`: Position 1 = Off
+0: Position 32 = Off
+0: Position 16 = Off
+1: Position 8 = On
+0: Position 4 = Off
+1: Position 2 = On
+0: Position 1 = Off
 ```
 
 It comes out to 10, which internally the game treats as a [Token](https://yugipedia.com/wiki/Monster_Token) Card. We now have the following bits left over
@@ -91,19 +91,19 @@ It comes out to 10, which internally the game treats as a [Token](https://yugipe
 The next value is the Card's [Attribute](https://yugipedia.com/wiki/Attribute), it has a max value of 15, which needs 4 bits to represent, so we take `0101` which can be translated back into decimal again using our table
 
 ```
-`0`: Position 8 = Off
-`1`: Position 4 = On
-`0`: Position 2 = Off
-`1`: Position 1 = On
+0: Position 8 = Off
+1: Position 4 = On
+0: Position 2 = Off
+1: Position 1 = On
 ```
 
 The final sum is 5, which the game treats internally as an [Earth](https://yugipedia.com/wiki/EARTH) Card, again the next value from the game has a max value of 15, so we are again only taking 4 bits, which is `0001`, if you need a table for it
 
 ```
-`0`: Position 8 = Off
-`0`: Position 4 = Off
-`0`: Position 2 = Off
-`1`: Position 1 = On
+0: Position 8 = Off
+0: Position 4 = Off
+0: Position 2 = Off
+1: Position 1 = On
 ```
 
 When translated back you get 1, this is the Monster's [Level](https://yugipedia.com/wiki/Level).
@@ -113,10 +113,10 @@ You would now have `00001000001010000` Left over as your bytes. The next value i
 Since they are all zero, there is nothing to sum, the resultant value is therefor 0. Moving onto the next value, its max value is 31 which needs 5 bits to represent, `01010`, this value is the Cards' [Type](https://yugipedia.com/wiki/Type), the table is
 
 ```
-`0`: Position 8 = Off
-`1`: Position 4 = On
-`0`: Position 2 = Off
-`1`: Position 1 = On
+0: Position 8 = Off
+1: Position 4 = On
+0: Position 2 = Off
+1: Position 1 = On
 ```
 
 With a result value of 10, which translates back to [Insect](https://yugipedia.com/wiki/Insect) in the game.
