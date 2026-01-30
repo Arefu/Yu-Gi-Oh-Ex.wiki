@@ -13,6 +13,7 @@ Step 2: Currently there is no way to reasonably manage what plugins load, so for
 Step 3: Go to the Game's directory, and either Create/Open Config.ini, and create the following section in the file:
 
 > [Yu-Gi-Oh-BetterLoad]
+
 > LooseLoading=1
 
 You might have other things in there if you've messed with stuff in the past from me, that's fine, you can leave that there, if you're using a cracked copy of the game, you should be able to add this to a file used by them if they do with no issue.
