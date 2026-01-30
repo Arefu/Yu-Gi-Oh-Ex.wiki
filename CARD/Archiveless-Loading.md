@@ -12,8 +12,8 @@ Step 2: Currently there is no way to reasonably manage what plugins load, so for
 
 Step 3: Go to the Game's directory, and either Create/Open Config.ini, and create the following section in the file:
 
-````[Yu-Gi-Oh-BetterLoad]
-LooseLoading=1```
+> [Yu-Gi-Oh-BetterLoad]
+> LooseLoading=1
 
 You might have other things in there if you've messed with stuff in the past from me, that's fine, you can leave that there, if you're using a cracked copy of the game, you should be able to add this to a file used by them if they do with no issue.
 
@@ -25,5 +25,4 @@ Finally, you will want to have a copy of the extracted game in the game's direct
 2: If you get nothing form Yu-Gi-Oh_Launcher.exe You're not likely running a Steam copy or your game hasn't registered in the Registry, launch WolfX in the Tools directory and go File->Set Path I think I called it, then do the prompts.
 3: You might get an assert when you reach the title screen, check Config.ini for AutoLoadPlugins set to 1 make it a zero, or remove the line.
 4: You should get errors in the console if the game can't do something, hopefully it will make sense, the folder needs to be called YGO_2020, it does not work with Archive being whatever, it is static currently.
-5: @Johnathon  for other issues, I don't think you should since if you use my stuff the way I made it, it's hard to purposely go off rails without knowing you're fucking up.
-````
+5: contact me for other issues, I don't think you should since if you use my stuff the way I made it, it's hard to purposely go off rails without knowing you're breaking something.
