@@ -15,7 +15,7 @@ This table will highlight usage in the game, and when you should expect to verse
 | 1classic_04b_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | The Harpie Lady
 | 1classic_05a_yamiyugi.ydc | Yami Yugi | Attack from the Deep
 | 1classic_05b_mako.ydc | [Mako Tsunami](https://yugipedia.com/wiki/Mako_Tsunami) | Attack from the Deep
-| 1classic_06a_joey.ydc | Joey Wheeler
+| 1classic_06a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) 
 | 1classic_06b_rex.ydc | Rex Raptor
 | 1classic_06_2a_yamiyugi.ydc | Yami Yugi
 | 1classic_06_2b_yamibakura.ydc | Yami Bakura
