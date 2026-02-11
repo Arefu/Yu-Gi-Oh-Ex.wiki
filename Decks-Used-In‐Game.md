@@ -53,6 +53,16 @@ This table will highlight usage in the game, and when you should expect to verse
 | 1classic_22b_seto.ydc | Seto Kaiba
 | 1classic_23a_yamiyugi.ydc | Yami Yugi
 | 1classic_23b_yamimarik.ydc | Yami Marik
+| wd_joey_joeywheeler_maivalentine_a.ydc | 
+| wd_joey_joeywheeler_maivalentine_b.ydc | 
+| wd_joey_joeywheeler_valon_a.ydc | 
+| wd_joey_joeywheeler_valon_b.ydc | 
+| wd_yugi_setokaiba_alister_a.ydc | 
+| wd_yugi_setokaiba_alister_b.ydc | 
+| wd_yugi_yamiyugi_dartz_a.ydc | 
+| wd_yugi_yamiyugi_dartz_b.ydc | 
+| wd_yugi_yamiyugi_rafael_a.ydc | 
+| wd_yugi_yamiyugi_rafael_b.ydc | 
 | 1classic_24a_yugimuto.ydc | Yugi Muto
 | 1classic_24b_yamiyugi.ydc | Yami Yugi
 | 1classic_dlc1a_joey.ydc | Joey Wheeler
@@ -730,13 +740,3 @@ This table will highlight usage in the game, and when you should expect to verse
 | initialdeck_5arcv.ydc | 
 | placeholder_deck_a.ydc | 
 | placeholder_deck_b.ydc | 
-| wd_joey_joeywheeler_maivalentine_a.ydc | 
-| wd_joey_joeywheeler_maivalentine_b.ydc | 
-| wd_joey_joeywheeler_valon_a.ydc | 
-| wd_joey_joeywheeler_valon_b.ydc | 
-| wd_yugi_setokaiba_alister_a.ydc | 
-| wd_yugi_setokaiba_alister_b.ydc | 
-| wd_yugi_yamiyugi_dartz_a.ydc | 
-| wd_yugi_yamiyugi_dartz_b.ydc | 
-| wd_yugi_yamiyugi_rafael_a.ydc | 
-| wd_yugi_yamiyugi_rafael_b.ydc | 
