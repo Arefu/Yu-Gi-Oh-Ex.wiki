@@ -15,70 +15,70 @@ This table will highlight usage in the game, and when you should expect to verse
 | 1classic_04b_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | The Harpie Lady
 | 1classic_05a_yamiyugi.ydc | Yami Yugi | Attack from the Deep
 | 1classic_05b_mako.ydc | [Mako Tsunami](https://yugipedia.com/wiki/Mako_Tsunami) | Attack from the Deep
-| 1classic_06a_joey.ydc | 
-| 1classic_06b_rex.ydc | 
-| 1classic_06_2a_yamiyugi.ydc | 
-| 1classic_06_2b_yamibakura.ydc | 
-| 1classic_07a_yamiyugi.ydc | 
-| 1classic_07b_panik.ydc | 
-| 1classic_08a_seto.ydc | 
-| 1classic_08b_yamiyugi.ydc | 
-| 1classic_09a_tea.ydc | 
-| 1classic_09b_mai.ydc | 
-| 1classic_10a_yamiyugi.ydc | 
-| 1classic_10b_mai.ydc | 
-| 1classic_11a_joey.ydc | 
-| 1classic_11b_bandit.ydc | 
-| 1classic_12a_yamiyugi.ydc | 
-| 1classic_12b_joey.ydc | 
-| 1classic_13a_yamiyugi.ydc | 
-| 1classic_13b_pegasus.ydc | 
-| 1classic_14a_yamiyugi.ydc | 
-| 1classic_14b_bandit.ydc | 
-| 1classic_15a_yamiyugi.ydc | 
-| 1classic_15b_seeker.ydc | 
-| 1classic_16a_yamiyugi.ydc | 
-| 1classic_16b_arkana.ydc | 
-| 1classic_17a_joey.ydc | 
-| 1classic_17b_weevil.ydc | 
-| 1classic_18a_yamiyugi.ydc | 
-| 1classic_18b_strings.ydc | 
-| 1classic_19a_yamiyugi.ydc | 
-| 1classic_19b_yamibakura.ydc | 
-| 1classic_20a_joey.ydc | 
-| 1classic_20b_odion.ydc | 
-| 1classic_21a_seto.ydc | 
-| 1classic_21b_ishizu.ydc | 
-| 1classic_22a_yamiyugi.ydc | 
-| 1classic_22b_seto.ydc | 
-| 1classic_23a_yamiyugi.ydc | 
-| 1classic_23b_yamimarik.ydc | 
-| 1classic_24a_yugimuto.ydc | 
-| 1classic_24b_yamiyugi.ydc | 
-| 1classic_dlc1a_joey.ydc | 
-| 1classic_dlc1b_bonz.ydc | 
-| 1classic_dlc2a_pegasus.ydc | 
-| 1classic_dlc2b_seto.ydc | 
-| 1classic_hard_arkana.ydc | 
-| 1classic_hard_bakura.ydc | 
-| 1classic_hard_bandit.ydc | 
-| 1classic_hard_bonz.ydc | 
-| 1classic_hard_ishizu.ydc | 
-| 1classic_hard_joey.ydc | 
-| 1classic_hard_mai.ydc | 
-| 1classic_hard_mako.ydc | 
-| 1classic_hard_odion.ydc | 
-| 1classic_hard_panik.ydc | 
-| 1classic_hard_pegasus.ydc | 
-| 1classic_hard_rex.ydc | 
-| 1classic_hard_seeker.ydc | 
-| 1classic_hard_seto.ydc | 
-| 1classic_hard_strings.ydc | 
-| 1classic_hard_tea.ydc | 
-| 1classic_hard_weevil.ydc | 
-| 1classic_hard_yamimarik.ydc | 
-| 1classic_hard_yamiyugi.ydc | 
-| 1classic_hard_yugimuto.ydc | 
+| 1classic_06a_joey.ydc | Joey Wheeler
+| 1classic_06b_rex.ydc | Rex Raptor
+| 1classic_06_2a_yamiyugi.ydc | Yami Yugi
+| 1classic_06_2b_yamibakura.ydc | Yami Bakura
+| 1classic_07a_yamiyugi.ydc | Yami Yugi
+| 1classic_07b_panik.ydc | PaniK
+| 1classic_08a_seto.ydc | Seto Kaiba
+| 1classic_08b_yamiyugi.ydc | Yami Yugi
+| 1classic_09a_tea.ydc | Téa Gardner
+| 1classic_09b_mai.ydc | Mai Valentine
+| 1classic_10a_yamiyugi.ydc | Yami Yugi
+| 1classic_10b_mai.ydc | Mai Valentine
+| 1classic_11a_joey.ydc | Joey Wheeler
+| 1classic_11b_bandit.ydc | Bandit Keith
+| 1classic_12a_yamiyugi.ydc | Yami Yugi
+| 1classic_12b_joey.ydc | Joey Wheeler
+| 1classic_13a_yamiyugi.ydc | Yami Yugi
+| 1classic_13b_pegasus.ydc | Maximillion Pegasus
+| 1classic_14a_yamiyugi.ydc | Yami Yugi
+| 1classic_14b_bandit.ydc | Bandit Keith
+| 1classic_15a_yamiyugi.ydc | Yami Yugi
+| 1classic_15b_seeker.ydc | Seeker 
+| 1classic_16a_yamiyugi.ydc | Yami Yugi
+| 1classic_16b_arkana.ydc | Arkana
+| 1classic_17a_joey.ydc | Joey Wheeler
+| 1classic_17b_weevil.ydc | Weevil Underwood
+| 1classic_18a_yamiyugi.ydc | Yami Yugi
+| 1classic_18b_strings.ydc | Strings
+| 1classic_19a_yamiyugi.ydc | Yami Yugi
+| 1classic_19b_yamibakura.ydc | Yami Bakura
+| 1classic_20a_joey.ydc | Joey Wheeler
+| 1classic_20b_odion.ydc | Odion
+| 1classic_21a_seto.ydc | Seto Kaiba
+| 1classic_21b_ishizu.ydc | Ishizu Ishtar
+| 1classic_22a_yamiyugi.ydc | Yami Yugi
+| 1classic_22b_seto.ydc | Seto Kaiba
+| 1classic_23a_yamiyugi.ydc | Yami Yugi
+| 1classic_23b_yamimarik.ydc | Yami Marik
+| 1classic_24a_yugimuto.ydc | Yugi Muto
+| 1classic_24b_yamiyugi.ydc | Yami Yugi
+| 1classic_dlc1a_joey.ydc | Joey Wheeler
+| 1classic_dlc1b_bonz.ydc | Bonz
+| 1classic_dlc2a_pegasus.ydc | Maximillion Pegasus
+| 1classic_dlc2b_seto.ydc | Seto Kaiba
+| 1classic_hard_arkana.ydc | Arkana
+| 1classic_hard_bakura.ydc | Yami Bakura
+| 1classic_hard_bandit.ydc | Bandit Keith
+| 1classic_hard_bonz.ydc | Bonz
+| 1classic_hard_ishizu.ydc | Ishizu Ishtar
+| 1classic_hard_joey.ydc | Joey Wheeler
+| 1classic_hard_mai.ydc | Mai Valentine
+| 1classic_hard_mako.ydc | Mako Tsunami
+| 1classic_hard_odion.ydc | Odion
+| 1classic_hard_panik.ydc | Panik
+| 1classic_hard_pegasus.ydc | Maximillion Pegasus
+| 1classic_hard_rex.ydc | Rex Raptor
+| 1classic_hard_seeker.ydc | Seeker 
+| 1classic_hard_seto.ydc | Seto Kaiba
+| 1classic_hard_strings.ydc | Strings 
+| 1classic_hard_tea.ydc | Téa Gardner
+| 1classic_hard_weevil.ydc | Weevil Underwood
+| 1classic_hard_yamimarik.ydc | Yami Marik
+| 1classic_hard_yamiyugi.ydc | Yami Yugi
+| 1classic_hard_yugimuto.ydc | Yugi Muto
 | 1classic_unlockdeck_1.ydc | 
 | 1classic_unlockdeck_2.ydc | 
 
