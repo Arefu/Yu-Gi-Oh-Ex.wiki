@@ -188,98 +188,98 @@ This table will highlight usage in the game, and when you should expect to verse
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
 | 3_5ds_01a_yuseifudo.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Ready, Set, Duel
-| 3_5ds_01b_tetsu.ydc |  |Ready, Set, Duel
+| 3_5ds_01b_tetsu.ydc | [Tetsu Trudge](https://yugipedia.com/wiki/Tetsu_Trudge) |Ready, Set, Duel
 | 3_5ds_02a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |A Blast from the Past
-| 3_5ds_02b_jack.ydc | | A Blast from the Past
+| 3_5ds_02b_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)| A Blast from the Past
 | 3_5ds_03a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Facility
-| 3_5ds_03b_bolt.ydc | |The Facility
+| 3_5ds_03b_bolt.ydc | [Bolt Tanner](https://yugipedia.com/wiki/Bolt_Tanner)|The Facility
 | 3_5ds_04a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Lockdown Duel
-| 3_5ds_04b_armstrong.ydc | |The Lockdown Duel
+| 3_5ds_04b_armstrong.ydc | [Mr. Armstrong](https://yugipedia.com/wiki/Mr._Armstrong) |The Lockdown Duel
 | 3_5ds_05a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Take Back
-| 3_5ds_05b_tetsu.ydc | |The Take Back
-| 3_5ds_06a_greiger.ydc | |Welcome to the Fortune Cup
-| 3_5ds_06b_leo.ydc | |Welcome to the Fortune Cup
+| 3_5ds_05b_tetsu.ydc | [Tetsu Trudge](https://yugipedia.com/wiki/Tetsu_Trudge)|The Take Back
+| 3_5ds_06a_greiger.ydc | [Grieger](https://yugipedia.com/wiki/Greiger) |Welcome to the Fortune Cup
+| 3_5ds_06b_leo.ydc | [Leo](https://yugipedia.com/wiki/Leo) |Welcome to the Fortune Cup
 | 3_5ds_07a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Surprise, Surprise!
-| 3_5ds_07b_hunter.ydc | |Surprise, Surprise!
-| 3_5ds_08a_yusei.ydc | |Second Round Showdown
-| 3_5ds_08b_greiger.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Second Round Showdown
-| 3_5ds_09a_yusei.ydc | |Duel of Dragons
-| 3_5ds_09b_akiza.ydc | |Duel of Dragons
+| 3_5ds_07b_hunter.ydc | [Hunter](https://yugipedia.com/wiki/Hunter_Pace)|Surprise, Surprise!
+| 3_5ds_08a_yusei.ydc | [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo) |Second Round Showdown
+| 3_5ds_08b_greiger.ydc |[Grieger](https://yugipedia.com/wiki/Greiger) |Second Round Showdown
+| 3_5ds_09a_yusei.ydc | [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)|Duel of Dragons
+| 3_5ds_09b_akiza.ydc | [Akiza Izinski](https://yugipedia.com/wiki/Akiza_Izinski)|Duel of Dragons
 | 3_5ds_10a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Fortune Cup Finale
-| 3_5ds_10b_jack.ydc | |The Fortune Cup Finale
-| 3_5ds_11a_sayer.ydc | |Supersensory Shakedown
-| 3_5ds_11b_leo.ydc | |Supersensory Shakedown
-| 3_5ds_12a_sayer.ydc | |Digging Deeper
-| 3_5ds_12b_carly.ydc | |Digging Deeper
-| 3_5ds_13a_leo.ydc | |Mark of the Monkey
-| 3_5ds_13b_devack.ydc | |Mark of the Monkey
-| 3_5ds_14a_crow.ydc | |A Whale of a Ride
-| 3_5ds_14b_greiger.ydc | |A Whale of a Ride
+| 3_5ds_10b_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)|The Fortune Cup Finale
+| 3_5ds_11a_sayer.ydc | [Sayer](https://yugipedia.com/wiki/Sayer)|Supersensory Shakedown
+| 3_5ds_11b_leo.ydc | [Leo](https://yugipedia.com/wiki/Leo) |Supersensory Shakedown
+| 3_5ds_12a_sayer.ydc | [Sayer](https://yugipedia.com/wiki/Sayer)|Digging Deeper
+| 3_5ds_12b_carly.ydc | [Carly Carmine](https://yugipedia.com/wiki/Carly_Carmine)|Digging Deeper
+| 3_5ds_13a_leo.ydc | [Leo](https://yugipedia.com/wiki/Leo) |Mark of the Monkey
+| 3_5ds_13b_devack.ydc | [Devack](https://yugipedia.com/wiki/Devack) |Mark of the Monkey
+| 3_5ds_14a_crow.ydc | [Crow Hogan](https://yugipedia.com/wiki/Crow_Hogan) |A Whale of a Ride
+| 3_5ds_14b_greiger.ydc | [Grieger](https://yugipedia.com/wiki/Greiger)|A Whale of a Ride
 | 3_5ds_15a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |A Score to Settle
-| 3_5ds_15b_kalin.ydc | |A Score to Settle
+| 3_5ds_15b_kalin.ydc | [Kalin](https://yugipedia.com/wiki/Kalin_Kessler)|A Score to Settle
 | 3_5ds_16a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Destiny's Will
-| 3_5ds_16b_roman.ydc | |Destiny's Will
-| 3_5ds_17a_jack.ydc | |Shadows of Doubt
-| 3_5ds_17b_carly.ydc | |Shadows of Doubt
-| 3_5ds_18a_akiza.ydc | |Truth and Consequences
-| 3_5ds_18b_misty.ydc | |Truth and Consequences
+| 3_5ds_16b_roman.ydc | [Roman Goodwin](https://yugipedia.com/wiki/Roman_Goodwin) |Destiny's Will
+| 3_5ds_17a_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)|Shadows of Doubt
+| 3_5ds_17b_carly.ydc | [Carly Carmine](https://yugipedia.com/wiki/Carly_Carmine)|Shadows of Doubt
+| 3_5ds_18a_akiza.ydc | [Akiza Izinski](https://yugipedia.com/wiki/Akiza_Izinski)|Truth and Consequences
+| 3_5ds_18b_misty.ydc | [Misty](https://yugipedia.com/wiki/Misty_Tredwell) |Truth and Consequences
 | 3_5ds_19a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Signs of Doom
-| 3_5ds_19b_rex.ydc | |Signs of Doom
+| 3_5ds_19b_rex.ydc | [Rex Goodwin](https://yugipedia.com/wiki/Rex_Goodwin)|Signs of Doom
 | 3_5ds_20a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |French Twist
-| 3_5ds_20b_sherry.ydc | |French Twist
+| 3_5ds_20b_sherry.ydc | [Sherry LeBlanc](https://yugipedia.com/wiki/Sherry_LeBlanc)|French Twist
 | 3_5ds_21a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Edge of Elimination Part 1
-| 3_5ds_21b_andre.ydc | |The Edge of Elimination Part 1
+| 3_5ds_21b_andre.ydc | [Andre](https://yugipedia.com/wiki/Andre)|The Edge of Elimination Part 1
 | 3_5ds_22a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Edge of Elimination Part 2
-| 3_5ds_22b_breo.ydc | |The Edge of Elimination Part 2
+| 3_5ds_22b_breo.ydc | [Breo](https://yugipedia.com/wiki/Breo)|The Edge of Elimination Part 2
 | 3_5ds_23a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Edge of Elimination Part 3
-| 3_5ds_23b_jean.ydc | |The Edge of Elimination Part 3
-| 3_5ds_24a_jack.ydc | |Duel for Redemption
-| 3_5ds_24b_dragan.ydc | |Duel for Redemption
-| 3_5ds_25a_crow.ydc | |Tricking the Trickster
-| 3_5ds_25b_broder.ydc | |Tricking the Trickster
+| 3_5ds_23b_jean.ydc | [Jean](https://yugipedia.com/wiki/Jean)|The Edge of Elimination Part 3
+| 3_5ds_24a_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)|Duel for Redemption
+| 3_5ds_24b_dragan.ydc | [Dragan](https://yugipedia.com/wiki/Dragan)|Duel for Redemption
+| 3_5ds_25a_crow.ydc | [Crow Hogan](https://yugipedia.com/wiki/Crow_Hogan) |Tricking the Trickster
+| 3_5ds_25b_broder.ydc | [Broder](https://yugipedia.com/wiki/Broder) |Tricking the Trickster
 | 3_5ds_26a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Tricking the Trickster 2
-| 3_5ds_26b_halldor.ydc | |Tricking the Trickster 2
-| 3_5ds_27a_jack.ydc | |The Beginning of the End
-| 3_5ds_27b_lester.ydc | |The Beginning of the End
-| 3_5ds_28a_jack.ydc | |Dawn of the Machines
-| 3_5ds_28b_primo.ydc | |Dawn of the Machines
+| 3_5ds_26b_halldor.ydc | [Halldor](https://yugipedia.com/wiki/Halldor) |Tricking the Trickster 2
+| 3_5ds_27a_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)|The Beginning of the End
+| 3_5ds_27b_lester.ydc | [Lester](https://yugipedia.com/wiki/Lester) |The Beginning of the End
+| 3_5ds_28a_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)|Dawn of the Machines
+| 3_5ds_28b_primo.ydc | [Primo](https://yugipedia.com/wiki/Primo)|Dawn of the Machines
 | 3_5ds_29a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Victory or Doom
-| 3_5ds_29b_aporia.ydc | |Victory or Doom
+| 3_5ds_29b_aporia.ydc | [Aporia](https://yugipedia.com/wiki/Aporia) | Victory or Doom
 | 3_5Ds_30a_Yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Fight for the Future
-| 3_5Ds_30b_Jack.ydc | |Fight for the Future
+| 3_5Ds_30b_Jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas)|Fight for the Future
 | 3_5ds_dlc1a_yusei.ydc | [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo) |Hope
-| 3_5ds_dlc1b_antinomy.ydc | |Hope
-| 3_5ds_dlc2a_yusei.ydc | |Future Path
-| 3_5ds_dlc2b_zone.ydc | |Future Path
-| 3_5ds_hard_akiza.ydc | | Challenge
-| 3_5ds_hard_andre.ydc | | Challenge
-| 3_5ds_hard_antinomy.ydc | | Challenge
-| 3_5ds_hard_aporia.ydc | | Challenge
-| 3_5ds_hard_armstrong.ydc | | Challenge
-| 3_5ds_hard_bolt.ydc | | Challenge
-| 3_5ds_hard_breo.ydc | | Challenge
-| 3_5ds_hard_broder.ydc | | Challenge
-| 3_5ds_hard_carly.ydc | | Challenge
-| 3_5ds_hard_crow.ydc | | Challenge
-| 3_5ds_hard_devack.ydc | | Challenge
-| 3_5ds_hard_dragan.ydc | | Challenge
-| 3_5ds_hard_greiger.ydc | | Challenge
-| 3_5ds_hard_halldor.ydc | | Challenge
-| 3_5ds_hard_hunter.ydc | | Challenge
-| 3_5ds_hard_jack.ydc | | Challenge
-| 3_5ds_hard_jean.ydc | | Challenge
-| 3_5ds_hard_kalin.ydc | | Challenge
-| 3_5ds_hard_leo.ydc | | Challenge
-| 3_5ds_hard_lester.ydc | | Challenge
-| 3_5ds_hard_misty.ydc | | Challenge
-| 3_5ds_hard_primo.ydc | | Challenge
-| 3_5ds_hard_rex.ydc | | Challenge
-| 3_5ds_hard_roman.ydc | | Challenge
-| 3_5ds_hard_sayer.ydc | | Challenge
-| 3_5ds_hard_sherry.ydc | | Challenge
-| 3_5ds_hard_tetsu.ydc | | Challenge
+| 3_5ds_dlc1b_antinomy.ydc | [Antimony](https://yugipedia.com/wiki/Bruno)|Hope
+| 3_5ds_dlc2a_yusei.ydc | [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)|Future Path
+| 3_5ds_dlc2b_zone.ydc | [Z-One](https://yugipedia.com/wiki/Z-one)|Future Path
+| 3_5ds_hard_akiza.ydc | [Akiza Izinski](https://yugipedia.com/wiki/Akiza_Izinski)| Challenge
+| 3_5ds_hard_andre.ydc | [Andre](https://yugipedia.com/wiki/Andre) | Challenge
+| 3_5ds_hard_antinomy.ydc | [Antimony](https://yugipedia.com/wiki/Bruno)| Challenge
+| 3_5ds_hard_aporia.ydc | [Aporia](https://yugipedia.com/wiki/Aporia)| Challenge
+| 3_5ds_hard_armstrong.ydc | [Mr. Armstrong](https://yugipedia.com/wiki/Mr._Armstrong)| Challenge
+| 3_5ds_hard_bolt.ydc | [Bolt Tanner](https://yugipedia.com/wiki/Bolt_Tanner)| Challenge
+| 3_5ds_hard_breo.ydc | [Breo](https://yugipedia.com/wiki/Breo)| Challenge
+| 3_5ds_hard_broder.ydc | [Broder](https://yugipedia.com/wiki/Broder) | Challenge
+| 3_5ds_hard_carly.ydc | [Carly Carmine](https://yugipedia.com/wiki/Carly_Carmine)| Challenge
+| 3_5ds_hard_crow.ydc | [Crow Hogan](https://yugipedia.com/wiki/Crow_Hogan) | Challenge
+| 3_5ds_hard_devack.ydc | [Devack](https://yugipedia.com/wiki/Devack) | Challenge
+| 3_5ds_hard_dragan.ydc | [Dragan](https://yugipedia.com/wiki/Dragan) | Challenge
+| 3_5ds_hard_greiger.ydc | [Grieger](https://yugipedia.com/wiki/Greiger) | Challenge
+| 3_5ds_hard_halldor.ydc | [Halldor](https://yugipedia.com/wiki/Halldor) | Challenge
+| 3_5ds_hard_hunter.ydc | [Hunter](https://yugipedia.com/wiki/Hunter_Pace) | Challenge
+| 3_5ds_hard_jack.ydc | [Jack Atlas](https://yugipedia.com/wiki/Jack_Atlas) | Challenge
+| 3_5ds_hard_jean.ydc | [Jean](https://yugipedia.com/wiki/Jean) | Challenge
+| 3_5ds_hard_kalin.ydc | [Kalin](https://yugipedia.com/wiki/Kalin_Kessler)| Challenge
+| 3_5ds_hard_leo.ydc | [Leo](https://yugipedia.com/wiki/Leo) | Challenge
+| 3_5ds_hard_lester.ydc | [Lester](https://yugipedia.com/wiki/Lester) | Challenge
+| 3_5ds_hard_misty.ydc | [Misty](https://yugipedia.com/wiki/Misty_Tredwell) | Challenge
+| 3_5ds_hard_primo.ydc | [Primo](https://yugipedia.com/wiki/Primo) | Challenge
+| 3_5ds_hard_rex.ydc | [Rex Goodwin](https://yugipedia.com/wiki/Rex_Goodwin) | Challenge
+| 3_5ds_hard_roman.ydc | [Roman Goodwin](https://yugipedia.com/wiki/Roman_Goodwin) | Challenge
+| 3_5ds_hard_sayer.ydc | [Sayer](https://yugipedia.com/wiki/Sayer) | Challenge
+| 3_5ds_hard_sherry.ydc | [Sherry LeBlanc](https://yugipedia.com/wiki/Sherry_LeBlanc) | Challenge
+| 3_5ds_hard_tetsu.ydc | [Tetsu Trudge](https://yugipedia.com/wiki/Tetsu_Trudge) | Challenge
 | 3_5ds_hard_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  | Challenge
-| 3_5ds_hard_zone.ydc | | Challenge
+| 3_5ds_hard_zone.ydc | [Z-One](https://yugipedia.com/wiki/Z-one)| Challenge
 | 3_5ds_unlockdeck_1.ydc | 
 | 3_5ds_unlockdeck_2.ydc | 
 
@@ -372,51 +372,51 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - Arc-V
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| arcv_01a_yuya.ydc | |Swing Into Action
-| arcv_01b_sledgehammer.ydc | |Swing Into Action
-| arcv_02a_yuya.ydc | |Trade Bait
-| arcv_02b_shingo.ydc | |Trade Bait
-| arcv_03a_yuya.ydc | |Dueling with the Stars
-| arcv_03b_hokuto.ydc | |Dueling with the Stars
+| arcv_01a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Swing Into Action
+| arcv_01b_sledgehammer.ydc | [The Sledgehammer](https://yugipedia.com/wiki/The_Sledgehammer_(Legacy_of_the_Duelist)) |Swing Into Action
+| arcv_02a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Trade Bait
+| arcv_02b_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist))|Trade Bait
+| arcv_03a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Dueling with the Stars
+| arcv_03b_hokuto.ydc | [Dipper O'rion](https://yugipedia.com/wiki/Dipper_O%27rion_(Legacy_of_the_Duelist)) |Dueling with the Stars
 | arcv_04a_masumi.ydc | |You Show 'Em
-| arcv_04b_yuzu.ydc | |You Show 'Em
+| arcv_04b_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle)|You Show 'Em
 | arcv_05a_gogenzaka.ydc | |Going, Going, Gong
-| arcv_05b_yaiba.ydc | |Going, Going, Gong
-| arcv_06a_yuya.ydc | |A Date with Fate
+| arcv_05b_yaiba.ydc | [Kit Blade](https://yugipedia.com/wiki/Kit_Blade_(Legacy_of_the_Duelist))|Going, Going, Gong
+| arcv_06a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|A Date with Fate
 | arcv_06b_aurasentia.ydc | |A Date with Fate
-| arcv_07a_yuzu.ydc | |Fusion Foes
+| arcv_07a_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle)|Fusion Foes
 | arcv_07b_masumi.ydc | |Fusion Foes
 | arcv_08a_yuya.ydc | |The Pendulum Swings Both Ways
-| arcv_08b_shingo.ydc | |The Pendulum Swings Both Ways
-| arcv_09a_shayobsidian.ydc | |Making the Cut
-| arcv_09b_sora.ydc | |Making the Cut
-| arcv_10a_yugo.ydc | |A Dark Reflection
-| arcv_10b_yuto.ydc | |A Dark Reflection
+| arcv_08b_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist)) |The Pendulum Swings Both Ways
+| arcv_09a_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |Making the Cut
+| arcv_09b_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist))|Making the Cut
+| arcv_10a_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|A Dark Reflection
+| arcv_10b_yuto.ydc | [Yuto](https://yugipedia.com/wiki/Yuto)|A Dark Reflection
 | arcv_11a_celina.ydc | |Obelisk Assault
 | arcv_11b_dennismacfield.ydc | |Obelisk Assault
-| arcv_12a_tsukikage.ydc |  |Battlefronts
+| arcv_12a_tsukikage.ydc | [Moon Shadow](https://yugipedia.com/wiki/Moon_Shadow_(Legacy_of_the_Duelist)) |Battlefronts
 | arcv_12b_obeliskforce.ydc |  |Battlefronts
-| arcv_13a_yuya.ydc | |Fighting for Fun
-| arcv_13b_sora.ydc | |Fighting for Fun
-| arcv_14a_yugo.ydc | |City 'Scape
+| arcv_13a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Fighting for Fun
+| arcv_13b_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist))|Fighting for Fun
+| arcv_14a_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|City 'Scape
 | arcv_14b_duelchaser227.ydc | |City 'Scape
 | arcv_15a_crowhoganarcv.ydc | |Crow's Crew
 | arcv_15b_gogenzaka.ydc | |Crow's Crew
-| arcv_16a_yuzu.ydc | |A Concerted Effort
+| arcv_16a_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle)|A Concerted Effort
 | arcv_16b_chojiro.ydc | |A Concerted Effort
 | arcv_17a_shayobsidian.ydc | |Turbotainers
 | arcv_17b_dennismacfield.ydc | |Turbotainers
 | arcv_18a_crowhoganarcv.ydc | |Battle Birds
-| arcv_18b_shayobsidian.ydc | |Battle Birds
-| arcv_19a_yuya.ydc | |The Many Dimensions of Yuya
+| arcv_18b_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |Battle Birds
+| arcv_19a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|The Many Dimensions of Yuya
 | arcv_19b_crowhoganarcv.ydc | |The Many Dimensions of Yuya
-| arcv_20a_yugo.ydc | |Chain Game
+| arcv_20a_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|Chain Game
 | arcv_20b_yuri.ydc | |Chain Game
-| arcv_21a_yuya.ydc | |Friendship Finale
+| arcv_21a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Friendship Finale
 | arcv_21b_jackatlasarcv.ydc | |Friendship Finale
 | arcv_22a_declanakaba.ydc | |A Vicious Cycle
 | arcv_22b_jeanmichelroget.ydc | |A Vicious Cycle
-| arcv_23a_yuya.ydc | |Rush to Revenge
+| arcv_23a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Rush to Revenge
 | arcv_23b_kitetenjoarcv.ydc | |Rush to Revenge
 | arcv_24a_alexisrhodesarcv.ydc | |Rise of the Resistance
 | arcv_24b_obeliskforce.ydc | |Rise of the Resistance
@@ -425,19 +425,19 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_26a_kitetenjoarcv.ydc | |All Duel Hands on Deck
 | arcv_26b_dennismacfield.ydc | |All Duel Hands on Deck
 | arcv_27a_rin.ydc | |Grip of the Parasite
-| arcv_27b_yugo.ydc | |Grip of the Parasite
-| arcv_28a_shayobsidian.ydc | |Family Face Off
+| arcv_27b_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|Grip of the Parasite
+| arcv_28a_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |Family Face Off
 | arcv_28b_lulu.ydc | |Family Face Off
-| arcv_29a_yuri.ydc | |The Greedy Venomous Dragon
-| arcv_29b_yugo.ydc | |The Greedy Venomous Dragon
-| arcv_30a_yuya.ydc | |Time to Reunite
-| arcv_30b_yuri.ydc | |Time to Reunite
+| arcv_29a_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri)|The Greedy Venomous Dragon
+| arcv_29b_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|The Greedy Venomous Dragon
+| arcv_30a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Time to Reunite
+| arcv_30b_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri) |Time to Reunite
 | arcv_31a_declanakaba.ydc | |Pendulum of the Soul
 | arcv_31b_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC)| Pendulum of the Soul 
-| arcv_32a_yuya.ydc | |One Last Duel
+| arcv_32a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|One Last Duel
 | arcv_32b_declanakaba.ydc | |One Last Duel
-| arcv_33a_yuya.ydc | |That's a Wrap!
-| arcv_33b_yusho.ydc | |That's a Wrap!
+| arcv_33a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|That's a Wrap!
+| arcv_33b_yusho.ydc | [Yusho Sakaki](https://yugipedia.com/wiki/Yusho_Sakaki)|That's a Wrap!
 | arcv_hard_alexisrhodesarcv.ydc | 
 | arcv_hard_asterphoenixarcv.ydc | 
 | arcv_hard_aurasentia.ydc | 
@@ -448,7 +448,7 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_hard_dennismacfield.ydc | 
 | arcv_hard_duelchaser227.ydc | 
 | arcv_hard_gogenzaka.ydc | 
-| arcv_hard_hokuto.ydc | 
+| arcv_hard_hokuto.ydc | [Dipper O'rion](https://yugipedia.com/wiki/Dipper_O%27rion_(Legacy_of_the_Duelist)) | 
 | arcv_hard_jackatlasarcv.ydc | 
 | arcv_hard_jeanmichelroget.ydc | 
 | arcv_hard_kitetenjoarcv.ydc | 
@@ -456,14 +456,14 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_hard_masumi.ydc | 
 | arcv_hard_obeliskforce.ydc | 
 | arcv_hard_rin.ydc | 
-| arcv_hard_shayobsidian.ydc | 
-| arcv_hard_shingo.ydc | 
-| arcv_hard_sledgehammer.ydc | 
-| arcv_hard_sora.ydc | 
-| arcv_hard_tsukikage.ydc | 
-| arcv_hard_yaiba.ydc | 
-| arcv_hard_yugo.ydc | 
-| arcv_hard_yuri.ydc | 
+| arcv_hard_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |
+| arcv_hard_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist)) |
+| arcv_hard_sledgehammer.ydc | [The Sledgehammer](https://yugipedia.com/wiki/The_Sledgehammer_(Legacy_of_the_Duelist)) |
+| arcv_hard_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist)) |
+| arcv_hard_tsukikage.ydc | [Moon Shadow](https://yugipedia.com/wiki/Moon_Shadow_(Legacy_of_the_Duelist)) |
+| arcv_hard_yaiba.ydc | [Kit Blade](https://yugipedia.com/wiki/Kit_Blade_(Legacy_of_the_Duelist)) |
+| arcv_hard_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo) |
+| arcv_hard_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri) |
 | arcv_hard_yusho.ydc | [Yusho Sakaki](https://yugipedia.com/wiki/Yusho_Sakaki) |
 | arcv_hard_yuto.ydc | [Yuto](https://yugipedia.com/wiki/Yuto) |
 | arcv_hard_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki) |
@@ -613,88 +613,88 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - Other
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| bp1_draft_eu001.ydc | 
-| bp1_draft_eu002.ydc | 
-| bp1_draft_eu003.ydc | 
-| bp1_draft_eu004.ydc | 
-| bp1_draft_eu005.ydc | 
-| bp1_draft_eu006.ydc | 
-| bp1_draft_eu007.ydc | 
-| bp1_draft_eu008.ydc | 
-| bp1_draft_eu009.ydc | 
-| bp1_draft_eu010.ydc | 
-| bp1_draft_us001.ydc | 
-| bp1_draft_us002.ydc | 
-| bp1_draft_us003.ydc | 
-| bp1_draft_us004.ydc | 
-| bp1_draft_us005.ydc | 
-| bp1_draft_us006.ydc | 
-| bp1_draft_us007.ydc | 
-| bp1_draft_us008.ydc | 
-| bp1_draft_us009.ydc | 
-| bp1_draft_us010.ydc | 
-| bp1_sealed_us001.ydc | 
-| bp1_sealed_us002.ydc | 
-| bp1_sealed_us003.ydc | 
-| bp1_sealed_us004.ydc | 
-| bp1_sealed_us005.ydc | 
-| bp1_sealed_us006.ydc | 
-| bp1_sealed_us007.ydc | 
-| bp1_sealed_us008.ydc | 
-| bp1_sealed_us009.ydc | 
-| bp1_sealed_us010.ydc | 
-| BP2RD2_Draft_EU001.ydc | 
-| BP2RD2_Draft_EU002.ydc | 
-| BP2RD2_Draft_EU003.ydc | 
-| BP2RD2_Draft_EU004.ydc | 
-| BP2RD2_Draft_EU005.ydc | 
-| BP2RD2_Draft_EU006.ydc | 
-| BP2RD2_Draft_EU007.ydc | 
-| BP2RD2_Draft_EU008.ydc | 
-| BP2RD2_Draft_EU009.ydc | 
-| BP2RD2_Draft_EU010.ydc | 
-| bp2rd2_draft_us001.ydc | 
-| BP2RD2_Draft_US002.ydc | 
-| BP2RD2_Draft_US003.ydc | 
-| BP2RD2_Draft_US004.ydc | 
-| BP2RD2_Draft_US005.ydc | 
-| BP2RD2_Draft_US006.ydc | 
-| BP2RD2_Draft_US007.ydc | 
-| BP2RD2_Draft_US008.ydc | 
-| BP2RD2_Draft_US009.ydc | 
-| BP2RD2_Draft_US010.ydc | 
-| bp2_draft_eu001.ydc | 
-| bp2_draft_eu002.ydc | 
-| bp2_draft_eu003.ydc | 
-| bp2_draft_eu004.ydc | 
-| bp2_draft_eu005.ydc | 
-| bp2_draft_eu006.ydc | 
-| bp2_draft_eu007.ydc | 
-| bp2_draft_eu008.ydc | 
-| bp2_draft_eu009.ydc | 
-| bp2_draft_eu010.ydc | 
-| bp2_draft_eu011.ydc | 
-| bp2_draft_us001.ydc | 
-| bp2_draft_us002.ydc | 
-| bp2_draft_us003.ydc | 
-| bp2_draft_us004.ydc | 
-| bp2_draft_us005.ydc | 
-| bp2_draft_us006.ydc | 
-| bp2_draft_us007.ydc | 
-| bp2_draft_us008.ydc | 
-| bp2_draft_us009.ydc | 
-| bp2_draft_us010.ydc | 
-| bp2_draft_us011.ydc | 
-| bp2_sealed_001.ydc | 
-| bp2_sealed_002.ydc | 
-| bp2_sealed_003.ydc | 
-| bp2_sealed_004.ydc | 
-| bp2_sealed_005.ydc | 
-| bp2_sealed_006.ydc | 
-| bp2_sealed_007.ydc | 
-| bp2_sealed_008.ydc | 
-| bp2_sealed_009.ydc | 
-| bp2_sealed_010.ydc | 
+| bp1_draft_eu001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_eu010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_draft_us010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp1_sealed_us010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_EU010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2rd2_draft_us001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| BP2RD2_Draft_US010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_eu011.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_draft_us011.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_001.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_002.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_003.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_004.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_005.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_006.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_007.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| bp2_sealed_010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
 | burn.ydc | 
 | dlc2_arcv_atlas_yuya_bonus_dinomist.ydc | 
 | dlc2_arcv_atlas_yuya_bonus_newreddragonarchfiend.ydc | 
@@ -733,10 +733,10 @@ This table will highlight usage in the game, and when you should expect to verse
 | gx_leaders_maximillionpegasus_velliancrowler_b.ydc | 
 | gx_leaders_zanetruesdale_sheppard_a.ydc | 
 | gx_leaders_zanetruesdale_sheppard_b.ydc | 
-| initialdeck_1classic.ydc | 
-| initialdeck_2gx.ydc | 
-| initialdeck_3_5ds.ydc | 
-| initialdeck_4zexal.ydc | 
-| initialdeck_5arcv.ydc | 
+| initialdeck_1classic.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_2gx.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_3_5ds.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_4zexal.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_5arcv.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
 | placeholder_deck_a.ydc | 
 | placeholder_deck_b.ydc | 
