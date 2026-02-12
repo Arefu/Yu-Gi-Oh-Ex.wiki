@@ -245,7 +245,7 @@ This table will highlight usage in the game, and when you should expect to verse
 | 3_5ds_28b_primo.ydc | |Dawn of the Machines
 | 3_5ds_29a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Victory or Doom
 | 3_5ds_29b_aporia.ydc | |Victory or Doom
-| 3_5Ds_30a_Yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo) |Fight for the Future
+| 3_5Ds_30a_Yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Fight for the Future
 | 3_5Ds_30b_Jack.ydc | |Fight for the Future
 | 3_5ds_dlc1a_yusei.ydc | [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo) |Hope
 | 3_5ds_dlc1b_antinomy.ydc | |Hope
