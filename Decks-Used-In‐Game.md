@@ -123,8 +123,12 @@ This table will highlight usage in the game, and when you should expect to verse
 | 2gx_13b_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | The Graduation Match
 | 2gx_14a_aster.ydc | [Aster Phoenix](https://yugipedia.com/wiki/Aster_Phoenix) | A New Breed of Hero
 | 2gx_14b_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | A New Breed of Hero
+| gx_leaders_zanetruesdale_sheppard_a.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | Schooling the Master
+| gx_leaders_zanetruesdale_sheppard_b.ydc | [Sheppard](https://yugipedia.com/wiki/Chancellor_Sheppard) |Schooling the Master
 | 2gx_15a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Blinded by the Light
 | 2gx_15b_chazz.ydc | [Chazz Princeton](https://yugipedia.com/wiki/Chazz_Princeton) | Blinded by the Light
+| gx_leaders_maximillionpegasus_velliancrowler_a.ydc | [Maximillion Pegasus](https://yugipedia.com/wiki/Maximillion_Pegasus)| Duel for Hire
+| gx_leaders_maximillionpegasus_velliancrowler_b.ydc | [Velian Crowler](https://yugipedia.com/wiki/Vellian_Crowler) | Duel for Hire
 | 2gx_16a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Heart of Ice
 | 2gx_16b_alexis.ydc | [Alexis](https://yugipedia.com/wiki/Alexis_Rhodes) | Heart of Ice
 | 2gx_17a_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | Tough Love
@@ -286,86 +290,84 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - Zexal
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| 4zexal_01a_yumatsukumo.ydc | |Go with the Flow
-| 4zexal_01b_shark.ydc | |Go with the Flow
-| 4zexal_02a_yuma.ydc | |Flipping Out
-| 4zexal_02b_flip.ydc | |Flipping Out
-| 4zexal_03a_yuma.ydc | |The Sparrow
-| 4zexal_03b_nelson.ydc | |The Sparrow
-| 4zexal_04a_yuma.ydc | |Feline Frenzy
-| 4zexal_04b_cathy.ydc | |Feline Frenzy
-| 4zexal_05a_yuma.ydc | |Love Hurts
-| 4zexal_05b_anna.ydc | |Love Hurts
-| 4zexal_06a_yuma.ydc | |Double Jeopardy
-| 4zexal_06b_dextra.ydc | |Double Jeopardy
-| 4zexal_07a_kite.ydc | |The Dragon Awakens
-| 4zexal_07b_trey.ydc | |The Dragon Awakens
-| 4zexal_08a_kite.ydc | |Cosmic Chaos
-| 4zexal_08b_quinton.ydc | |Cosmic Chaos
-| 4zexal_09a_shark.ydc | |Swimming with Sharks
-| 4zexal_09b_quattro.ydc | |Swimming with Sharks
-| 4zexal_10a_yuma.ydc | |Rockin' and Rollin'
-| 4zexal_10b_nistro.ydc | |Rockin' and Rollin'
-| 4zexal_11a_yuma.ydc | |Duel of Destiny
-| 4zexal_11b_shark.ydc | |Duel of Destiny
-| 4zexal_12a_yuma.ydc | |Sphere of Fear
-| 4zexal_12b_vetrix.ydc | |Sphere of Fear
-| 4zexal_13a_yuma.ydc | |A Trio's Challenge
-| 4zexal_13b_drfaker.ydc | |A Trio's Challenge
-| 4zexal_14a_yuma.ydc | |Counter Offensive
-| 4zexal_14b_alito.ydc | |Counter Offensive
-| 4zexal_15a_ray.ydc | |Dual Duel
-| 4zexal_15b_girag.ydc | |Dual Duel
-| 4zexal_16a_shark.ydc | |Search for Shadows, Pt. 1
-| 4zexal_16b_dumon.ydc | |Search for Shadows, Pt. 1
-| 4zexal_17a_kite.ydc | |Search for Shadows, Pt. 2
-| 4zexal_17b_mizar.ydc | |Search for Shadows, Pt. 2
-| 4zexal_18a_yuma.ydc | |Search for Shadows, Pt. 3
-| 4zexal_18b_vector.ydc | |Search for Shadows, Pt. 3
-| 4zexal_19a_yuma.ydc | |Barian Vengeance
-| 4zexal_19b_nistro.ydc | |Barian Vengeance
-| 4zexal_20a_shark.ydc | |A Sea of Troubles
-| 4zexal_20b_rio.ydc | |A Sea of Troubles
-| 4zexal_21a_nash.ydc | |Clash of the Emperors
-| 4zexal_21b_vector.ydc | |Clash of the Emperors
-| 4zexal_22a_yuma.ydc | |The New World
-| 4zexal_22b_donthousand.ydc | |The New World
-| 4zexal_23a_yuma.ydc | |The Battle of Three Worlds
-| 4zexal_23b_nash.ydc | |The Battle of Three Worlds
-| 4zexal_24a_yuma.ydc | |Forever ZEXAL
-| 4zexal_24b_astral.ydc | |Forever ZEXAL
-| 4zexal_dlc1a_bronk.ydc | |Roots of the Problem
-| 4zexal_dlc1b_darkmist.ydc | |Roots of the Problem
-| 4zexal_dlc2a_yuma.ydc | 
-| 4zexal_dlc2b_darkmist.ydc | 
-| 4zexal_hard_alito.ydc | | Challenge
-| 4zexal_hard_anna.ydc | | Challenge
-| 4zexal_hard_astral.ydc | | Challenge
-| 4zexal_hard_bronk.ydc | | Challenge
-| 4zexal_hard_cathy.ydc | | Challenge
-| 4zexal_hard_darkmist.ydc | | Challenge
-| 4zexal_hard_dextra.ydc | | Challenge
-| 4zexal_hard_donthousand.ydc | | Challenge
-| 4zexal_hard_drfaker.ydc | | Challenge
-| 4zexal_hard_dumon.ydc | | Challenge
-| 4zexal_hard_flip.ydc | | Challenge
-| 4zexal_hard_girag.ydc | | Challenge
-| 4zexal_hard_kite.ydc | | Challenge
-| 4zexal_hard_mizar.ydc | | Challenge
-| 4zexal_hard_nash.ydc | | Challenge
-| 4zexal_hard_nelson.ydc | | Challenge
-| 4zexal_hard_nistro.ydc | | Challenge
-| 4zexal_hard_quattro.ydc | | Challenge
-| 4zexal_hard_quinton.ydc | | Challenge
-| 4zexal_hard_ray.ydc | | Challenge
-| 4zexal_hard_rio.ydc | | Challenge
-| 4zexal_hard_shark.ydc | | Challenge
-| 4zexal_hard_trey.ydc | | Challenge
-| 4zexal_hard_vector.ydc | | Challenge
-| 4zexal_hard_vetrix.ydc | | Challenge
-| 4zexal_hard_yuma.ydc | | Challenge
-| 4zexal_hard_zexal.ydc | | Challenge
-| 4zexal_hard_zexaliii.ydc | | Challenge
+| 4zexal_01a_yumatsukumo.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo) |Go with the Flow
+| 4zexal_01b_shark.ydc | [Shark](https://yugipedia.com/wiki/Reginald_Kastle) |Go with the Flow
+| 4zexal_02a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo) |Flipping Out
+| 4zexal_02b_flip.ydc | [Flip Turner](https://yugipedia.com/wiki/Flip_Turner) |Flipping Out
+| 4zexal_03a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|The Sparrow
+| 4zexal_03b_nelson.ydc | [Nelson Andrews](https://yugipedia.com/wiki/Nelson_Andrews) |The Sparrow
+| 4zexal_04a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Feline Frenzy
+| 4zexal_04b_cathy.ydc | [Cathy Katherine](https://yugipedia.com/wiki/Cathy_Katherine) |Feline Frenzy
+| 4zexal_dlc1a_bronk.ydc | [Bronk Stone](https://yugipedia.com/wiki/Bronk_Stone) |Roots of the Problem
+| 4zexal_dlc1b_darkmist.ydc | [Astral](https://yugipedia.com/wiki/Astral) |Roots of the Problem
+| 4zexal_05a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Love Hurts
+| 4zexal_05b_anna.ydc | [Anna Kaboom](https://yugipedia.com/wiki/Anna_Kaboom) |Love Hurts
+| 4zexal_06a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Double Jeopardy
+| 4zexal_06b_dextra.ydc | [Dextra](https://yugipedia.com/wiki/Dextra) |Double Jeopardy
+| 4zexal_07a_kite.ydc | [Kite Tenjo](https://yugipedia.com/wiki/Kite_Tenjo) |The Dragon Awakens
+| 4zexal_07b_trey.ydc | [Trey](https://yugipedia.com/wiki/Trey) |The Dragon Awakens
+| 4zexal_08a_kite.ydc | [Kite Tenjo](https://yugipedia.com/wiki/Kite_Tenjo) |Cosmic Chaos
+| 4zexal_08b_quinton.ydc | [Quinton](https://yugipedia.com/wiki/Quinton) |Cosmic Chaos
+| 4zexal_09a_shark.ydc | [Shark](https://yugipedia.com/wiki/Reginald_Kastle) |Swimming with Sharks
+| 4zexal_09b_quattro.ydc | [Quattro](https://yugipedia.com/wiki/Quattro)  |Swimming with Sharks
+| 4zexal_10a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Rockin' and Rollin'
+| 4zexal_10b_nistro.ydc | [Nistro](https://yugipedia.com/wiki/Nistro)  |Rockin' and Rollin'
+| 4zexal_11a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Duel of Destiny
+| 4zexal_11b_shark.ydc | [Shark](https://yugipedia.com/wiki/Reginald_Kastle) |Duel of Destiny
+| 4zexal_12a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Sphere of Fear
+| 4zexal_12b_vetrix.ydc | [Vetrix](https://yugipedia.com/wiki/Vetrix) |Sphere of Fear
+| 4zexal_13a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo) |A Trio's Challenge
+| 4zexal_13b_drfaker.ydc | [Dr. Faker](https://yugipedia.com/wiki/Dr._Faker) |A Trio's Challenge
+| 4zexal_14a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Counter Offensive
+| 4zexal_14b_alito.ydc | [Alito](https://yugipedia.com/wiki/Alito) |Counter Offensive
+| 4zexal_15a_ray.ydc | [Ray](https://yugipedia.com/wiki/Vector) |Dual Duel
+| 4zexal_15b_girag.ydc | [Girag](https://yugipedia.com/wiki/Girag) |Dual Duel
+| 4zexal_16a_shark.ydc | [Shark](https://yugipedia.com/wiki/Reginald_Kastle) |Search for Shadows, Pt. 1
+| 4zexal_16b_dumon.ydc | [Dumon](https://yugipedia.com/wiki/Dumon)  |Search for Shadows, Pt. 1
+| 4zexal_17a_kite.ydc | [Kite Tenjo](https://yugipedia.com/wiki/Kite_Tenjo) |Search for Shadows, Pt. 2
+| 4zexal_17b_mizar.ydc | [Mizar](https://yugipedia.com/wiki/Mizar)  |Search for Shadows, Pt. 2
+| 4zexal_18a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Search for Shadows, Pt. 3
+| 4zexal_18b_vector.ydc | [Vector](https://yugipedia.com/wiki/Vector) |Search for Shadows, Pt. 3
+| 4zexal_19a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Barian Vengeance
+| 4zexal_19b_nistro.ydc | [Nistro](https://yugipedia.com/wiki/Nistro)  |Barian Vengeance
+| 4zexal_20a_shark.ydc | [Shark](https://yugipedia.com/wiki/Reginald_Kastle) |A Sea of Troubles
+| 4zexal_20b_rio.ydc | [Rio Kastle](https://yugipedia.com/wiki/Rio_Kastle)  |A Sea of Troubles
+| 4zexal_21a_nash.ydc | [Nash](https://yugipedia.com/wiki/Reginald_Kastle) |Clash of the Emperors
+| 4zexal_21b_vector.ydc | [Vector](https://yugipedia.com/wiki/Vector) |Clash of the Emperors
+| 4zexal_22a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|The New World
+| 4zexal_22b_donthousand.ydc | [Don Thousand](https://yugipedia.com/wiki/Don_Thousand) |The New World
+| 4zexal_23a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|The Battle of Three Worlds
+| 4zexal_23b_nash.ydc | [Nash](https://yugipedia.com/wiki/Reginald_Kastle) |The Battle of Three Worlds
+| 4zexal_24a_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)|Forever ZEXAL
+| 4zexal_24b_astral.ydc | [Astral](https://yugipedia.com/wiki/Astral) |Forever ZEXAL
+| 4zexal_hard_alito.ydc | [Alito](https://yugipedia.com/wiki/Alito) | Challenge
+| 4zexal_hard_anna.ydc | [Anna Kaboom](https://yugipedia.com/wiki/Anna_Kaboom) | Challenge
+| 4zexal_hard_astral.ydc | [Astral](https://yugipedia.com/wiki/Astral) | Challenge
+| 4zexal_hard_bronk.ydc | [Bronk Stone](https://yugipedia.com/wiki/Bronk_Stone) | Challenge
+| 4zexal_hard_cathy.ydc | [Cathy Katherine](https://yugipedia.com/wiki/Cathy_Katherine)  | Challenge
+| 4zexal_hard_darkmist.ydc | [Number 96](https://yugipedia.com/wiki/Number_96_(character)) | Challenge
+| 4zexal_hard_dextra.ydc | [Dextra](https://yugipedia.com/wiki/Dextra) | Challenge
+| 4zexal_hard_donthousand.ydc | [Don Thousand](https://yugipedia.com/wiki/Don_Thousand) | Challenge
+| 4zexal_hard_drfaker.ydc | [Dr. Faker](https://yugipedia.com/wiki/Dr._Faker)| Challenge
+| 4zexal_hard_dumon.ydc | [Dumon](https://yugipedia.com/wiki/Dumon) | Challenge
+| 4zexal_hard_flip.ydc | [Flip Turner](https://yugipedia.com/wiki/Flip_Turner) | Challenge
+| 4zexal_hard_girag.ydc | [Girag](https://yugipedia.com/wiki/Girag) | Challenge
+| 4zexal_hard_kite.ydc | [Kite Tenjo](https://yugipedia.com/wiki/Kite_Tenjo) | Challenge
+| 4zexal_hard_mizar.ydc | [Mizar](https://yugipedia.com/wiki/Mizar) | Challenge
+| 4zexal_hard_nash.ydc | [Nash](https://yugipedia.com/wiki/Reginald_Kastle) | Challenge
+| 4zexal_hard_nelson.ydc | [Nelson Andrews](https://yugipedia.com/wiki/Nelson_Andrews) | Challenge
+| 4zexal_hard_nistro.ydc | [Nistro](https://yugipedia.com/wiki/Nistro) | Challenge
+| 4zexal_hard_quattro.ydc | [Quattro](https://yugipedia.com/wiki/Quattro) | Challenge
+| 4zexal_hard_quinton.ydc | [Quinton](https://yugipedia.com/wiki/Quinton) | Challenge
+| 4zexal_hard_ray.ydc | [Ray](https://yugipedia.com/wiki/Vector)| Challenge
+| 4zexal_hard_rio.ydc | [Rio Kastle](https://yugipedia.com/wiki/Rio_Kastle) | Challenge
+| 4zexal_hard_shark.ydc | [Shark](https://yugipedia.com/wiki/Reginald_Kastle) | Challenge
+| 4zexal_hard_trey.ydc | [Trey](https://yugipedia.com/wiki/Trey) | Challenge
+| 4zexal_hard_vector.ydc | [Vector](https://yugipedia.com/wiki/Vector) | Challenge
+| 4zexal_hard_vetrix.ydc | [Vetrix](https://yugipedia.com/wiki/Vetrix) | Challenge
+| 4zexal_hard_yuma.ydc | [Yuma Tsukumo](https://yugipedia.com/wiki/Yuma_Tsukumo)| Challenge
+| 4zexal_hard_zexal.ydc | [Zexal](https://yugipedia.com/wiki/ZEXAL_(power)) | Challenge
+| 4zexal_hard_zexaliii.ydc | [Zexal III](https://yugipedia.com/wiki/ZEXAL_III) | Challenge
 | 4zexal_unlockdeck_1.ydc | 
 | 4zexal_unlockdeck_2.ydc | 
 
@@ -469,67 +471,8 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_hard_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki) | Challenge
 | arcv_hard_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle) | Challenge
 | arcv_hard_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC) | Challenge
-| arcv_1a_yuya.ydc | 
-| arcv_1b_gogenzaka.ydc | 
-| arcv_atlas_yuya_yuya_jackatlas_a.ydc | 
-| arcv_atlas_yuya_yuya_jackatlas_b.ydc | 
-| arcv_championship_tsukikage_aurasentia_a.ydc | 
-| arcv_championship_tsukikage_aurasentia_b.ydc | 
-| arcv_championship_yuya_aurasentia_a.ydc | 
-| arcv_championship_yuya_aurasentia_b.ydc | 
-| arcv_declan_celina_declanakaba_celina_a.ydc | 
-| arcv_declan_celina_declanakaba_celina_b.ydc | 
-| arcv_declan_celina_yuya_declanakaba_a.ydc | 
-| arcv_declan_celina_yuya_declanakaba_b.ydc | 
-| arcv_dlc1a_hard_yuya.ydc | 
-| arcv_dlc1a_yuya.ydc | 
-| arcv_dlc2a_hard_yuto.ydc | 
-| arcv_dlc2a_yuto.ydc | 
-| arcv_dlc2b_hard_shingo.ydc | 
-| arcv_dlc2b_shingo.ydc | 
-| arcv_dlc3a_hard_sora.ydc | 
-| arcv_dlc3a_sora.ydc | 
-| arcv_dlc3b_hard_hokuto.ydc | 
-| arcv_dlc3b_hokuto.ydc | 
-| arcv_dlc3_1a_yuya.ydc | 
-| arcv_dlc3_1b_hard_sora.ydc | 
-| arcv_dlc3_1b_sora.ydc | 
-| arcv_dlc3_2a_yuya.ydc | 
-| arcv_dlc3_2b_hard_hokuto.ydc | 
-| arcv_dlc3_2b_hokuto.ydc | 
-| arcv_dlc4a_hard_yuzu.ydc | 
-| arcv_dlc4a_yuzu.ydc | 
-| arcv_dlc4b_hard_masumi.ydc | 
-| arcv_dlc4b_masumi.ydc | 
-| arcv_dlc5a_gogenzaka.ydc | 
-| arcv_dlc5a_hard_gogenzaka.ydc | 
-| arcv_dlc5b_hard_yaiba.ydc | 
-| arcv_dlc5b_yaiba.ydc | 
-| arcv_shay_dennis_shayobsidian_dennismacfield_a.ydc | 
-| arcv_shay_dennis_shayobsidian_dennismacfield_b.ydc | 
-| arcv_unlock1a.ydc | 
-| arcv_unlock2a.ydc | 
-| arcv_unlock2b.ydc | 
-| arcv_unlock3a.ydc | 
-| arcv_unlock3b.ydc | 
-| arcv_unlock4a.ydc | 
-| arcv_unlock4b.ydc | 
-| arcv_unlock5a.ydc | 
-| arcv_unlock5b.ydc | 
-| arcv_xover_celina_dennismacfield_a.ydc | 
-| arcv_xover_celina_dennismacfield_b.ydc | 
-| arcv_xover_crowhogan_gogenzaka_a.ydc | 
-| arcv_xover_crowhogan_gogenzaka_b.ydc | 
-| arcv_xover_crowhogan_shayobsidian_a.ydc | 
-| arcv_xover_crowhogan_shayobsidian_b.ydc | 
-| arcv_xover_shayobsidian_sora_a.ydc | 
-| arcv_xover_shayobsidian_sora_b.ydc | 
-| arcv_xover_yugo_celina_a.ydc | 
-| arcv_xover_yugo_celina_b.ydc | 
-| arcv_yugo_synchro_yugo_duelchaser227_a.ydc | 
-| arcv_yugo_synchro_yugo_duelchaser227_b.ydc | 
-| arcv_yuya_crow_yuya_crowhogan_a.ydc | 
-| arcv_yuya_crow_yuya_crowhogan_b.ydc | 
+| 4zexal_dlc2a_yuma.ydc | |
+| 4zexal_dlc2b_darkmist.ydc | | 
 
 ## Yu-Gi-Oh - VRAINS
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
@@ -695,6 +638,72 @@ This table will highlight usage in the game, and when you should expect to verse
 | bp2_sealed_008.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
 | bp2_sealed_009.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
 | bp2_sealed_010.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Battle Pack
+| initialdeck_1classic.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_2gx.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_3_5ds.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_4zexal.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| initialdeck_5arcv.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
+| arcv_1a_yuya.ydc | 
+| arcv_1b_gogenzaka.ydc | 
+| arcv_atlas_yuya_yuya_jackatlas_a.ydc | 
+| arcv_atlas_yuya_yuya_jackatlas_b.ydc | 
+| arcv_championship_tsukikage_aurasentia_a.ydc | 
+| arcv_championship_tsukikage_aurasentia_b.ydc | 
+| arcv_championship_yuya_aurasentia_a.ydc | 
+| arcv_championship_yuya_aurasentia_b.ydc | 
+| arcv_declan_celina_declanakaba_celina_a.ydc | 
+| arcv_declan_celina_declanakaba_celina_b.ydc | 
+| arcv_declan_celina_yuya_declanakaba_a.ydc | 
+| arcv_declan_celina_yuya_declanakaba_b.ydc | 
+| arcv_dlc1a_hard_yuya.ydc | 
+| arcv_dlc1a_yuya.ydc | 
+| arcv_dlc2a_hard_yuto.ydc | 
+| arcv_dlc2a_yuto.ydc | 
+| arcv_dlc2b_hard_shingo.ydc | 
+| arcv_dlc2b_shingo.ydc | 
+| arcv_dlc3a_hard_sora.ydc | 
+| arcv_dlc3a_sora.ydc | 
+| arcv_dlc3b_hard_hokuto.ydc | 
+| arcv_dlc3b_hokuto.ydc | 
+| arcv_dlc3_1a_yuya.ydc | 
+| arcv_dlc3_1b_hard_sora.ydc | 
+| arcv_dlc3_1b_sora.ydc | 
+| arcv_dlc3_2a_yuya.ydc | 
+| arcv_dlc3_2b_hard_hokuto.ydc | 
+| arcv_dlc3_2b_hokuto.ydc | 
+| arcv_dlc4a_hard_yuzu.ydc | 
+| arcv_dlc4a_yuzu.ydc | 
+| arcv_dlc4b_hard_masumi.ydc | 
+| arcv_dlc4b_masumi.ydc | 
+| arcv_dlc5a_gogenzaka.ydc | 
+| arcv_dlc5a_hard_gogenzaka.ydc | 
+| arcv_dlc5b_hard_yaiba.ydc | 
+| arcv_dlc5b_yaiba.ydc | 
+| arcv_shay_dennis_shayobsidian_dennismacfield_a.ydc | 
+| arcv_shay_dennis_shayobsidian_dennismacfield_b.ydc | 
+| arcv_unlock1a.ydc | 
+| arcv_unlock2a.ydc | 
+| arcv_unlock2b.ydc | 
+| arcv_unlock3a.ydc | 
+| arcv_unlock3b.ydc | 
+| arcv_unlock4a.ydc | 
+| arcv_unlock4b.ydc | 
+| arcv_unlock5a.ydc | 
+| arcv_unlock5b.ydc | 
+| arcv_xover_celina_dennismacfield_a.ydc | 
+| arcv_xover_celina_dennismacfield_b.ydc | 
+| arcv_xover_crowhogan_gogenzaka_a.ydc | 
+| arcv_xover_crowhogan_gogenzaka_b.ydc | 
+| arcv_xover_crowhogan_shayobsidian_a.ydc | 
+| arcv_xover_crowhogan_shayobsidian_b.ydc | 
+| arcv_xover_shayobsidian_sora_a.ydc | 
+| arcv_xover_shayobsidian_sora_b.ydc | 
+| arcv_xover_yugo_celina_a.ydc | 
+| arcv_xover_yugo_celina_b.ydc | 
+| arcv_yugo_synchro_yugo_duelchaser227_a.ydc | 
+| arcv_yugo_synchro_yugo_duelchaser227_b.ydc | 
+| arcv_yuya_crow_yuya_crowhogan_a.ydc | 
+| arcv_yuya_crow_yuya_crowhogan_b.ydc | 
 | burn.ydc | 
 | dlc2_arcv_atlas_yuya_bonus_dinomist.ydc | 
 | dlc2_arcv_atlas_yuya_bonus_newreddragonarchfiend.ydc | 
@@ -729,14 +738,5 @@ This table will highlight usage in the game, and when you should expect to verse
 | dlc2_wd_joey_bonus_psyframe.ydc | 
 | dlc2_wd_yugi_bonus_aromage.ydc | 
 | dlc2_wd_yugi_bonus_fangofcritias.ydc | 
-| gx_leaders_maximillionpegasus_velliancrowler_a.ydc | 
-| gx_leaders_maximillionpegasus_velliancrowler_b.ydc | 
-| gx_leaders_zanetruesdale_sheppard_a.ydc | 
-| gx_leaders_zanetruesdale_sheppard_b.ydc | 
-| initialdeck_1classic.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
-| initialdeck_2gx.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
-| initialdeck_3_5ds.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
-| initialdeck_4zexal.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
-| initialdeck_5arcv.ydc | [INF-N8](https://yugipedia.com/wiki/INF-N8) | Default Deck
 | placeholder_deck_a.ydc | 
 | placeholder_deck_b.ydc | 
