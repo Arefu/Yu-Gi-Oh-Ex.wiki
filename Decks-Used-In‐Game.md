@@ -378,97 +378,97 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_02b_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist))|Trade Bait
 | arcv_03a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Dueling with the Stars
 | arcv_03b_hokuto.ydc | [Dipper O'rion](https://yugipedia.com/wiki/Dipper_O%27rion_(Legacy_of_the_Duelist)) |Dueling with the Stars
-| arcv_04a_masumi.ydc | |You Show 'Em
+| arcv_04a_masumi.ydc | [Julia Krystal](https://yugipedia.com/wiki/Julia_Krystal) |You Show 'Em
 | arcv_04b_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle)|You Show 'Em
-| arcv_05a_gogenzaka.ydc | |Going, Going, Gong
+| arcv_05a_gogenzaka.ydc | [Gong Strong](https://yugipedia.com/wiki/Gong_Strong) |Going, Going, Gong
 | arcv_05b_yaiba.ydc | [Kit Blade](https://yugipedia.com/wiki/Kit_Blade_(Legacy_of_the_Duelist))|Going, Going, Gong
 | arcv_06a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|A Date with Fate
-| arcv_06b_aurasentia.ydc | |A Date with Fate
+| arcv_06b_aurasentia.ydc | [Aura](https://yugipedia.com/wiki/Aura_Sentia) |A Date with Fate
 | arcv_07a_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle)|Fusion Foes
-| arcv_07b_masumi.ydc | |Fusion Foes
-| arcv_08a_yuya.ydc | |The Pendulum Swings Both Ways
+| arcv_07b_masumi.ydc | [Julia Krystal](https://yugipedia.com/wiki/Julia_Krystal)|Fusion Foes
+| arcv_08a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki) |The Pendulum Swings Both Ways
 | arcv_08b_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist)) |The Pendulum Swings Both Ways
 | arcv_09a_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |Making the Cut
 | arcv_09b_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist))|Making the Cut
 | arcv_10a_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|A Dark Reflection
 | arcv_10b_yuto.ydc | [Yuto](https://yugipedia.com/wiki/Yuto)|A Dark Reflection
-| arcv_11a_celina.ydc | |Obelisk Assault
-| arcv_11b_dennismacfield.ydc | |Obelisk Assault
+| arcv_11a_celina.ydc | [Celina](https://yugipedia.com/wiki/Celina) |Obelisk Assault
+| arcv_11b_dennismacfield.ydc | [Dennis](https://yugipedia.com/wiki/Dennis_McField) |Obelisk Assault
 | arcv_12a_tsukikage.ydc | [Moon Shadow](https://yugipedia.com/wiki/Moon_Shadow_(Legacy_of_the_Duelist)) |Battlefronts
-| arcv_12b_obeliskforce.ydc |  |Battlefronts
+| arcv_12b_obeliskforce.ydc | [Obelisk Force](https://yugipedia.com/wiki/Obelisk_Force)  |Battlefronts
 | arcv_13a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Fighting for Fun
 | arcv_13b_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist))|Fighting for Fun
 | arcv_14a_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|City 'Scape
-| arcv_14b_duelchaser227.ydc | |City 'Scape
-| arcv_15a_crowhoganarcv.ydc | |Crow's Crew
-| arcv_15b_gogenzaka.ydc | |Crow's Crew
+| arcv_14b_duelchaser227.ydc | [Duel Chaser 227](https://yugipedia.com/wiki/Officer_227) |City 'Scape
+| arcv_15a_crowhoganarcv.ydc | [Crow Hogan (Arc-V)](https://yugipedia.com/wiki/Crow_Hogan_(ARC-V)) |Crow's Crew
+| arcv_15b_gogenzaka.ydc | [Gong Strong](https://yugipedia.com/wiki/Gong_Strong)  |Crow's Crew
 | arcv_16a_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle)|A Concerted Effort
-| arcv_16b_chojiro.ydc | |A Concerted Effort
-| arcv_17a_shayobsidian.ydc | |Turbotainers
-| arcv_17b_dennismacfield.ydc | |Turbotainers
-| arcv_18a_crowhoganarcv.ydc | |Battle Birds
+| arcv_16b_chojiro.ydc | [Chojiro](https://yugipedia.com/wiki/Chojiro_Tokumatsu) |A Concerted Effort
+| arcv_17a_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist))|Turbotainers
+| arcv_17b_dennismacfield.ydc | [Dennis](https://yugipedia.com/wiki/Dennis_McField) |Turbotainers
+| arcv_18a_crowhoganarcv.ydc |  [Crow Hogan (Arc-V)](https://yugipedia.com/wiki/Crow_Hogan_(ARC-V)) |Battle Birds
 | arcv_18b_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |Battle Birds
 | arcv_19a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|The Many Dimensions of Yuya
-| arcv_19b_crowhoganarcv.ydc | |The Many Dimensions of Yuya
+| arcv_19b_crowhoganarcv.ydc |  [Crow Hogan (Arc-V)](https://yugipedia.com/wiki/Crow_Hogan_(ARC-V))  |The Many Dimensions of Yuya
 | arcv_20a_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|Chain Game
-| arcv_20b_yuri.ydc | |Chain Game
+| arcv_20b_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri)|Chain Game
 | arcv_21a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Friendship Finale
-| arcv_21b_jackatlasarcv.ydc | |Friendship Finale
-| arcv_22a_declanakaba.ydc | |A Vicious Cycle
-| arcv_22b_jeanmichelroget.ydc | |A Vicious Cycle
+| arcv_21b_jackatlasarcv.ydc | [Jack Atlas (Arc-V)](https://yugipedia.com/wiki/Jack_Atlas_(ARC-V)) |Friendship Finale
+| arcv_22a_declanakaba.ydc | [Declan Akaba](https://yugipedia.com/wiki/Declan_Akaba) |A Vicious Cycle
+| arcv_22b_jeanmichelroget.ydc | [Jean Michel Roget](https://yugipedia.com/wiki/Jean_Michel_Roget) |A Vicious Cycle
 | arcv_23a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Rush to Revenge
-| arcv_23b_kitetenjoarcv.ydc | |Rush to Revenge
-| arcv_24a_alexisrhodesarcv.ydc | |Rise of the Resistance
-| arcv_24b_obeliskforce.ydc | |Rise of the Resistance
-| arcv_25a_yuya.ydc | |Last Laugh
-| arcv_25b_asterphoenixarcv.ydc | |Last Laugh
-| arcv_26a_kitetenjoarcv.ydc | |All Duel Hands on Deck
-| arcv_26b_dennismacfield.ydc | |All Duel Hands on Deck
-| arcv_27a_rin.ydc | |Grip of the Parasite
+| arcv_23b_kitetenjoarcv.ydc | [Kite Tenjo (Arc-V)](https://yugipedia.com/wiki/Kite_Tenjo_(ARC-V)) |Rush to Revenge
+| arcv_24a_alexisrhodesarcv.ydc | [Alexis Rhodes (Arc-V)](https://yugipedia.com/wiki/Alexis_Rhodes_(ARC-V)) |Rise of the Resistance
+| arcv_24b_obeliskforce.ydc | [Obelisk Force](https://yugipedia.com/wiki/Obelisk_Force) |Rise of the Resistance
+| arcv_25a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Last Laugh
+| arcv_25b_asterphoenixarcv.ydc | [Aster Phoenix (Arc-V)](https://yugipedia.com/wiki/Aster_Phoenix_(ARC-V)) |Last Laugh
+| arcv_26a_kitetenjoarcv.ydc | [Kite Tenjo (Arc-V)](https://yugipedia.com/wiki/Kite_Tenjo_(ARC-V)) |All Duel Hands on Deck
+| arcv_26b_dennismacfield.ydc | [Dennis](https://yugipedia.com/wiki/Dennis_McField) |All Duel Hands on Deck
+| arcv_27a_rin.ydc | [Rin](https://yugipedia.com/wiki/Rin)|Grip of the Parasite
 | arcv_27b_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|Grip of the Parasite
 | arcv_28a_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |Family Face Off
-| arcv_28b_lulu.ydc | |Family Face Off
+| arcv_28b_lulu.ydc | [Lulu Obsidian](https://yugipedia.com/wiki/Lulu_Obsidian) |Family Face Off
 | arcv_29a_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri)|The Greedy Venomous Dragon
 | arcv_29b_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo)|The Greedy Venomous Dragon
 | arcv_30a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|Time to Reunite
 | arcv_30b_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri) |Time to Reunite
-| arcv_31a_declanakaba.ydc | |Pendulum of the Soul
+| arcv_31a_declanakaba.ydc | [Declan Akaba](https://yugipedia.com/wiki/Declan_Akaba)|Pendulum of the Soul
 | arcv_31b_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC)| Pendulum of the Soul 
 | arcv_32a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|One Last Duel
-| arcv_32b_declanakaba.ydc | |One Last Duel
+| arcv_32b_declanakaba.ydc | [Declan Akaba](https://yugipedia.com/wiki/Declan_Akaba) |One Last Duel
 | arcv_33a_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki)|That's a Wrap!
 | arcv_33b_yusho.ydc | [Yusho Sakaki](https://yugipedia.com/wiki/Yusho_Sakaki)|That's a Wrap!
-| arcv_hard_alexisrhodesarcv.ydc | 
-| arcv_hard_asterphoenixarcv.ydc | 
-| arcv_hard_aurasentia.ydc | 
-| arcv_hard_celina.ydc | 
-| arcv_hard_chojiro.ydc | 
-| arcv_hard_crowhoganarcv.ydc | 
-| arcv_hard_declanakaba.ydc | 
-| arcv_hard_dennismacfield.ydc | 
-| arcv_hard_duelchaser227.ydc | 
-| arcv_hard_gogenzaka.ydc | 
-| arcv_hard_hokuto.ydc | [Dipper O'rion](https://yugipedia.com/wiki/Dipper_O%27rion_(Legacy_of_the_Duelist)) | 
-| arcv_hard_jackatlasarcv.ydc | 
-| arcv_hard_jeanmichelroget.ydc | 
-| arcv_hard_kitetenjoarcv.ydc | 
-| arcv_hard_lulu.ydc | 
-| arcv_hard_masumi.ydc | 
-| arcv_hard_obeliskforce.ydc | 
-| arcv_hard_rin.ydc | 
-| arcv_hard_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) |
-| arcv_hard_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist)) |
-| arcv_hard_sledgehammer.ydc | [The Sledgehammer](https://yugipedia.com/wiki/The_Sledgehammer_(Legacy_of_the_Duelist)) |
-| arcv_hard_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist)) |
-| arcv_hard_tsukikage.ydc | [Moon Shadow](https://yugipedia.com/wiki/Moon_Shadow_(Legacy_of_the_Duelist)) |
-| arcv_hard_yaiba.ydc | [Kit Blade](https://yugipedia.com/wiki/Kit_Blade_(Legacy_of_the_Duelist)) |
-| arcv_hard_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo) |
-| arcv_hard_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri) |
-| arcv_hard_yusho.ydc | [Yusho Sakaki](https://yugipedia.com/wiki/Yusho_Sakaki) |
-| arcv_hard_yuto.ydc | [Yuto](https://yugipedia.com/wiki/Yuto) |
-| arcv_hard_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki) |
-| arcv_hard_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle) |
-| arcv_hard_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC) |
+| arcv_hard_alexisrhodesarcv.ydc | [Alexis Rhodes (Arc-V)](https://yugipedia.com/wiki/Alexis_Rhodes_(ARC-V)) | Challenge
+| arcv_hard_asterphoenixarcv.ydc | [Aster Phoenix (Arc-V)](https://yugipedia.com/wiki/Aster_Phoenix_(ARC-V)) | Challenge
+| arcv_hard_aurasentia.ydc | [Aura](https://yugipedia.com/wiki/Aura_Sentia)  | Challenge
+| arcv_hard_celina.ydc | [Celina](https://yugipedia.com/wiki/Celina) | Challenge
+| arcv_hard_chojiro.ydc | [Chojiro](https://yugipedia.com/wiki/Chojiro_Tokumatsu) | Challenge
+| arcv_hard_crowhoganarcv.ydc |  [Crow Hogan (Arc-V)](https://yugipedia.com/wiki/Crow_Hogan_(ARC-V)) | Challenge
+| arcv_hard_declanakaba.ydc | [Declan Akaba](https://yugipedia.com/wiki/Declan_Akaba) | Challenge
+| arcv_hard_dennismacfield.ydc | [Dennis](https://yugipedia.com/wiki/Dennis_McField) | Challenge
+| arcv_hard_duelchaser227.ydc | [Duel Chaser 227](https://yugipedia.com/wiki/Officer_227) | Challenge
+| arcv_hard_gogenzaka.ydc | [Gong Strong](https://yugipedia.com/wiki/Gong_Strong) | Challenge
+| arcv_hard_hokuto.ydc | [Dipper O'rion](https://yugipedia.com/wiki/Dipper_O%27rion_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_jackatlasarcv.ydc | [Jack Atlas (Arc-V)](https://yugipedia.com/wiki/Jack_Atlas_(ARC-V)) | Challenge
+| arcv_hard_jeanmichelroget.ydc | [Jean Michel Roget](https://yugipedia.com/wiki/Jean_Michel_Roget) | Challenge
+| arcv_hard_kitetenjoarcv.ydc | [Kite Tenjo (Arc-V)](https://yugipedia.com/wiki/Kite_Tenjo_(ARC-V)) | Challenge
+| arcv_hard_lulu.ydc | [Lulu Obsidian](https://yugipedia.com/wiki/Lulu_Obsidian) | Challenge
+| arcv_hard_masumi.ydc | [Julia Krystal](https://yugipedia.com/wiki/Julia_Krystal) | Challenge 
+| arcv_hard_obeliskforce.ydc | [Obelisk Force](https://yugipedia.com/wiki/Obelisk_Force) | Challenge
+| arcv_hard_rin.ydc | [Rin](https://yugipedia.com/wiki/Rin) | Challenge
+| arcv_hard_shayobsidian.ydc | [Shay Obsidian](https://yugipedia.com/wiki/Shay_Obsidian_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_shingo.ydc | [Sylvio Sawatari](https://yugipedia.com/wiki/Sylvio_Sawatari_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_sledgehammer.ydc | [The Sledgehammer](https://yugipedia.com/wiki/The_Sledgehammer_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_sora.ydc | [Sora Perse](https://yugipedia.com/wiki/Sora_Perse_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_tsukikage.ydc | [Moon Shadow](https://yugipedia.com/wiki/Moon_Shadow_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_yaiba.ydc | [Kit Blade](https://yugipedia.com/wiki/Kit_Blade_(Legacy_of_the_Duelist)) | Challenge
+| arcv_hard_yugo.ydc | [Yugo](https://yugipedia.com/wiki/Yugo) | Challenge
+| arcv_hard_yuri.ydc | [Yuri](https://yugipedia.com/wiki/Yuri) | Challenge 
+| arcv_hard_yusho.ydc | [Yusho Sakaki](https://yugipedia.com/wiki/Yusho_Sakaki) | Challenge
+| arcv_hard_yuto.ydc | [Yuto](https://yugipedia.com/wiki/Yuto) | Challenge
+| arcv_hard_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki) | Challenge
+| arcv_hard_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle) | Challenge
+| arcv_hard_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC) | Challenge
 | arcv_1a_yuya.ydc | 
 | arcv_1b_gogenzaka.ydc | 
 | arcv_atlas_yuya_yuya_jackatlas_a.ydc | 
