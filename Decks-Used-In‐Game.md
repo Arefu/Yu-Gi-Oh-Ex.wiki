@@ -95,92 +95,92 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - GX
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| 2gx_01a_jadenyuki.ydc | 
-| 2gx_01b_crowler.ydc | 
-| 2gx_02a_jaden.ydc | 
-| 2gx_02b_alexis.ydc | 
-| 2gx_03a_jaden.ydc | 
-| 2gx_03b_titan.ydc | 
-| 2gx_04a_zane.ydc | 
-| 2gx_04b_jaden.ydc | 
-| 2gx_05a_bastion.ydc | 
-| 2gx_05b_chazz.ydc | 
-| 2gx_06a_jaden.ydc | 
-| 2gx_06b_nightshroud.ydc | 
-| 2gx_07a_jaden.ydc | 
-| 2gx_07b_camula.ydc | 
-| 2gx_08a_jaden.ydc | 
-| 2gx_08b_tania.ydc | 
-| 2gx_09a_alexis.ydc | 
-| 2gx_09b_titan.ydc | 
-| 2gx_10a_jaden.ydc | 
-| 2gx_10b_profbanner.ydc | 
-| 2gx_11a_jaden.ydc | 
-| 2gx_11b_kagemaru.ydc | 
-| 2gx_12a_crowler.ydc | 
-| 2gx_12b_chumley.ydc | 
-| 2gx_13a_jaden.ydc | 
-| 2gx_13b_zane.ydc | 
-| 2gx_14a_aster.ydc | 
-| 2gx_14b_jaden.ydc | 
-| 2gx_15a_jaden.ydc | 
-| 2gx_15b_chazz.ydc | 
-| 2gx_16a_jaden.ydc | 
-| 2gx_16b_alexis.ydc | 
-| 2gx_17a_zane.ydc | 
-| 2gx_17b_syrus.ydc | 
-| 2gx_18a_jaden.ydc | 
-| 2gx_18b_sartorius.ydc | 
-| 2gx_19a_chazz.ydc | 
-| 2gx_19b_blair.ydc | 
-| 2gx_20a_jaden.ydc | 
-| 2gx_20b_jesse.ydc | 
-| 2gx_21a_jaden.ydc | 
-| 2gx_21b_axel.ydc | 
-| 2gx_22a_jim.ydc | 
-| 2gx_22b_tyranno.ydc | 
-| 2gx_23a_adrian.ydc | 
-| 2gx_23b_chazz.ydc | 
-| 2gx_24a_jaden.ydc | 
-| 2gx_24b_thelonious.ydc | 
-| 2gx_25a_jesse.ydc | 
-| 2gx_25b_zane.ydc | 
-| 2gx_26a_jaden.ydc | 
-| 2gx_26b_marcel.ydc | 
-| 2gx_27a_jaden.ydc | 
-| 2gx_27b_jesse.ydc | 
-| 2gx_28a_jaden.ydc | 
-| 2gx_28b_yubel.ydc | 
-| 2gx_dlc1a_jaden.ydc | 
-| 2gx_dlc1b_nightshroud.ydc | 
-| 2gx_dlc2a_jaden.ydc | 
-| 2gx_dlc2b_yugi.ydc | 
-| 2gx_hard_adrian.ydc | 
-| 2gx_hard_alexis.ydc | 
-| 2gx_hard_aster.ydc | 
-| 2gx_hard_atticus.ydc | 
-| 2gx_hard_axel.ydc | 
-| 2gx_hard_bastion.ydc | 
-| 2gx_hard_blair.ydc | 
-| 2gx_hard_camula.ydc | 
-| 2gx_hard_chazz.ydc | 
-| 2gx_hard_chumley.ydc | 
-| 2gx_hard_crowler.ydc | 
-| 2gx_hard_jaden.ydc | 
-| 2gx_hard_jesse.ydc | 
-| 2gx_hard_jim.ydc | 
-| 2gx_hard_kagemaru.ydc | 
-| 2gx_hard_marcel.ydc | 
-| 2gx_hard_nightshroud.ydc | 
-| 2gx_hard_profbanner.ydc | 
-| 2gx_hard_sartorius.ydc | 
-| 2gx_hard_syrus.ydc | 
-| 2gx_hard_tania.ydc | 
-| 2gx_hard_thelonious.ydc | 
-| 2gx_hard_titan.ydc | 
-| 2gx_hard_tyranno.ydc | 
-| 2gx_hard_yubel.ydc | 
-| 2gx_hard_zane.ydc | 
+| 2gx_01a_jadenyuki.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | The Next King of Games
+| 2gx_01b_crowler.ydc | [Velian Crowler](https://yugipedia.com/wiki/Vellian_Crowler) | The Next King of Games
+| 2gx_02a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | A Duel in Love
+| 2gx_02b_alexis.ydc | [Alexis](https://yugipedia.com/wiki/Alexis_Rhodes) | A Duel in Love
+| 2gx_03a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | The Shadow Duelist
+| 2gx_03b_titan.ydc | [Titan](https://yugipedia.com/wiki/Titan) | The Shadow Duelist
+| 2gx_04a_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | For the Sake of Syrus
+| 2gx_04b_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | For the Sake of Syrus
+| 2gx_05a_bastion.ydc | [Bastion Misawa](https://yugipedia.com/wiki/Bastion_Misawa) | Formula for Success
+| 2gx_05b_chazz.ydc | [Chazz Princeton](https://yugipedia.com/wiki/Chazz_Princeton) | Formula for Success
+| 2gx_06a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Doomsday Duel
+| 2gx_06b_nightshroud.ydc | [Atticus Rhodes](https://yugipedia.com/wiki/Atticus_Rhodes) | Doomsday Duel
+| 2gx_07a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Field of Screams
+| 2gx_07b_camula.ydc | [Camula](https://yugipedia.com/wiki/Camula) | Field of Screams
+| 2gx_08a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Duel Distractions
+| 2gx_08b_tania.ydc | [Tania](https://yugipedia.com/wiki/Tania) | Duel Distractions
+| 2gx_09a_alexis.ydc | [Alexis](https://yugipedia.com/wiki/Alexis_Rhodes) | A Reason to Win
+| 2gx_09b_titan.ydc | [Titan](https://yugipedia.com/wiki/Titan) | A Reason to Win
+| 2gx_10a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Amnael's Endgame 
+| 2gx_10b_profbanner.ydc | [Professor Banner](https://yugipedia.com/wiki/Lyman_Banner) | Amnael's Endgame 
+| 2gx_11a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Rise of the Sacred Beasts
+| 2gx_11b_kagemaru.ydc | [Kagemaru](https://yugipedia.com/wiki/Kagemaru) | Rise of the Sacred Beasts
+| 2gx_12a_crowler.ydc | [Velian Crowler](https://yugipedia.com/wiki/Vellian_Crowler) | Magna Chum Laude
+| 2gx_12b_chumley.ydc | [Chumley Huffington](https://yugipedia.com/wiki/Chumley_Huffington) | Magna Chum Laude
+| 2gx_13a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | The Graduation Match
+| 2gx_13b_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | The Graduation Match
+| 2gx_14a_aster.ydc | [Aster Phoenix](https://yugipedia.com/wiki/Aster_Phoenix) | A New Breed of Hero
+| 2gx_14b_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | A New Breed of Hero
+| 2gx_15a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Blinded by the Light
+| 2gx_15b_chazz.ydc | [Chazz Princeton](https://yugipedia.com/wiki/Chazz_Princeton) | Blinded by the Light
+| 2gx_16a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Heart of Ice
+| 2gx_16b_alexis.ydc | [Alexis](https://yugipedia.com/wiki/Alexis_Rhodes) | Heart of Ice
+| 2gx_17a_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | Tough Love
+| 2gx_17b_syrus.ydc | [Syrus Truesdale](https://yugipedia.com/wiki/Syrus_Truesdale) | Tough Love
+| 2gx_18a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | The Hand of Justice
+| 2gx_18b_sartorius.ydc | [Sartorius](https://yugipedia.com/wiki/Sartorius) | The Hand of Justice
+| 2gx_19a_chazz.ydc | [Chazz Princeton](https://yugipedia.com/wiki/Chazz_Princeton) | Future Changes
+| 2gx_19b_blair.ydc | [Blair Flannigan](https://yugipedia.com/wiki/Blair_Flannigan) | Future Changes
+| 2gx_20a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | A Jewel of a Duel
+| 2gx_20b_jesse.ydc | [Jesse Anderson](https://yugipedia.com/wiki/Jesse_Anderson) | A Jewel of a Duel
+| 2gx_21a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Hanging with Axel 
+| 2gx_21b_axel.ydc | [Axel Brodie](https://yugipedia.com/wiki/Axel_Brodie) | Hanging with Axel 
+| 2gx_22a_jim.ydc | [Jim Crocodile Cook](https://yugipedia.com/wiki/Jim_Crocodile_Cook) | Primal Instinct 
+| 2gx_22b_tyranno.ydc | [Tyranno Hassleberry](https://yugipedia.com/wiki/Tyranno_Hassleberry) | Primal Instinct 
+| 2gx_23a_adrian.ydc | [Adrian Gecko](https://yugipedia.com/wiki/Adrian_Gecko) | Head in the Clouds
+| 2gx_23b_chazz.ydc | [Chazz Princeton](https://yugipedia.com/wiki/Chazz_Princeton) | Head in the Clouds
+| 2gx_24a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | A Snake in the Grass
+| 2gx_24b_thelonious.ydc | [Thelonious Viper](https://yugipedia.com/wiki/Thelonious_Viper) | A Snake in the Grass
+| 2gx_25a_jesse.ydc | [Jesse Anderson](https://yugipedia.com/wiki/Jesse_Anderson) | A Dimensional Duel
+| 2gx_25b_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | A Dimensional Duel
+| 2gx_26a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Unleashing the Dragon 
+| 2gx_26b_marcel.ydc | [Marcel Bonaparte](https://yugipedia.com/wiki/Marcel_Bonaparte) | Unleashing the Dragon 
+| 2gx_27a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | The Power Within
+| 2gx_27b_jesse.ydc | [Jesse Anderson](https://yugipedia.com/wiki/Jesse_Anderson) | The Power Within
+| 2gx_28a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Return of the Supreme King
+| 2gx_28b_yubel.ydc | [Yubel](https://yugipedia.com/wiki/Yubel_(character)) | Return of the Supreme King
+| 2gx_dlc1a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Darkness Returns
+| 2gx_dlc1b_nightshroud.ydc | [Nightshroud](https://yugipedia.com/wiki/Nightshroud) | Darkness Returns
+| 2gx_dlc2a_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | The Legendary Duelist
+| 2gx_dlc2b_yugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Legendary Duelist
+| 2gx_hard_adrian.ydc | [Adrian Gecko](https://yugipedia.com/wiki/Adrian_Gecko) | Challenge
+| 2gx_hard_alexis.ydc | [Alexis](https://yugipedia.com/wiki/Alexis_Rhodes) | Challenge
+| 2gx_hard_aster.ydc | [Aster Phoenix](https://yugipedia.com/wiki/Aster_Phoenix) | Challenge
+| 2gx_hard_atticus.ydc | [Atticus Rhodes](https://yugipedia.com/wiki/Atticus_Rhodes) | Challenge
+| 2gx_hard_axel.ydc | [Axel Brodie](https://yugipedia.com/wiki/Axel_Brodie) | Challenge
+| 2gx_hard_bastion.ydc | [Bastion Misawa](https://yugipedia.com/wiki/Bastion_Misawa) | Challenge
+| 2gx_hard_blair.ydc | [Blair Flannigan](https://yugipedia.com/wiki/Blair_Flannigan) | Challenge
+| 2gx_hard_camula.ydc | [Camula](https://yugipedia.com/wiki/Camula) | Challenge
+| 2gx_hard_chazz.ydc | [Chazz Princeton](https://yugipedia.com/wiki/Chazz_Princeton) | Challenge
+| 2gx_hard_chumley.ydc | [Chumley Huffington](https://yugipedia.com/wiki/Chumley_Huffington) | Challenge
+| 2gx_hard_crowler.ydc | [Velian Crowler](https://yugipedia.com/wiki/Vellian_Crowler) | Challenge
+| 2gx_hard_jaden.ydc | [Jaden Yuki](https://yugipedia.com/wiki/Jaden_Yuki) | Challenge
+| 2gx_hard_jesse.ydc | [Jesse Anderson](https://yugipedia.com/wiki/Jesse_Anderson) | Challenge
+| 2gx_hard_jim.ydc | [Jim Crocodile Cook](https://yugipedia.com/wiki/Jim_Crocodile_Cook) | Challenge
+| 2gx_hard_kagemaru.ydc | [Kagemaru](https://yugipedia.com/wiki/Kagemaru) | Challenge
+| 2gx_hard_marcel.ydc | [Marcel Bonaparte](https://yugipedia.com/wiki/Marcel_Bonaparte) | Challenge
+| 2gx_hard_nightshroud.ydc | [Nightshroud](https://yugipedia.com/wiki/Nightshroud) | Challenge
+| 2gx_hard_profbanner.ydc | [Professor Banner](https://yugipedia.com/wiki/Lyman_Banner) | Challenge
+| 2gx_hard_sartorius.ydc | [Sartorius](https://yugipedia.com/wiki/Sartorius) | Challenge
+| 2gx_hard_syrus.ydc | [Syrus Truesdale](https://yugipedia.com/wiki/Syrus_Truesdale) | Challenge
+| 2gx_hard_tania.ydc | [Tania](https://yugipedia.com/wiki/Tania) | Challenge
+| 2gx_hard_thelonious.ydc | [Thelonious Viper](https://yugipedia.com/wiki/Thelonious_Viper) | Challenge
+| 2gx_hard_titan.ydc | [Titan](https://yugipedia.com/wiki/Titan) | Challenge
+| 2gx_hard_tyranno.ydc | [Tyranno Hassleberry](https://yugipedia.com/wiki/Tyranno_Hassleberry) | Challenge
+| 2gx_hard_yubel.ydc | [Yubel](https://yugipedia.com/wiki/Yubel_(character)) | Challenge
+| 2gx_hard_zane.ydc | [Zane](https://yugipedia.com/wiki/Zane_Truesdale) | Challenge
 | 2gx_unlockdeck_1.ydc | 
 | 2gx_unlockdeck_2.ydc | 
 
