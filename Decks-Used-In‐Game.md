@@ -187,185 +187,185 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - 5DS
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| 3_5ds_01a_yuseifudo.ydc | 
-| 3_5ds_01b_tetsu.ydc | 
-| 3_5ds_02a_yusei.ydc | 
-| 3_5ds_02b_jack.ydc | 
-| 3_5ds_03a_yusei.ydc | 
-| 3_5ds_03b_bolt.ydc | 
-| 3_5ds_04a_yusei.ydc | 
-| 3_5ds_04b_armstrong.ydc | 
-| 3_5ds_05a_yusei.ydc | 
-| 3_5ds_05b_tetsu.ydc | 
-| 3_5ds_06a_greiger.ydc | 
-| 3_5ds_06b_leo.ydc | 
-| 3_5ds_07a_yusei.ydc | 
-| 3_5ds_07b_hunter.ydc | 
-| 3_5ds_08a_yusei.ydc | 
-| 3_5ds_08b_greiger.ydc | 
-| 3_5ds_09a_yusei.ydc | 
-| 3_5ds_09b_akiza.ydc | 
-| 3_5ds_10a_yusei.ydc | 
-| 3_5ds_10b_jack.ydc | 
-| 3_5ds_11a_sayer.ydc | 
-| 3_5ds_11b_leo.ydc | 
-| 3_5ds_12a_sayer.ydc | 
-| 3_5ds_12b_carly.ydc | 
-| 3_5ds_13a_leo.ydc | 
-| 3_5ds_13b_devack.ydc | 
-| 3_5ds_14a_crow.ydc | 
-| 3_5ds_14b_greiger.ydc | 
-| 3_5ds_15a_yusei.ydc | 
-| 3_5ds_15b_kalin.ydc | 
-| 3_5ds_16a_yusei.ydc | 
-| 3_5ds_16b_roman.ydc | 
-| 3_5ds_17a_jack.ydc | 
-| 3_5ds_17b_carly.ydc | 
-| 3_5ds_18a_akiza.ydc | 
-| 3_5ds_18b_misty.ydc | 
-| 3_5ds_19a_yusei.ydc | 
-| 3_5ds_19b_rex.ydc | 
-| 3_5ds_20a_yusei.ydc | 
-| 3_5ds_20b_sherry.ydc | 
-| 3_5ds_21a_yusei.ydc | 
-| 3_5ds_21b_andre.ydc | 
-| 3_5ds_22a_yusei.ydc | 
-| 3_5ds_22b_breo.ydc | 
-| 3_5ds_23a_yusei.ydc | 
-| 3_5ds_23b_jean.ydc | 
-| 3_5ds_24a_jack.ydc | 
-| 3_5ds_24b_dragan.ydc | 
-| 3_5ds_25a_crow.ydc | 
-| 3_5ds_25b_broder.ydc | 
-| 3_5ds_26a_yusei.ydc | 
-| 3_5ds_26b_halldor.ydc | 
-| 3_5ds_27a_jack.ydc | 
-| 3_5ds_27b_lester.ydc | 
-| 3_5ds_28a_jack.ydc | 
-| 3_5ds_28b_primo.ydc | 
-| 3_5ds_29a_yusei.ydc | 
-| 3_5ds_29b_aporia.ydc | 
-| 3_5Ds_30a_Yusei.ydc | 
-| 3_5Ds_30b_Jack.ydc | 
-| 3_5ds_dlc1a_yusei.ydc | 
-| 3_5ds_dlc1b_antinomy.ydc | 
-| 3_5ds_dlc2a_yusei.ydc | 
-| 3_5ds_dlc2b_zone.ydc | 
-| 3_5ds_hard_akiza.ydc | 
-| 3_5ds_hard_andre.ydc | 
-| 3_5ds_hard_antinomy.ydc | 
-| 3_5ds_hard_aporia.ydc | 
-| 3_5ds_hard_armstrong.ydc | 
-| 3_5ds_hard_bolt.ydc | 
-| 3_5ds_hard_breo.ydc | 
-| 3_5ds_hard_broder.ydc | 
-| 3_5ds_hard_carly.ydc | 
-| 3_5ds_hard_crow.ydc | 
-| 3_5ds_hard_devack.ydc | 
-| 3_5ds_hard_dragan.ydc | 
-| 3_5ds_hard_greiger.ydc | 
-| 3_5ds_hard_halldor.ydc | 
-| 3_5ds_hard_hunter.ydc | 
-| 3_5ds_hard_jack.ydc | 
-| 3_5ds_hard_jean.ydc | 
-| 3_5ds_hard_kalin.ydc | 
-| 3_5ds_hard_leo.ydc | 
-| 3_5ds_hard_lester.ydc | 
-| 3_5ds_hard_misty.ydc | 
-| 3_5ds_hard_primo.ydc | 
-| 3_5ds_hard_rex.ydc | 
-| 3_5ds_hard_roman.ydc | 
-| 3_5ds_hard_sayer.ydc | 
-| 3_5ds_hard_sherry.ydc | 
-| 3_5ds_hard_tetsu.ydc | 
-| 3_5ds_hard_yusei.ydc | 
-| 3_5ds_hard_zone.ydc | 
+| 3_5ds_01a_yuseifudo.ydc | |Ready, Set, Duel
+| 3_5ds_01b_tetsu.ydc |  |Ready, Set, Duel
+| 3_5ds_02a_yusei.ydc | |A Blast from the Past
+| 3_5ds_02b_jack.ydc | | A Blast from the Past
+| 3_5ds_03a_yusei.ydc | |The Facility
+| 3_5ds_03b_bolt.ydc | |The Facility
+| 3_5ds_04a_yusei.ydc | |The Lockdown Duel
+| 3_5ds_04b_armstrong.ydc | |The Lockdown Duel
+| 3_5ds_05a_yusei.ydc | |The Take Back
+| 3_5ds_05b_tetsu.ydc | |The Take Back
+| 3_5ds_06a_greiger.ydc | |Welcome to the Fortune Cup
+| 3_5ds_06b_leo.ydc | |Welcome to the Fortune Cup
+| 3_5ds_07a_yusei.ydc | |Surprise, Surprise!
+| 3_5ds_07b_hunter.ydc | |Surprise, Surprise!
+| 3_5ds_08a_yusei.ydc | |Second Round Showdown
+| 3_5ds_08b_greiger.ydc | |Second Round Showdown
+| 3_5ds_09a_yusei.ydc | |Duel of Dragons
+| 3_5ds_09b_akiza.ydc | |Duel of Dragons
+| 3_5ds_10a_yusei.ydc | |The Fortune Cup Finale
+| 3_5ds_10b_jack.ydc | |The Fortune Cup Finale
+| 3_5ds_11a_sayer.ydc | |Supersensory Shakedown
+| 3_5ds_11b_leo.ydc | |Supersensory Shakedown
+| 3_5ds_12a_sayer.ydc | |Digging Deeper
+| 3_5ds_12b_carly.ydc | |Digging Deeper
+| 3_5ds_13a_leo.ydc | |Mark of the Monkey
+| 3_5ds_13b_devack.ydc | |Mark of the Monkey
+| 3_5ds_14a_crow.ydc | |A Whale of a Ride
+| 3_5ds_14b_greiger.ydc | |A Whale of a Ride
+| 3_5ds_15a_yusei.ydc | |A Score to Settle
+| 3_5ds_15b_kalin.ydc | |A Score to Settle
+| 3_5ds_16a_yusei.ydc | |Destiny's Will
+| 3_5ds_16b_roman.ydc | |Destiny's Will
+| 3_5ds_17a_jack.ydc | |Shadows of Doubt
+| 3_5ds_17b_carly.ydc | |Shadows of Doubt
+| 3_5ds_18a_akiza.ydc | |Truth and Consequences
+| 3_5ds_18b_misty.ydc | |Truth and Consequences
+| 3_5ds_19a_yusei.ydc | |Signs of Doom
+| 3_5ds_19b_rex.ydc | |Signs of Doom
+| 3_5ds_20a_yusei.ydc | |French Twist
+| 3_5ds_20b_sherry.ydc | |French Twist
+| 3_5ds_21a_yusei.ydc | |The Edge of Elimination Part 1
+| 3_5ds_21b_andre.ydc | |The Edge of Elimination Part 1
+| 3_5ds_22a_yusei.ydc | |The Edge of Elimination Part 2
+| 3_5ds_22b_breo.ydc | |The Edge of Elimination Part 2
+| 3_5ds_23a_yusei.ydc | |The Edge of Elimination Part 3
+| 3_5ds_23b_jean.ydc | |The Edge of Elimination Part 3
+| 3_5ds_24a_jack.ydc | |Duel for Redemption
+| 3_5ds_24b_dragan.ydc | |Duel for Redemption
+| 3_5ds_25a_crow.ydc | |Tricking the Trickster
+| 3_5ds_25b_broder.ydc | |Tricking the Trickster
+| 3_5ds_26a_yusei.ydc | |Tricking the Trickster 2
+| 3_5ds_26b_halldor.ydc | |Tricking the Trickster 2
+| 3_5ds_27a_jack.ydc | |The Beginning of the End
+| 3_5ds_27b_lester.ydc | |The Beginning of the End
+| 3_5ds_28a_jack.ydc | |Dawn of the Machines
+| 3_5ds_28b_primo.ydc | |Dawn of the Machines
+| 3_5ds_29a_yusei.ydc | |Victory or Doom
+| 3_5ds_29b_aporia.ydc | |Victory or Doom
+| 3_5Ds_30a_Yusei.ydc | |Fight for the Future
+| 3_5Ds_30b_Jack.ydc | |Fight for the Future
+| 3_5ds_dlc1a_yusei.ydc | |Hope
+| 3_5ds_dlc1b_antinomy.ydc | |Hope
+| 3_5ds_dlc2a_yusei.ydc | |Future Path
+| 3_5ds_dlc2b_zone.ydc | |Future Path
+| 3_5ds_hard_akiza.ydc | | Challenge
+| 3_5ds_hard_andre.ydc | | Challenge
+| 3_5ds_hard_antinomy.ydc | | Challenge
+| 3_5ds_hard_aporia.ydc | | Challenge
+| 3_5ds_hard_armstrong.ydc | | Challenge
+| 3_5ds_hard_bolt.ydc | | Challenge
+| 3_5ds_hard_breo.ydc | | Challenge
+| 3_5ds_hard_broder.ydc | | Challenge
+| 3_5ds_hard_carly.ydc | | Challenge
+| 3_5ds_hard_crow.ydc | | Challenge
+| 3_5ds_hard_devack.ydc | | Challenge
+| 3_5ds_hard_dragan.ydc | | Challenge
+| 3_5ds_hard_greiger.ydc | | Challenge
+| 3_5ds_hard_halldor.ydc | | Challenge
+| 3_5ds_hard_hunter.ydc | | Challenge
+| 3_5ds_hard_jack.ydc | | Challenge
+| 3_5ds_hard_jean.ydc | | Challenge
+| 3_5ds_hard_kalin.ydc | | Challenge
+| 3_5ds_hard_leo.ydc | | Challenge
+| 3_5ds_hard_lester.ydc | | Challenge
+| 3_5ds_hard_misty.ydc | | Challenge
+| 3_5ds_hard_primo.ydc | | Challenge
+| 3_5ds_hard_rex.ydc | | Challenge
+| 3_5ds_hard_roman.ydc | | Challenge
+| 3_5ds_hard_sayer.ydc | | Challenge
+| 3_5ds_hard_sherry.ydc | | Challenge
+| 3_5ds_hard_tetsu.ydc | | Challenge
+| 3_5ds_hard_yusei.ydc | | Challenge
+| 3_5ds_hard_zone.ydc | | Challenge
 | 3_5ds_unlockdeck_1.ydc | 
 | 3_5ds_unlockdeck_2.ydc | 
 
 ## Yu-Gi-Oh - Zexal
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| 4zexal_01a_yumatsukumo.ydc | 
-| 4zexal_01b_shark.ydc | 
-| 4zexal_02a_yuma.ydc | 
-| 4zexal_02b_flip.ydc | 
-| 4zexal_03a_yuma.ydc | 
-| 4zexal_03b_nelson.ydc | 
-| 4zexal_04a_yuma.ydc | 
-| 4zexal_04b_cathy.ydc | 
-| 4zexal_05a_yuma.ydc | 
-| 4zexal_05b_anna.ydc | 
-| 4zexal_06a_yuma.ydc | 
-| 4zexal_06b_dextra.ydc | 
-| 4zexal_07a_kite.ydc | 
-| 4zexal_07b_trey.ydc | 
-| 4zexal_08a_kite.ydc | 
-| 4zexal_08b_quinton.ydc | 
-| 4zexal_09a_shark.ydc | 
-| 4zexal_09b_quattro.ydc | 
-| 4zexal_10a_yuma.ydc | 
-| 4zexal_10b_nistro.ydc | 
-| 4zexal_11a_yuma.ydc | 
-| 4zexal_11b_shark.ydc | 
-| 4zexal_12a_yuma.ydc | 
-| 4zexal_12b_vetrix.ydc | 
-| 4zexal_13a_yuma.ydc | 
-| 4zexal_13b_drfaker.ydc | 
-| 4zexal_14a_yuma.ydc | 
-| 4zexal_14b_alito.ydc | 
-| 4zexal_15a_ray.ydc | 
-| 4zexal_15b_girag.ydc | 
-| 4zexal_16a_shark.ydc | 
-| 4zexal_16b_dumon.ydc | 
-| 4zexal_17a_kite.ydc | 
-| 4zexal_17b_mizar.ydc | 
-| 4zexal_18a_yuma.ydc | 
-| 4zexal_18b_vector.ydc | 
-| 4zexal_19a_yuma.ydc | 
-| 4zexal_19b_nistro.ydc | 
-| 4zexal_20a_shark.ydc | 
-| 4zexal_20b_rio.ydc | 
-| 4zexal_21a_nash.ydc | 
-| 4zexal_21b_vector.ydc | 
-| 4zexal_22a_yuma.ydc | 
-| 4zexal_22b_donthousand.ydc | 
-| 4zexal_23a_yuma.ydc | 
-| 4zexal_23b_nash.ydc | 
-| 4zexal_24a_yuma.ydc | 
-| 4zexal_24b_astral.ydc | 
-| 4zexal_dlc1a_bronk.ydc | 
-| 4zexal_dlc1b_darkmist.ydc | 
+| 4zexal_01a_yumatsukumo.ydc | |Go with the Flow
+| 4zexal_01b_shark.ydc | |Go with the Flow
+| 4zexal_02a_yuma.ydc | |Flipping Out
+| 4zexal_02b_flip.ydc | |Flipping Out
+| 4zexal_03a_yuma.ydc | |The Sparrow
+| 4zexal_03b_nelson.ydc | |The Sparrow
+| 4zexal_04a_yuma.ydc | |Feline Frenzy
+| 4zexal_04b_cathy.ydc | |Feline Frenzy
+| 4zexal_05a_yuma.ydc | |Love Hurts
+| 4zexal_05b_anna.ydc | ||Love Hurts
+| 4zexal_06a_yuma.ydc | |Double Jeopardy
+| 4zexal_06b_dextra.ydc | |Double Jeopardy
+| 4zexal_07a_kite.ydc | |The Dragon Awakens
+| 4zexal_07b_trey.ydc | |The Dragon Awakens
+| 4zexal_08a_kite.ydc | |Cosmic Chaos
+| 4zexal_08b_quinton.ydc | |Cosmic Chaos
+| 4zexal_09a_shark.ydc | |Swimming with Sharks
+| 4zexal_09b_quattro.ydc | |Swimming with Sharks
+| 4zexal_10a_yuma.ydc | |Rockin' and Rollin'
+| 4zexal_10b_nistro.ydc | |Rockin' and Rollin'
+| 4zexal_11a_yuma.ydc | |Duel of Destiny
+| 4zexal_11b_shark.ydc | |Duel of Destiny
+| 4zexal_12a_yuma.ydc | |Sphere of Fear
+| 4zexal_12b_vetrix.ydc | |Sphere of Fear
+| 4zexal_13a_yuma.ydc | |A Trio's Challenge
+| 4zexal_13b_drfaker.ydc | |A Trio's Challenge
+| 4zexal_14a_yuma.ydc | |Counter Offensive
+| 4zexal_14b_alito.ydc | |Counter Offensive
+| 4zexal_15a_ray.ydc | |Dual Duel
+| 4zexal_15b_girag.ydc | |Dual Duel
+| 4zexal_16a_shark.ydc | |Search for Shadows, Pt. 1
+| 4zexal_16b_dumon.ydc | |Search for Shadows, Pt. 1
+| 4zexal_17a_kite.ydc | |Search for Shadows, Pt. 2
+| 4zexal_17b_mizar.ydc | |Search for Shadows, Pt. 2
+| 4zexal_18a_yuma.ydc | |Search for Shadows, Pt. 3
+| 4zexal_18b_vector.ydc | |Search for Shadows, Pt. 3
+| 4zexal_19a_yuma.ydc | |Barian Vengeance
+| 4zexal_19b_nistro.ydc | |Barian Vengeance
+| 4zexal_20a_shark.ydc | |A Sea of Troubles
+| 4zexal_20b_rio.ydc | |A Sea of Troubles
+| 4zexal_21a_nash.ydc | |Clash of the Emperors
+| 4zexal_21b_vector.ydc | |Clash of the Emperors
+| 4zexal_22a_yuma.ydc | |The New World
+| 4zexal_22b_donthousand.ydc | |The New World
+| 4zexal_23a_yuma.ydc | |The Battle of Three Worlds
+| 4zexal_23b_nash.ydc | |The Battle of Three Worlds
+| 4zexal_24a_yuma.ydc | |Forever ZEXAL
+| 4zexal_24b_astral.ydc | |Forever ZEXAL
+| 4zexal_dlc1a_bronk.ydc | |Roots of the Problem
+| 4zexal_dlc1b_darkmist.ydc | |Roots of the Problem
 | 4zexal_dlc2a_yuma.ydc | 
 | 4zexal_dlc2b_darkmist.ydc | 
-| 4zexal_hard_alito.ydc | 
-| 4zexal_hard_anna.ydc | 
-| 4zexal_hard_astral.ydc | 
-| 4zexal_hard_bronk.ydc | 
-| 4zexal_hard_cathy.ydc | 
-| 4zexal_hard_darkmist.ydc | 
-| 4zexal_hard_dextra.ydc | 
-| 4zexal_hard_donthousand.ydc | 
-| 4zexal_hard_drfaker.ydc | 
-| 4zexal_hard_dumon.ydc | 
-| 4zexal_hard_flip.ydc | 
-| 4zexal_hard_girag.ydc | 
-| 4zexal_hard_kite.ydc | 
-| 4zexal_hard_mizar.ydc | 
-| 4zexal_hard_nash.ydc | 
-| 4zexal_hard_nelson.ydc | 
-| 4zexal_hard_nistro.ydc | 
-| 4zexal_hard_quattro.ydc | 
-| 4zexal_hard_quinton.ydc | 
-| 4zexal_hard_ray.ydc | 
-| 4zexal_hard_rio.ydc | 
-| 4zexal_hard_shark.ydc | 
-| 4zexal_hard_trey.ydc | 
-| 4zexal_hard_vector.ydc | 
-| 4zexal_hard_vetrix.ydc | 
-| 4zexal_hard_yuma.ydc | 
-| 4zexal_hard_zexal.ydc | 
-| 4zexal_hard_zexaliii.ydc | 
+| 4zexal_hard_alito.ydc | | Challenge
+| 4zexal_hard_anna.ydc | | Challenge
+| 4zexal_hard_astral.ydc | | Challenge
+| 4zexal_hard_bronk.ydc | | Challenge
+| 4zexal_hard_cathy.ydc | | Challenge
+| 4zexal_hard_darkmist.ydc | | Challenge
+| 4zexal_hard_dextra.ydc | | Challenge
+| 4zexal_hard_donthousand.ydc | | Challenge
+| 4zexal_hard_drfaker.ydc | | Challenge
+| 4zexal_hard_dumon.ydc | | Challenge
+| 4zexal_hard_flip.ydc | | Challenge
+| 4zexal_hard_girag.ydc | | Challenge
+| 4zexal_hard_kite.ydc | | Challenge
+| 4zexal_hard_mizar.ydc | | Challenge
+| 4zexal_hard_nash.ydc | | Challenge
+| 4zexal_hard_nelson.ydc | | Challenge
+| 4zexal_hard_nistro.ydc | | Challenge
+| 4zexal_hard_quattro.ydc | | Challenge
+| 4zexal_hard_quinton.ydc | | Challenge
+| 4zexal_hard_ray.ydc | | Challenge
+| 4zexal_hard_rio.ydc | | Challenge
+| 4zexal_hard_shark.ydc | | Challenge
+| 4zexal_hard_trey.ydc | | Challenge
+| 4zexal_hard_vector.ydc | | Challenge
+| 4zexal_hard_vetrix.ydc | | Challenge
+| 4zexal_hard_yuma.ydc | | Challenge
+| 4zexal_hard_zexal.ydc | | Challenge
+| 4zexal_hard_zexaliii.ydc | | Challenge
 | 4zexal_unlockdeck_1.ydc | 
 | 4zexal_unlockdeck_2.ydc | 
 
