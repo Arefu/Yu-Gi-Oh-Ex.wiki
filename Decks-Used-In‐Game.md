@@ -534,81 +534,81 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - VRAINS
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| vrains_01a_playmaker.ydc | 
-| vrains_01b_knightofhanoi.ydc | 
-| vrains_02a_playmaker.ydc | 
-| vrains_02b_gore.ydc | 
-| vrains_03a_playmaker.ydc | 
-| vrains_03b_blueangel.ydc | 
-| VRAINS_04a_Playmaker.ydc | 
-| VRAINS_04b_VarisVer1.ydc | 
-| VRAINS_05a_Playmaker.ydc | 
-| VRAINS_05b_GhostGal.ydc | 
-| VRAINS_06a_Playmaker.ydc | 
-| VRAINS_06b_AkiraZaizen.ydc | 
-| VRAINS_07a_VarisVer1.ydc | 
-| VRAINS_07b_GhostGal.ydc | 
-| VRAINS_08a_Specter.ydc | 
-| VRAINS_08b_BlueAngel.ydc | 
-| VRAINS_09a_Playmaker.ydc | 
-| VRAINS_09b_Specter.ydc | 
-| VRAINS_10a_VarisVer1.ydc | 
-| VRAINS_10b_Gore.ydc | 
-| VRAINS_11a_Playmaker.ydc | 
-| VRAINS_11b_VarisVer1.ydc | 
-| VRAINS_13a_Playmaker.ydc | 
-| VRAINS_13b_BloodShepherd.ydc | 
-| VRAINS_14a_Soulburner.ydc | 
-| VRAINS_14b_BlueGirl.ydc | 
-| VRAINS_15a_VarisVer2.ydc | 
-| VRAINS_15b_Windy.ydc | 
-| VRAINS_16a_BloodShepherd.ydc | 
-| VRAINS_16b_GhostGal.ydc | 
-| VRAINS_17a_VarisVer2.ydc | 
-| VRAINS_17b_BloodShepherd.ydc | 
-| VRAINS_19a_Lightning.ydc | 
-| VRAINS_19b_Specter.ydc | 
-| VRAINS_20a_Soulburner.ydc | 
-| VRAINS_20b_Windy.ydc | 
-| VRAINS_21a_Bohman.ydc | 
-| VRAINS_21b_BlueMaiden.ydc | 
-| VRAINS_22a_Bohman.ydc | 
-| VRAINS_22b_Soulburner.ydc | 
-| VRAINS_23a_VarisVer2.ydc | 
-| VRAINS_23b_Lightning.ydc | 
-| VRAINS_24a_Playmaker.ydc | 
-| VRAINS_24b_Bohman.ydc | 
-| VRAINS_25a_Roboppi.ydc | 
-| VRAINS_25b_GhostGal.ydc | 
-| VRAINS_26a_Ai.ydc | 
-| VRAINS_26b_GoreBountyHunter.ydc | 
-| VRAINS_27a_Ai.ydc | 
-| VRAINS_27b_BlueMaiden.ydc | 
-| VRAINS_28a_Soulburner.ydc | 
-| VRAINS_28b_Roboppi.ydc | 
-| VRAINS_29a_Soulburner.ydc | 
-| VRAINS_29b_VarisVer2.ydc | 
-| VRAINS_30a_Playmaker.ydc | 
-| VRAINS_30b_Ai.ydc | 
-| VRAINS_hard_Ai.ydc | 
-| VRAINS_hard_AkiraZaizen.ydc | 
-| VRAINS_hard_BloodShepherd.ydc | 
-| vrains_hard_blueangel.ydc | 
-| VRAINS_hard_BlueGirl.ydc | 
-| VRAINS_hard_BlueMaiden.ydc | 
-| VRAINS_hard_Bohman.ydc | 
-| VRAINS_hard_GhostGal.ydc | 
-| vrains_hard_gore.ydc | 
-| VRAINS_hard_GoreBountyHunter.ydc | 
-| vrains_hard_knightofhanoi.ydc | 
-| VRAINS_hard_Lightning.ydc | 
-| vrains_hard_playmaker.ydc | 
-| VRAINS_hard_Roboppi.ydc | 
-| VRAINS_hard_Soulburner.ydc | 
-| VRAINS_hard_Specter.ydc | 
-| VRAINS_hard_VarisVer1.ydc | 
-| VRAINS_hard_VarisVer2.ydc | 
-| VRAINS_hard_Windy.ydc | 
+| vrains_01a_playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | My Name is Playmaker
+| vrains_01b_knightofhanoi.ydc | [Knight of Hanoi](https://yugipedia.com/wiki/Knights_of_Hanoi) | My Name is Playmaker
+| vrains_02a_playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | The Three Count Rings 
+| vrains_02b_gore.ydc | [The Gore](https://yugipedia.com/wiki/George_Gore) | The Three Count Rings 
+| vrains_03a_playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | Hanoi's Angel
+| vrains_03b_blueangel.ydc | [Blue Angel](https://yugipedia.com/wiki/Skye_Zaizen) | Hanoi's Angel
+| VRAINS_04a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | A Storm is Coming
+| VRAINS_04b_VarisVer1.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | A Storm is Coming
+| VRAINS_05a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | Ghost Gal's Invitation
+| VRAINS_05b_GhostGal.ydc | [Ghost Gal](https://yugipedia.com/wiki/Emma_Bessho) | Ghost Gal's Invitation 
+| VRAINS_06a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | Dueling for Answers
+| VRAINS_06b_AkiraZaizen.ydc | [Akira Zaizen](https://yugipedia.com/wiki/Akira_Zaizen) | Dueling for Answers
+| VRAINS_07a_VarisVer1.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Under VRAINS
+| VRAINS_07b_GhostGal.ydc | [Ghost Gal](https://yugipedia.com/wiki/Emma_Bessho) |  Under VRAINS
+| VRAINS_08a_Specter.ydc | [Specter](https://yugipedia.com/wiki/Spectre) | Once Upon a Time
+| VRAINS_08b_BlueAngel.ydc | [Blue Angel](https://yugipedia.com/wiki/Skye_Zaizen) | Once Upon a Time
+| VRAINS_09a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | A Bridge Too Far
+| VRAINS_09b_Specter.ydc | [Specter](https://yugipedia.com/wiki/Spectre) | A Bridge Too Far
+| VRAINS_10a_VarisVer1.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Gore at War
+| VRAINS_10b_Gore.ydc | [The Gore](https://yugipedia.com/wiki/George_Gore) | Gore at War
+| VRAINS_11a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | Link to the Future
+| VRAINS_11b_VarisVer1.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Link to the Future
+| VRAINS_13a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | The Bounty Hunter
+| VRAINS_13b_BloodShepherd.ydc | [Blood Shepherd](https://yugipedia.com/wiki/Kenneth_Drayden) | The Bounty Hunter
+| VRAINS_14a_Soulburner.ydc | [Soulburner](https://yugipedia.com/wiki/Theodore_Hamilton) | Blue Gal's Here!
+| VRAINS_14b_BlueGirl.ydc | [Blue Girl](https://yugipedia.com/wiki/Skye_Zaizen) | Blue Gal's Here!
+| VRAINS_15a_VarisVer2.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Tuning Rokkets
+| VRAINS_15b_Windy.ydc | [Windy](https://yugipedia.com/wiki/Windy) | Tuning Rokkets
+| VRAINS_16a_BloodShepherd.ydc | [Blood Shepherd](https://yugipedia.com/wiki/Kenneth_Drayden) | Battle of the Siblings
+| VRAINS_16b_GhostGal.ydc | [Ghost Gal](https://yugipedia.com/wiki/Emma_Bessho) | Battle of the Siblings 
+| VRAINS_17a_VarisVer2.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Friend or Foe 
+| VRAINS_17b_BloodShepherd.ydc | [Blood Shepherd](https://yugipedia.com/wiki/Kenneth_Drayden) | Friend or Foe 
+| VRAINS_19a_Lightning.ydc | [Lightning](https://yugipedia.com/wiki/Lightning) | Specter's Plan
+| VRAINS_19b_Specter.ydc | [Specter](https://yugipedia.com/wiki/Spectre) | Specter's Plan
+| VRAINS_20a_Soulburner.ydc | [Soulburner](https://yugipedia.com/wiki/Theodore_Hamilton) | Windy's Revenge
+| VRAINS_20b_Windy.ydc | [Windy](https://yugipedia.com/wiki/Windy) | Windy's Revenge
+| VRAINS_21a_Bohman.ydc | [Bohman](https://yugipedia.com/wiki/Bohman) | A New World Coming
+| VRAINS_21b_BlueMaiden.ydc | [Blue Maiden](https://yugipedia.com/wiki/Skye_Zaizen) | A New World Coming
+| VRAINS_22a_Bohman.ydc | [Bohman](https://yugipedia.com/wiki/Bohman) | Burning Soul
+| VRAINS_22b_Soulburner.ydc | [Soulburner](https://yugipedia.com/wiki/Theodore_Hamilton) | Burning Soul
+| VRAINS_23a_VarisVer2.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Anything to Win 
+| VRAINS_23b_Lightning.ydc | [Lightning](https://yugipedia.com/wiki/Lightning) | Anything to Win 
+| VRAINS_24a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | A Wish Entrusted
+| VRAINS_24b_Bohman.ydc | [Bohman](https://yugipedia.com/wiki/Bohman) | A Wish Entrusted
+| VRAINS_25a_Roboppi.ydc | [Roboppi](https://yugipedia.com/wiki/Roboppi) | Go Go Roboppi!
+| VRAINS_25b_GhostGal.ydc | [Ghost Gal](https://yugipedia.com/wiki/Emma_Bessho) |  Go Go Roboppi!
+| VRAINS_26a_Ai.ydc | [AI](https://yugipedia.com/wiki/Ai) | Unbreakable Spirit
+| VRAINS_26b_GoreBountyHunter.ydc | [The Gore](https://yugipedia.com/wiki/George_Gore) | Unbreakable Spirit
+| VRAINS_27a_Ai.ydc | [AI](https://yugipedia.com/wiki/Ai) | Ai's Conundrum
+| VRAINS_27b_BlueMaiden.ydc | [Blue Maiden](https://yugipedia.com/wiki/Skye_Zaizen) | Ai's Conundrum
+| VRAINS_28a_Soulburner.ydc | [Soulburner](https://yugipedia.com/wiki/Theodore_Hamilton) | Roboppi's Dream
+| VRAINS_28b_Roboppi.ydc | [Roboppi](https://yugipedia.com/wiki/Roboppi) | Roboppi's Dream
+| VRAINS_29a_Soulburner.ydc | [Soulburner](https://yugipedia.com/wiki/Theodore_Hamilton) | Back to the Beginning
+| VRAINS_29b_VarisVer2.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Back to the Beginning
+| VRAINS_30a_Playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | Separate Ways
+| VRAINS_30b_Ai.ydc | [AI](https://yugipedia.com/wiki/Ai) | Separate Ways
+| VRAINS_hard_Ai.ydc | [AI](https://yugipedia.com/wiki/Ai) | Challenge
+| VRAINS_hard_AkiraZaizen.ydc | [Akira Zaizen](https://yugipedia.com/wiki/Akira_Zaizen) | Challenge
+| VRAINS_hard_BloodShepherd.ydc | [Blood Shepherd](https://yugipedia.com/wiki/Kenneth_Drayden) | Challenge
+| vrains_hard_blueangel.ydc | [Blue Angel](https://yugipedia.com/wiki/Skye_Zaizen) | Challenge
+| VRAINS_hard_BlueGirl.ydc | [Blue Girl](https://yugipedia.com/wiki/Skye_Zaizen) | Challenge
+| VRAINS_hard_BlueMaiden.ydc | [Blue Maiden](https://yugipedia.com/wiki/Skye_Zaizen) | Challenge
+| VRAINS_hard_Bohman.ydc | [Bohman](https://yugipedia.com/wiki/Bohman) | Challenge
+| VRAINS_hard_GhostGal.ydc | [Ghost Gal](https://yugipedia.com/wiki/Emma_Bessho) |  Challenge
+| vrains_hard_gore.ydc | [The Gore](https://yugipedia.com/wiki/George_Gore) | Challenge
+| VRAINS_hard_GoreBountyHunter.ydc | [The Gore](https://yugipedia.com/wiki/George_Gore) | Challenge
+| vrains_hard_knightofhanoi.ydc | [Knight of Hanoi](https://yugipedia.com/wiki/Knights_of_Hanoi) | Challenge
+| VRAINS_hard_Lightning.ydc | [Lightning](https://yugipedia.com/wiki/Lightning) | Challenge
+| vrains_hard_playmaker.ydc | [Playmaker](https://yugipedia.com/wiki/Yusaku_Fujiki) | Challenge
+| VRAINS_hard_Roboppi.ydc | [Roboppi](https://yugipedia.com/wiki/Roboppi) | Challenge
+| VRAINS_hard_Soulburner.ydc | [Soulburner](https://yugipedia.com/wiki/Theodore_Hamilton) | Challenge
+| VRAINS_hard_Specter.ydc | [Specter](https://yugipedia.com/wiki/Spectre) | Challenge
+| VRAINS_hard_VarisVer1.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Challenge
+| VRAINS_hard_VarisVer2.ydc | [Varis](https://yugipedia.com/wiki/Roken_Kogami) | Challenge
+| VRAINS_hard_Windy.ydc | [Windy](https://yugipedia.com/wiki/Windy) | Challenge
 
 ## Yu-Gi-Oh - Other
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
