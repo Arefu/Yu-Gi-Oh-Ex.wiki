@@ -187,25 +187,25 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - 5DS
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| 3_5ds_01a_yuseifudo.ydc | |Ready, Set, Duel
+| 3_5ds_01a_yuseifudo.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Ready, Set, Duel
 | 3_5ds_01b_tetsu.ydc |  |Ready, Set, Duel
-| 3_5ds_02a_yusei.ydc | |A Blast from the Past
+| 3_5ds_02a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |A Blast from the Past
 | 3_5ds_02b_jack.ydc | | A Blast from the Past
-| 3_5ds_03a_yusei.ydc | |The Facility
+| 3_5ds_03a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Facility
 | 3_5ds_03b_bolt.ydc | |The Facility
-| 3_5ds_04a_yusei.ydc | |The Lockdown Duel
+| 3_5ds_04a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Lockdown Duel
 | 3_5ds_04b_armstrong.ydc | |The Lockdown Duel
-| 3_5ds_05a_yusei.ydc | |The Take Back
+| 3_5ds_05a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Take Back
 | 3_5ds_05b_tetsu.ydc | |The Take Back
 | 3_5ds_06a_greiger.ydc | |Welcome to the Fortune Cup
 | 3_5ds_06b_leo.ydc | |Welcome to the Fortune Cup
-| 3_5ds_07a_yusei.ydc | |Surprise, Surprise!
+| 3_5ds_07a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Surprise, Surprise!
 | 3_5ds_07b_hunter.ydc | |Surprise, Surprise!
 | 3_5ds_08a_yusei.ydc | |Second Round Showdown
-| 3_5ds_08b_greiger.ydc | |Second Round Showdown
+| 3_5ds_08b_greiger.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Second Round Showdown
 | 3_5ds_09a_yusei.ydc | |Duel of Dragons
 | 3_5ds_09b_akiza.ydc | |Duel of Dragons
-| 3_5ds_10a_yusei.ydc | |The Fortune Cup Finale
+| 3_5ds_10a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Fortune Cup Finale
 | 3_5ds_10b_jack.ydc | |The Fortune Cup Finale
 | 3_5ds_11a_sayer.ydc | |Supersensory Shakedown
 | 3_5ds_11b_leo.ydc | |Supersensory Shakedown
@@ -215,39 +215,39 @@ This table will highlight usage in the game, and when you should expect to verse
 | 3_5ds_13b_devack.ydc | |Mark of the Monkey
 | 3_5ds_14a_crow.ydc | |A Whale of a Ride
 | 3_5ds_14b_greiger.ydc | |A Whale of a Ride
-| 3_5ds_15a_yusei.ydc | |A Score to Settle
+| 3_5ds_15a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |A Score to Settle
 | 3_5ds_15b_kalin.ydc | |A Score to Settle
-| 3_5ds_16a_yusei.ydc | |Destiny's Will
+| 3_5ds_16a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Destiny's Will
 | 3_5ds_16b_roman.ydc | |Destiny's Will
 | 3_5ds_17a_jack.ydc | |Shadows of Doubt
 | 3_5ds_17b_carly.ydc | |Shadows of Doubt
 | 3_5ds_18a_akiza.ydc | |Truth and Consequences
 | 3_5ds_18b_misty.ydc | |Truth and Consequences
-| 3_5ds_19a_yusei.ydc | |Signs of Doom
+| 3_5ds_19a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Signs of Doom
 | 3_5ds_19b_rex.ydc | |Signs of Doom
-| 3_5ds_20a_yusei.ydc | |French Twist
+| 3_5ds_20a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |French Twist
 | 3_5ds_20b_sherry.ydc | |French Twist
-| 3_5ds_21a_yusei.ydc | |The Edge of Elimination Part 1
+| 3_5ds_21a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Edge of Elimination Part 1
 | 3_5ds_21b_andre.ydc | |The Edge of Elimination Part 1
-| 3_5ds_22a_yusei.ydc | |The Edge of Elimination Part 2
+| 3_5ds_22a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Edge of Elimination Part 2
 | 3_5ds_22b_breo.ydc | |The Edge of Elimination Part 2
-| 3_5ds_23a_yusei.ydc | |The Edge of Elimination Part 3
+| 3_5ds_23a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |The Edge of Elimination Part 3
 | 3_5ds_23b_jean.ydc | |The Edge of Elimination Part 3
 | 3_5ds_24a_jack.ydc | |Duel for Redemption
 | 3_5ds_24b_dragan.ydc | |Duel for Redemption
 | 3_5ds_25a_crow.ydc | |Tricking the Trickster
 | 3_5ds_25b_broder.ydc | |Tricking the Trickster
-| 3_5ds_26a_yusei.ydc | |Tricking the Trickster 2
+| 3_5ds_26a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Tricking the Trickster 2
 | 3_5ds_26b_halldor.ydc | |Tricking the Trickster 2
 | 3_5ds_27a_jack.ydc | |The Beginning of the End
 | 3_5ds_27b_lester.ydc | |The Beginning of the End
 | 3_5ds_28a_jack.ydc | |Dawn of the Machines
 | 3_5ds_28b_primo.ydc | |Dawn of the Machines
-| 3_5ds_29a_yusei.ydc | |Victory or Doom
+| 3_5ds_29a_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  |Victory or Doom
 | 3_5ds_29b_aporia.ydc | |Victory or Doom
-| 3_5Ds_30a_Yusei.ydc | |Fight for the Future
+| 3_5Ds_30a_Yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo) |Fight for the Future
 | 3_5Ds_30b_Jack.ydc | |Fight for the Future
-| 3_5ds_dlc1a_yusei.ydc | |Hope
+| 3_5ds_dlc1a_yusei.ydc | [Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo) |Hope
 | 3_5ds_dlc1b_antinomy.ydc | |Hope
 | 3_5ds_dlc2a_yusei.ydc | |Future Path
 | 3_5ds_dlc2b_zone.ydc | |Future Path
@@ -278,7 +278,7 @@ This table will highlight usage in the game, and when you should expect to verse
 | 3_5ds_hard_sayer.ydc | | Challenge
 | 3_5ds_hard_sherry.ydc | | Challenge
 | 3_5ds_hard_tetsu.ydc | | Challenge
-| 3_5ds_hard_yusei.ydc | | Challenge
+| 3_5ds_hard_yusei.ydc |[Yusei Fudo](https://yugipedia.com/wiki/Yusei_Fudo)  | Challenge
 | 3_5ds_hard_zone.ydc | | Challenge
 | 3_5ds_unlockdeck_1.ydc | 
 | 3_5ds_unlockdeck_2.ydc | 
@@ -295,7 +295,7 @@ This table will highlight usage in the game, and when you should expect to verse
 | 4zexal_04a_yuma.ydc | |Feline Frenzy
 | 4zexal_04b_cathy.ydc | |Feline Frenzy
 | 4zexal_05a_yuma.ydc | |Love Hurts
-| 4zexal_05b_anna.ydc | ||Love Hurts
+| 4zexal_05b_anna.ydc | |Love Hurts
 | 4zexal_06a_yuma.ydc | |Double Jeopardy
 | 4zexal_06b_dextra.ydc | |Double Jeopardy
 | 4zexal_07a_kite.ydc | |The Dragon Awakens
