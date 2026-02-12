@@ -9,86 +9,86 @@ This table will highlight usage in the game, and when you should expect to verse
 | 1classic_01b_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | The Duelist Kingdom
 | 1classic_02a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Heart of the Cards
 | 1classic_02b_seto.ydc | [Seto Kaiba](https://yugipedia.com/wiki/Seto_Kaiba) | The Heart of the Cards
-| 1classic_03a_yamiyugi.ydc | Yami Yugi | The Ultimate Great Moth
+| 1classic_03a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Ultimate Great Moth
 | 1classic_03b_weevil.ydc | [Weevil Underwood](https://yugipedia.com/wiki/Weevil_Underwood) | The Ultimate Great Moth
-| 1classic_04a_joey.ydc | Joey Wheeler | The Harpie Lady
+| 1classic_04a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | The Harpie Lady
 | 1classic_04b_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | The Harpie Lady
-| 1classic_05a_yamiyugi.ydc | Yami Yugi | Attack from the Deep
+| 1classic_05a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Attack from the Deep
 | 1classic_05b_mako.ydc | [Mako Tsunami](https://yugipedia.com/wiki/Mako_Tsunami) | Attack from the Deep
-| 1classic_06a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) 
-| 1classic_06b_rex.ydc | Rex Raptor
-| 1classic_06_2a_yamiyugi.ydc | Yami Yugi
-| 1classic_06_2b_yamibakura.ydc | Yami Bakura
-| 1classic_07a_yamiyugi.ydc | Yami Yugi
-| 1classic_07b_panik.ydc | PaniK
-| 1classic_08a_seto.ydc | Seto Kaiba
-| 1classic_08b_yamiyugi.ydc | Yami Yugi
-| 1classic_09a_tea.ydc | Téa Gardner
-| 1classic_09b_mai.ydc | Mai Valentine
-| 1classic_10a_yamiyugi.ydc | Yami Yugi
-| 1classic_10b_mai.ydc | Mai Valentine
-| 1classic_11a_joey.ydc | Joey Wheeler
-| 1classic_11b_bandit.ydc | Bandit Keith
-| 1classic_12a_yamiyugi.ydc | Yami Yugi
-| 1classic_12b_joey.ydc | Joey Wheeler
-| 1classic_13a_yamiyugi.ydc | Yami Yugi
-| 1classic_13b_pegasus.ydc | Maximillion Pegasus
-| 1classic_14a_yamiyugi.ydc | Yami Yugi
-| 1classic_14b_bandit.ydc | Bandit Keith
-| 1classic_15a_yamiyugi.ydc | Yami Yugi
-| 1classic_15b_seeker.ydc | Seeker 
-| 1classic_16a_yamiyugi.ydc | Yami Yugi
-| 1classic_16b_arkana.ydc | Arkana
-| 1classic_17a_joey.ydc | Joey Wheeler
-| 1classic_17b_weevil.ydc | Weevil Underwood
-| 1classic_18a_yamiyugi.ydc | Yami Yugi
-| 1classic_18b_strings.ydc | Strings
-| 1classic_19a_yamiyugi.ydc | Yami Yugi
-| 1classic_19b_yamibakura.ydc | Yami Bakura
-| 1classic_20a_joey.ydc | Joey Wheeler
-| 1classic_20b_odion.ydc | Odion
-| 1classic_21a_seto.ydc | Seto Kaiba
-| 1classic_21b_ishizu.ydc | Ishizu Ishtar
-| 1classic_22a_yamiyugi.ydc | Yami Yugi
-| 1classic_22b_seto.ydc | Seto Kaiba
-| 1classic_23a_yamiyugi.ydc | Yami Yugi
-| 1classic_23b_yamimarik.ydc | Yami Marik
-| wd_joey_joeywheeler_maivalentine_a.ydc | Joey Wheeler
-| wd_joey_joeywheeler_maivalentine_b.ydc | Mai Valentine
-| wd_joey_joeywheeler_valon_a.ydc | Joey Wheeler
-| wd_joey_joeywheeler_valon_b.ydc | Valon
-| wd_yugi_setokaiba_alister_a.ydc | Seto Kaiba
-| wd_yugi_setokaiba_alister_b.ydc | Alister
-| wd_yugi_yamiyugi_dartz_a.ydc | Yami Yugi
-| wd_yugi_yamiyugi_dartz_b.ydc | Dartz
-| wd_yugi_yamiyugi_rafael_a.ydc | Yami Yugi
-| wd_yugi_yamiyugi_rafael_b.ydc | Rafael
-| 1classic_24a_yugimuto.ydc | Yugi Muto
-| 1classic_24b_yamiyugi.ydc | Yami Yugi
-| 1classic_dlc1a_joey.ydc | Joey Wheeler
-| 1classic_dlc1b_bonz.ydc | Bonz
-| 1classic_dlc2a_pegasus.ydc | Maximillion Pegasus
-| 1classic_dlc2b_seto.ydc | Seto Kaiba
-| 1classic_hard_arkana.ydc | Arkana
-| 1classic_hard_bakura.ydc | Yami Bakura
-| 1classic_hard_bandit.ydc | Bandit Keith
-| 1classic_hard_bonz.ydc | Bonz
-| 1classic_hard_ishizu.ydc | Ishizu Ishtar
-| 1classic_hard_joey.ydc | Joey Wheeler
-| 1classic_hard_mai.ydc | Mai Valentine
-| 1classic_hard_mako.ydc | Mako Tsunami
-| 1classic_hard_odion.ydc | Odion
-| 1classic_hard_panik.ydc | Panik
-| 1classic_hard_pegasus.ydc | Maximillion Pegasus
-| 1classic_hard_rex.ydc | Rex Raptor
-| 1classic_hard_seeker.ydc | Seeker 
-| 1classic_hard_seto.ydc | Seto Kaiba
-| 1classic_hard_strings.ydc | Strings 
-| 1classic_hard_tea.ydc | Téa Gardner
-| 1classic_hard_weevil.ydc | Weevil Underwood
-| 1classic_hard_yamimarik.ydc | Yami Marik
-| 1classic_hard_yamiyugi.ydc | Yami Yugi
-| 1classic_hard_yugimuto.ydc | Yugi Muto
+| 1classic_06a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | The Dinosaur Duelist
+| 1classic_06b_rex.ydc | [Rex Raptor](https://yugipedia.com/wiki/Rex_Raptor) | The Dinosaur Duelist 
+| 1classic_06_2a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Evil Spirit of the Ring
+| 1classic_06_2b_yamibakura.ydc | [Yami Bakura](https://yugipedia.com/wiki/Yami_Bakura) | Evil Spirit of the Ring
+| 1classic_07a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | PaniK Attack
+| 1classic_07b_panik.ydc | PaniK | PaniK Attack
+| 1classic_08a_seto.ydc | Seto Kaiba | The Face Off
+| 1classic_08b_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Face Off
+| 1classic_09a_tea.ydc | Téa Gardner | A Duel of Tears
+| 1classic_09b_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | A Duel of Tears
+| 1classic_10a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Duel Identity
+| 1classic_10b_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | Duel Identity
+| 1classic_11a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | Keith's Machinations
+| 1classic_11b_bandit.ydc | Bandit Keith | Keith's Machinations
+| 1classic_12a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Best Friends, Best Duelists
+| 1classic_12b_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | Best Friends, Best Duelists
+| 1classic_13a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Match of the Millennium
+| 1classic_13b_pegasus.ydc | Maximillion Pegasus | The Match of the Millennium
+| 1classic_14a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Mystery Duelist 
+| 1classic_14b_bandit.ydc | Bandit Keith | The Mystery Duelist 
+| 1classic_15a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi)| Battle City Begins
+| 1classic_15b_seeker.ydc | Seeker | Battle City Begins
+| 1classic_16a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Master of Magicians
+| 1classic_16b_arkana.ydc | Arkana | The Master of Magicians
+| 1classic_17a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | Playing with a Parasite
+| 1classic_17b_weevil.ydc | [Weevil Underwood](https://yugipedia.com/wiki/Weevil_Underwood) | Playing with a Parasite
+| 1classic_18a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Mime Control
+| 1classic_18b_strings.ydc | [Strings](https://yugipedia.com/wiki/Strings) | Mime Control
+| 1classic_19a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Dark Spirit Revealed
+| 1classic_19b_yamibakura.ydc | [Yami Bakura](https://yugipedia.com/wiki/Yami_Bakura) | The Dark Spirit Revealed
+| 1classic_20a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | The Awakening of Evil
+| 1classic_20b_odion.ydc | Odion | The Awakening of Evil
+| 1classic_21a_seto.ydc | Seto Kaiba | A Duel with Destiny
+| 1classic_21b_ishizu.ydc | Ishizu Ishtar | A Duel with Destiny
+| 1classic_22a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Clash in the Colosseum
+| 1classic_22b_seto.ydc | Seto Kaiba | Clash in the Colosseum
+| 1classic_23a_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Final Face Off
+| 1classic_23b_yamimarik.ydc | Yami Marik | The Final Face Off
+| wd_joey_joeywheeler_maivalentine_a.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | A New Evil 
+| wd_joey_joeywheeler_maivalentine_b.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | A New Evil 
+| wd_yugi_setokaiba_alister_a.ydc | Seto Kaiba | Deja Duel 
+| wd_yugi_setokaiba_alister_b.ydc | Alister | Deja Duel
+| wd_joey_joeywheeler_valon_a.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | Fighting for a Friend
+| wd_joey_joeywheeler_valon_b.ydc | Valon | Fighting for a Friend
+| wd_yugi_yamiyugi_rafael_a.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Grappling with a Guardian
+| wd_yugi_yamiyugi_rafael_b.ydc | Rafael | Grappling with a Guardian
+| wd_yugi_yamiyugi_dartz_a.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | A Duel with Dartz!
+| wd_yugi_yamiyugi_dartz_b.ydc | Dartz | A Duel with Dartz!
+| 1classic_24a_yugimuto.ydc | [Yugi Muto](https://yugipedia.com/wiki/Yugi_Muto) | The Final Duel
+| 1classic_24b_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | The Final Duel
+| 1classic_dlc1a_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | Arena of Lost Souls
+| 1classic_dlc1b_bonz.ydc | Bonz | Arena of Lost Souls
+| 1classic_dlc2a_pegasus.ydc | Maximillion Pegasus | Champion vs. Creator
+| 1classic_dlc2b_seto.ydc | Seto Kaiba | Champion vs. Creator
+| 1classic_hard_arkana.ydc | Arkana | Challenge
+| 1classic_hard_bakura.ydc | [Yami Bakura](https://yugipedia.com/wiki/Yami_Bakura) | Challenge
+| 1classic_hard_bandit.ydc | Bandit Keith | Challenge
+| 1classic_hard_bonz.ydc | Bonz | Challenge
+| 1classic_hard_ishizu.ydc | Ishizu Ishtar | Challenge
+| 1classic_hard_joey.ydc | [Joey Wheeler](https://yugipedia.com/wiki/Joey_Wheeler) | Challenge
+| 1classic_hard_mai.ydc | [Mai Valentine](https://yugipedia.com/wiki/Mai_Valentine) | Challenge
+| 1classic_hard_mako.ydc | Mako Tsunami | Challenge
+| 1classic_hard_odion.ydc | Odion | Challenge
+| 1classic_hard_panik.ydc | Panik | Challenge
+| 1classic_hard_pegasus.ydc | Maximillion Pegasus | Challenge
+| 1classic_hard_rex.ydc | [Rex Raptor](https://yugipedia.com/wiki/Rex_Raptor) | Challenge
+| 1classic_hard_seeker.ydc | Seeker  | Challenge
+| 1classic_hard_seto.ydc | Seto Kaiba | Challenge
+| 1classic_hard_strings.ydc | [Strings](https://yugipedia.com/wiki/Strings)  | Challenge
+| 1classic_hard_tea.ydc | Téa Gardner | Challenge
+| 1classic_hard_weevil.ydc | [Weevil Underwood](https://yugipedia.com/wiki/Weevil_Underwood) | Challenge
+| 1classic_hard_yamimarik.ydc | Yami Marik | Challenge
+| 1classic_hard_yamiyugi.ydc | [Yami Yugi](https://yugipedia.com/wiki/Yami_Yugi) | Challenge
+| 1classic_hard_yugimuto.ydc | [Yugi Muto](https://yugipedia.com/wiki/Yugi_Muto) | Challenge
 | 1classic_unlockdeck_1.ydc | 
 | 1classic_unlockdeck_2.ydc | 
 
