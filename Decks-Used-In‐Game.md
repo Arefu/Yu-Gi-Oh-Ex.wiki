@@ -372,74 +372,105 @@ This table will highlight usage in the game, and when you should expect to verse
 ## Yu-Gi-Oh - Arc-V
 | *Deck File Name* | *Character Who Uses* | *Where Is It Used* | 
 | ------|  ------|  ------|
-| arcv_01a_yuya.ydc | 
-| arcv_01b_sledgehammer.ydc | 
-| arcv_02a_yuya.ydc | 
-| arcv_02b_shingo.ydc | 
-| arcv_03a_yuya.ydc | 
-| arcv_03b_hokuto.ydc | 
-| arcv_04a_masumi.ydc | 
-| arcv_04b_yuzu.ydc | 
-| arcv_05a_gogenzaka.ydc | 
-| arcv_05b_yaiba.ydc | 
-| arcv_06a_yuya.ydc | 
-| arcv_06b_aurasentia.ydc | 
-| arcv_07a_yuzu.ydc | 
-| arcv_07b_masumi.ydc | 
-| arcv_08a_yuya.ydc | 
-| arcv_08b_shingo.ydc | 
-| arcv_09a_shayobsidian.ydc | 
-| arcv_09b_sora.ydc | 
-| arcv_10a_yugo.ydc | 
-| arcv_10b_yuto.ydc | 
-| arcv_11a_celina.ydc | 
-| arcv_11b_dennismacfield.ydc | 
-| arcv_12a_tsukikage.ydc | 
-| arcv_12b_obeliskforce.ydc | 
-| arcv_13a_yuya.ydc | 
-| arcv_13b_sora.ydc | 
-| arcv_14a_yugo.ydc | 
-| arcv_14b_duelchaser227.ydc | 
-| arcv_15a_crowhoganarcv.ydc | 
-| arcv_15b_gogenzaka.ydc | 
-| arcv_16a_yuzu.ydc | 
-| arcv_16b_chojiro.ydc | 
-| arcv_17a_shayobsidian.ydc | 
-| arcv_17b_dennismacfield.ydc | 
-| arcv_18a_crowhoganarcv.ydc | 
-| arcv_18b_shayobsidian.ydc | 
-| arcv_19a_yuya.ydc | 
-| arcv_19b_crowhoganarcv.ydc | 
+| arcv_01a_yuya.ydc | |Swing Into Action
+| arcv_01b_sledgehammer.ydc | |Swing Into Action
+| arcv_02a_yuya.ydc | |Trade Bait
+| arcv_02b_shingo.ydc | |Trade Bait
+| arcv_03a_yuya.ydc | |Dueling with the Stars
+| arcv_03b_hokuto.ydc | |Dueling with the Stars
+| arcv_04a_masumi.ydc | |You Show 'Em
+| arcv_04b_yuzu.ydc | |You Show 'Em
+| arcv_05a_gogenzaka.ydc | |Going, Going, Gong
+| arcv_05b_yaiba.ydc | |Going, Going, Gong
+| arcv_06a_yuya.ydc | |A Date with Fate
+| arcv_06b_aurasentia.ydc | |A Date with Fate
+| arcv_07a_yuzu.ydc | |Fusion Foes
+| arcv_07b_masumi.ydc | |Fusion Foes
+| arcv_08a_yuya.ydc | |The Pendulum Swings Both Ways
+| arcv_08b_shingo.ydc | |The Pendulum Swings Both Ways
+| arcv_09a_shayobsidian.ydc | |Making the Cut
+| arcv_09b_sora.ydc | |Making the Cut
+| arcv_10a_yugo.ydc | |A Dark Reflection
+| arcv_10b_yuto.ydc | |A Dark Reflection
+| arcv_11a_celina.ydc | |Obelisk Assault
+| arcv_11b_dennismacfield.ydc | |Obelisk Assault
+| arcv_12a_tsukikage.ydc |  |Battlefronts
+| arcv_12b_obeliskforce.ydc |  |Battlefronts
+| arcv_13a_yuya.ydc | |Fighting for Fun
+| arcv_13b_sora.ydc | |Fighting for Fun
+| arcv_14a_yugo.ydc | |City 'Scape
+| arcv_14b_duelchaser227.ydc | |City 'Scape
+| arcv_15a_crowhoganarcv.ydc | |Crow's Crew
+| arcv_15b_gogenzaka.ydc | |Crow's Crew
+| arcv_16a_yuzu.ydc | |A Concerted Effort
+| arcv_16b_chojiro.ydc | |A Concerted Effort
+| arcv_17a_shayobsidian.ydc | |Turbotainers
+| arcv_17b_dennismacfield.ydc | |Turbotainers
+| arcv_18a_crowhoganarcv.ydc | |Battle Birds
+| arcv_18b_shayobsidian.ydc | |Battle Birds
+| arcv_19a_yuya.ydc | |The Many Dimensions of Yuya
+| arcv_19b_crowhoganarcv.ydc | |The Many Dimensions of Yuya
+| arcv_20a_yugo.ydc | |Chain Game
+| arcv_20b_yuri.ydc | |Chain Game
+| arcv_21a_yuya.ydc | |Friendship Finale
+| arcv_21b_jackatlasarcv.ydc | |Friendship Finale
+| arcv_22a_declanakaba.ydc | |A Vicious Cycle
+| arcv_22b_jeanmichelroget.ydc | |A Vicious Cycle
+| arcv_23a_yuya.ydc | |Rush to Revenge
+| arcv_23b_kitetenjoarcv.ydc | |Rush to Revenge
+| arcv_24a_alexisrhodesarcv.ydc | |Rise of the Resistance
+| arcv_24b_obeliskforce.ydc | |Rise of the Resistance
+| arcv_25a_yuya.ydc | |Last Laugh
+| arcv_25b_asterphoenixarcv.ydc | |Last Laugh
+| arcv_26a_kitetenjoarcv.ydc | |All Duel Hands on Deck
+| arcv_26b_dennismacfield.ydc | |All Duel Hands on Deck
+| arcv_27a_rin.ydc | |Grip of the Parasite
+| arcv_27b_yugo.ydc | |Grip of the Parasite
+| arcv_28a_shayobsidian.ydc | |Family Face Off
+| arcv_28b_lulu.ydc | |Family Face Off
+| arcv_29a_yuri.ydc | |The Greedy Venomous Dragon
+| arcv_29b_yugo.ydc | |The Greedy Venomous Dragon
+| arcv_30a_yuya.ydc | |Time to Reunite
+| arcv_30b_yuri.ydc | |Time to Reunite
+| arcv_31a_declanakaba.ydc | |Pendulum of the Soul
+| arcv_31b_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC)| Pendulum of the Soul 
+| arcv_32a_yuya.ydc | |One Last Duel
+| arcv_32b_declanakaba.ydc | |One Last Duel
+| arcv_33a_yuya.ydc | |That's a Wrap!
+| arcv_33b_yusho.ydc | |That's a Wrap!
+| arcv_hard_alexisrhodesarcv.ydc | 
+| arcv_hard_asterphoenixarcv.ydc | 
+| arcv_hard_aurasentia.ydc | 
+| arcv_hard_celina.ydc | 
+| arcv_hard_chojiro.ydc | 
+| arcv_hard_crowhoganarcv.ydc | 
+| arcv_hard_declanakaba.ydc | 
+| arcv_hard_dennismacfield.ydc | 
+| arcv_hard_duelchaser227.ydc | 
+| arcv_hard_gogenzaka.ydc | 
+| arcv_hard_hokuto.ydc | 
+| arcv_hard_jackatlasarcv.ydc | 
+| arcv_hard_jeanmichelroget.ydc | 
+| arcv_hard_kitetenjoarcv.ydc | 
+| arcv_hard_lulu.ydc | 
+| arcv_hard_masumi.ydc | 
+| arcv_hard_obeliskforce.ydc | 
+| arcv_hard_rin.ydc | 
+| arcv_hard_shayobsidian.ydc | 
+| arcv_hard_shingo.ydc | 
+| arcv_hard_sledgehammer.ydc | 
+| arcv_hard_sora.ydc | 
+| arcv_hard_tsukikage.ydc | 
+| arcv_hard_yaiba.ydc | 
+| arcv_hard_yugo.ydc | 
+| arcv_hard_yuri.ydc | 
+| arcv_hard_yusho.ydc | [Yusho Sakaki](https://yugipedia.com/wiki/Yusho_Sakaki) |
+| arcv_hard_yuto.ydc | [Yuto](https://yugipedia.com/wiki/Yuto) |
+| arcv_hard_yuya.ydc | [Yuya Sakaki](https://yugipedia.com/wiki/Yuya_Sakaki) |
+| arcv_hard_yuzu.ydc | [Yuzu](https://yugipedia.com/wiki/Zuzu_Boyle) |
+| arcv_hard_zarc.ydc | [Z-Arc](https://yugipedia.com/wiki/Z-ARC) |
 | arcv_1a_yuya.ydc | 
 | arcv_1b_gogenzaka.ydc | 
-| arcv_20a_yugo.ydc | 
-| arcv_20b_yuri.ydc | 
-| arcv_21a_yuya.ydc | 
-| arcv_21b_jackatlasarcv.ydc | 
-| arcv_22a_declanakaba.ydc | 
-| arcv_22b_jeanmichelroget.ydc | 
-| arcv_23a_yuya.ydc | 
-| arcv_23b_kitetenjoarcv.ydc | 
-| arcv_24a_alexisrhodesarcv.ydc | 
-| arcv_24b_obeliskforce.ydc | 
-| arcv_25a_yuya.ydc | 
-| arcv_25b_asterphoenixarcv.ydc | 
-| arcv_26a_kitetenjoarcv.ydc | 
-| arcv_26b_dennismacfield.ydc | 
-| arcv_27a_rin.ydc | 
-| arcv_27b_yugo.ydc | 
-| arcv_28a_shayobsidian.ydc | 
-| arcv_28b_lulu.ydc | 
-| arcv_29a_yuri.ydc | 
-| arcv_29b_yugo.ydc | 
-| arcv_30a_yuya.ydc | 
-| arcv_30b_yuri.ydc | 
-| arcv_31a_declanakaba.ydc | 
-| arcv_31b_zarc.ydc | 
-| arcv_32a_yuya.ydc | 
-| arcv_32b_declanakaba.ydc | 
-| arcv_33a_yuya.ydc | 
-| arcv_33b_yusho.ydc | 
 | arcv_atlas_yuya_yuya_jackatlas_a.ydc | 
 | arcv_atlas_yuya_yuya_jackatlas_b.ydc | 
 | arcv_championship_tsukikage_aurasentia_a.ydc | 
@@ -474,37 +505,6 @@ This table will highlight usage in the game, and when you should expect to verse
 | arcv_dlc5a_hard_gogenzaka.ydc | 
 | arcv_dlc5b_hard_yaiba.ydc | 
 | arcv_dlc5b_yaiba.ydc | 
-| arcv_hard_alexisrhodesarcv.ydc | 
-| arcv_hard_asterphoenixarcv.ydc | 
-| arcv_hard_aurasentia.ydc | 
-| arcv_hard_celina.ydc | 
-| arcv_hard_chojiro.ydc | 
-| arcv_hard_crowhoganarcv.ydc | 
-| arcv_hard_declanakaba.ydc | 
-| arcv_hard_dennismacfield.ydc | 
-| arcv_hard_duelchaser227.ydc | 
-| arcv_hard_gogenzaka.ydc | 
-| arcv_hard_hokuto.ydc | 
-| arcv_hard_jackatlasarcv.ydc | 
-| arcv_hard_jeanmichelroget.ydc | 
-| arcv_hard_kitetenjoarcv.ydc | 
-| arcv_hard_lulu.ydc | 
-| arcv_hard_masumi.ydc | 
-| arcv_hard_obeliskforce.ydc | 
-| arcv_hard_rin.ydc | 
-| arcv_hard_shayobsidian.ydc | 
-| arcv_hard_shingo.ydc | 
-| arcv_hard_sledgehammer.ydc | 
-| arcv_hard_sora.ydc | 
-| arcv_hard_tsukikage.ydc | 
-| arcv_hard_yaiba.ydc | 
-| arcv_hard_yugo.ydc | 
-| arcv_hard_yuri.ydc | 
-| arcv_hard_yusho.ydc | 
-| arcv_hard_yuto.ydc | 
-| arcv_hard_yuya.ydc | 
-| arcv_hard_yuzu.ydc | 
-| arcv_hard_zarc.ydc | 
 | arcv_shay_dennis_shayobsidian_dennismacfield_a.ydc | 
 | arcv_shay_dennis_shayobsidian_dennismacfield_b.ydc | 
 | arcv_unlock1a.ydc | 
