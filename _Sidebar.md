@@ -13,7 +13,7 @@
   - [Changing A Card's Art](Changing-A-Card's-Art)
   - [Editing Story Deck](How-To-Edit-Story-Deck)
 - Loading Yu-Gi-Oh-Ex Mods
-  - [Using Anime Cards](How-To-Use-Anime-Cards
+  - [Using Anime Cards](How-To-Use-Anime-Cards)
 - File Formats
   - [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
   - [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
