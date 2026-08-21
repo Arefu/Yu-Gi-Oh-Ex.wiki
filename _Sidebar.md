@@ -2,8 +2,6 @@
 - [Content Structure](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content)
 - [How to Use WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide)
 - [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
-- [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation)
-- [Archiveless Loading](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Archiveless-Loading)
 - Making My Own Stuff
   - [YGO_Loader vs YGO-GUI Plugins](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh%E2%80%90GUI-Plugins-vs-Yu%E2%80%90Gi%E2%80%90Oh_Loader-Plugins-%E2%80%90-What-Do-They-Do)
 - [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
@@ -14,6 +12,7 @@
   - [Editing Story Deck](How-To-Edit-Story-Deck)
 - Loading Yu-Gi-Oh-Ex Mods
   - [Using Anime Cards](How-To-Use-Anime-Cards)
+  - [Archiveless Loading](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Archiveless-Loading)
 - File Formats
   - [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation)
   - [ZIB Files](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files)
