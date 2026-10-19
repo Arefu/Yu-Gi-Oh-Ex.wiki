@@ -1,3 +1,5 @@
+> **There's an easier way now!** WolfX can change a card's art straight from the [Card Manager's Art tab](WolfX-‐-Card-Manager#art), no extracting or repacking needed. This page is kept for the old workflow.
+
 Now that you’ve extracted the game files, let’s walk through changing card artwork.
 
 This covers the **PC version (Steam)** only — it's not tested, but it *should work for dumped Switch files* if you know where to look. This guide assumes you’re using the **WolfX** tool. If you haven't already, get the latest [Release](https://github.com/Arefu/Yu-Gi-Oh-Ex/releases), be sure to run from the **Release** folder! 
