@@ -13,7 +13,6 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 | Name | Values | Description | _Plugin_
 |---|---|---|---|
 |PluginsPath| String | This should be where the WolfX tools are being executed from, Yu-Gi-Oh_Launcher _should_ set this **IT IS MANDATORY** | Yu-Gi-Oh-GUI |
-|AutoLoadPlugins| BOOL | If you want Yu-Gi-Oh-GUI to automatically load plugins | Yu-Gi-Oh-GUI |
 |Speed | INT | Desired Speed Hacks default Speed | Yu-Gi-Oh-SpeedHacks |
 |NoAnimations | INT | Disable Duel Phase Animations | Yu-Gi-Oh-SpeedHacks |
 |NoMovies| INT | Disable Movie Animations | Yu-Gi-Oh-SpeedHacks |
@@ -25,6 +24,8 @@ The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu
 | StartingLP | INT | Determines the starting LP of each player in a SP Duel. | Yu-Gi-Oh-PatchMeOut |
 |Archive| STRING | Tells the game which Archive to use, E.G. YGO_2020, or say, if you wanted to have [Requiem](https://www.nexusmods.com/yugiohlegacyoftheduelistlinkevolution/mods/2) installed alongside the vanilla game, or another visual overhaul you can change this to match what you call the TOC/DAT files.| Yu-Gi-Oh-BetterLoad |
 | AllowMultiInstance | BOOL | Removes the Mutex Call in WinMain, you can have as many instances open as you like. | Yu-Gi-Oh-BetterLoad |
+| LooseLoading| BOOL | Lets you run the game from a folder not the DAT | Yu-Gi-Oh-BetterLoad |
+| Folder| STRING | The name of the folder you want to run from | Yu-Gi-Oh-BetterLoad |
 | LoadOrder | String | Determines which order to inject DLLs^ | Yu-Gi-Oh-Loader |
 
 
