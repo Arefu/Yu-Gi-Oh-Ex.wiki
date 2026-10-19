@@ -1,4 +1,4 @@
-The game's decks: every opponent's deck, the starter decks, the story decks. The game has **700 deck slots**. This page is the newer, easier way to do what [Editing Story Deck](How-To-Edit-Story-Deck) used to: no extracting `decks.zib`, no YDC Manager.
+The game's decks: every opponent's deck, the starter decks, the story decks. The game has **700 deck slots**. No extracting `decks.zib`, no YDC Manager: you edit decks straight from the game data.
 
 - **Standard:** every deck, the game's and your new ones, goes into `main\deckdata_<lang>.bin`, and its cards into `decks.zib` (both in the patch).
 - **Additional:** a deck that holds **custom cards** keeps only the game's cards in its `.ydc` (the game checks deck files while it loads, before custom cards exist), and its full list goes to `Yu-Gi-Oh-Ex\decks.json`. **Yu-Gi-Oh-Campaign** puts the custom cards in once the game is running. New decks are listed there too, with their unlock flag.

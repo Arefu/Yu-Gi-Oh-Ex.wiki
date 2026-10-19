@@ -1,6 +1,6 @@
 `.zib` files are archives inside the game's archive (see [ZIB Files](ZIB-Files)): the card art, the busts, `decks.zib`, `packs.zib` and so on. This page opens any of them, lists what's inside (with the card's name for card art), previews pictures, decks and pack lists, and lets you **extract**, **replace** and **add** files.
 
-This replaces the old Archive Manager (and the extract-then-repack steps in [Changing A Card's Art](Changing-A-Card's-Art)).
+This replaces the old Archive Manager, and its extract-then-repack steps.
 
 This page is **standard content**: files you replace or add are saved into the `.zib` in the game data (the patch).
 

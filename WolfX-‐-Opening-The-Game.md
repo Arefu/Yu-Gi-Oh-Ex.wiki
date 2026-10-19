@@ -1,6 +1,6 @@
 This is the page to read before any of the other WolfX guides. It covers opening the game's data, how the window works, the menus, how saving works and, most importantly, **where your changes actually go**. Most of the "why didn't my change show up" questions come back to something on this page.
 
-If you've used the old guides ([Extracting The Game](Packing-and-Extracting-The-Game), [Changing A Card's Art](Changing-A-Card's-Art)), the big change is that **you don't have to extract or repack the game any more**. WolfX opens `YGO_2020.dat` directly and saves your changes next to it.
+If you've modded the game before, the big change is that **you don't have to extract or repack the game any more**. WolfX opens `YGO_2020.dat` directly and saves your changes next to it.
 
 ---
 
@@ -106,7 +106,7 @@ WolfX also keeps a **`content.json`** in there up to date by itself. It lists wh
 | Item | What it does |
 |---|---|
 | `Config Editor` | Edits the game's `Config.ini`, every plugin's settings. See below. |
-| `Extract Game` (`Ctrl+E`) / `Pack Game` (`Ctrl+P`) | The old extract and repack workflow through `Yami-Yugi.exe`. With the patch archive you won't usually need these, but extracting is still handy if you want an extracted folder to open. See [Packing And Extracting The Game](Packing-and-Extracting-The-Game). |
+| `Extract Game` (`Ctrl+E`) / `Pack Game` (`Ctrl+P`) | The old extract and repack workflow through `Yami-Yugi.exe`. With the patch archive you won't usually need these, but extracting is still handy if you want an extracted folder to open: pick `YGO_2020.toc`, and Yami-Yugi extracts it into a `YGO_2020` folder next to WolfX. |
 | `Set Game Path` | Writes your game's install path to the registry, for the launcher. Needed if your copy isn't from Steam, see [Home](Home). |
 | `Verify Extracted Files` | Checks an extracted folder against the game's archive. |
 | `Language` | The language the older pages ([Forbidden & Limited](WolfX-‐-Forbidden-And-Limited)) use. |

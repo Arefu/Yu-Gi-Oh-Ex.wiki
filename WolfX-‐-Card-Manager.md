@@ -104,7 +104,7 @@ Saves into `bin\CARD_Name_<lang>.bin`, `CARD_Desc_<lang>.bin` and `CARD_Indx_<la
 
 ![WolfX -> Card Manager -> Art](.RES/WolfX_CardManager_Art.png)
 
-This replaces the old [Changing A Card's Art](Changing-A-Card's-Art) guide. You don't need to extract or repack anything any more.
+You don't need to extract or repack anything to change card art any more, it's all done here.
 
 A card has a **censored** picture (`2020.full.illust_j.jpg.zib`, what the game normally shows) and *some* cards also have an **uncensored** one (`2020.full.illust_a.jpg.zib`). Each is changed on its own, and each has the same buttons:
 
