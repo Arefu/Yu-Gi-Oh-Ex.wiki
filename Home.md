@@ -8,7 +8,17 @@ If you don’t own the game through proper means (e.g., [Steam](https://store.st
 
 For the `InstallLocation` key and set it to wherever your game is installed. This is required if you want the launcher to run the game without needing to manually specify a path. **You must do this** if you don't own a legit copy. Once that’s done, the game’s your oyster. Check out the sidebar for all the important info.
 
-A great place to start is the [WolfX - Tool Guide](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide), which covers the core editing tool for game content. I also strongly recommend backing up your original `YGO_2020.dat` and `YGO_2020.toc` files in case anything goes wrong — you probably don’t want to re-download the whole thing.
+A great place to start is [Opening The Game In WolfX](WolfX-‐-Opening-The-Game), which explains where your changes go, and then the guide for whichever page you want:
+
+- **Cards:** [Card Manager](WolfX-‐-Card-Manager) · [New Cards](WolfX-‐-New-Cards) · [Effects](WolfX-‐-Effects) · [Effect Library](WolfX-‐-Effect-Library) · [Card Genres](WolfX-‐-Card-Genres) · [Related Cards](WolfX-‐-Related-Cards) · [Card Links](WolfX-‐-Card-Links) · [Card Ids](WolfX-‐-Card-Ids) · [Name Sort](WolfX-‐-Name-Sort) · [Forbidden & Limited](WolfX-‐-Forbidden-And-Limited)
+- **Campaign:** [Characters](WolfX-‐-Characters) · [Decks](WolfX-‐-Decks) · [Campaign Series](WolfX-‐-Campaign-Series) · [Arenas](WolfX-‐-Arenas) · [Story Editor](WolfX-‐-Story-Editor) · [Tutorials](WolfX-‐-Tutorials)
+- **Shop:** [Packs](WolfX-‐-Packs) · [New Packs](WolfX-‐-New-Packs) · [Unlocks](WolfX-‐-Unlocks)
+- **Text:** [Text Tables](WolfX-‐-Text-Tables) · [Strings](WolfX-‐-Strings) · [How To Play](WolfX-‐-How-To-Play)
+- **Art & Menus:** [Sprite Sheets](WolfX-‐-Sprite-Sheets) · [Animlists](WolfX-‐-Animlists) · [Fonts](WolfX-‐-Fonts) · [Pages](WolfX-‐-Pages) · [Page Scripts (BOB)](WolfX-‐-Page-Scripts) · [Menus](WolfX-‐-Menus)
+- **Sound:** [Music](WolfX-‐-Music) · [Voice Over](WolfX-‐-Voice-Over) · [Videos](WolfX-‐-Videos)
+- **Files:** [Game Files & Loading](WolfX-‐-Game-Files-And-Loading) · [Archives (.zib)](WolfX-‐-Archives) · [Deck Files (.ydc)](WolfX-‐-Deck-Files) · [Save Editor](WolfX-‐-Save-Editor)
+
+The older [WolfX - Tool Guide](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide) is still there too. I also strongly recommend backing up your original `YGO_2020.dat` and `YGO_2020.toc` files in case anything goes wrong — you probably don’t want to re-download the whole thing.
 
 Get familiar with how the game stores its content — the [File Structure for Content](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content) page covers that. Also, keep an eye on any sidebar links that seem relevant to what you're trying to do.
 
