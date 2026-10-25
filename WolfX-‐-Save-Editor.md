@@ -36,6 +36,8 @@ You'll Need
 
 ## Cards
 
+Every card id from 0 to 65534 works here, custom cards included. The game's save only has room for ids up to 19999, so **Yu-Gi-Oh-Core** keeps the ones above that after the normal save data (its save extension). The editor reads and writes them there for you, and keeps any other plugin data in that part of the save just as it was.
+
 | Control | What it does |
 |---|---|
 | The grid | `Konami id`, `Card`, `Copies (0-3)` and `Seen (not NEW)`. |

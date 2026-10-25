@@ -33,7 +33,7 @@ When nothing is open, WolfX shows a start screen with:
 - **Open an extracted folder...** — a copy of the files taken out of `YGO_2020.dat`, any folder name.
 - **Recent** — the things you've opened before.
 
-You can also **drag and drop** the game folder, `YGO_2020.dat` / `YGO_2020.toc` or an extracted folder onto the window. Whatever you had open last is opened again next time you start WolfX.
+You can also **drag and drop** the game folder, `YGO_2020.dat` / `YGO_2020.toc` or an extracted folder onto the window. Whatever you had open last is opened again next time you start WolfX, **except a mod**: if you were editing a mod when you closed WolfX, it starts back on your own files (the game's `YGO_2020.dat` and your `Yu-Gi-Oh-Ex` folder). You only ever edit a mod by opening it on purpose with `File -> Edit a mod`, so you can't save into one by accident. See [Making A Mod](WolfX-‐-Making-A-Mod).
 
 The title bar always tells you what's open:
 
@@ -89,6 +89,8 @@ WolfX also keeps a **`content.json`** in there up to date by itself. It lists wh
 |---|---|
 | `Open YGO_2020.dat...` (`Ctrl+O`) | Open the game's archive. |
 | `Open extracted folder...` (`Ctrl+Shift+O`) | Open a folder of extracted files. |
+| `Edit a mod` | Every mod in your `Mods` folder (with its version, and `(off)` if it's switched off in the Mod Manager). Pick one and every page reads and saves **that mod's** files instead of yours. While you're in a mod, the top item is `Your own files (Yu-Gi-Oh-Ex folder)`, which takes you back. See [Making A Mod](WolfX-‐-Making-A-Mod). |
+| `Mod details...` | Only there while you're editing a mod: its version and author. |
 | `Open recent` | What you've opened before. |
 | `Save all` (`Ctrl+Shift+S`) | Saves every page that has changes. |
 | `Show the open folder` | Opens the game folder (or extracted folder) in Explorer. |
@@ -110,6 +112,17 @@ WolfX also keeps a **`content.json`** in there up to date by itself. It lists wh
 | `Set Game Path` | Writes your game's install path to the registry, for the launcher. Needed if your copy isn't from Steam, see [Home](Home). |
 | `Verify Extracted Files` | Checks an extracted folder against the game's archive. |
 | `Language` | The language the older pages ([Forbidden & Limited](WolfX-‐-Forbidden-And-Limited)) use. |
+| `Check for updates...` | Looks for a newer Yu-Gi-Oh-Ex release on GitHub and installs it for you (it asks first, and asks about anything you haven't saved). WolfX also checks by itself when it starts, at most once every 8 hours. |
+
+## The Help Menu
+
+![WolfX -> Help](.RES/WolfX_Menu_Help.png)
+
+`Help -> About WolfX...` shows which version you have, when it was built and where it's installed, plus a list of **everything installed with it** (the launcher and every plugin, with their versions and dates). If something's acting weird, a screenshot of this is the most useful thing you can send me.
+
+![WolfX -> Help -> About WolfX](.RES/WolfX_About.png)
+
+*"(local build)" means you built it yourself or are running it from `Binaries\Debug`, rather than a Release download. It also has its own `Check for updates...` button.*
 
 ## The Config Editor
 
@@ -122,7 +135,10 @@ WolfX also keeps a **`content.json`** in there up to date by itself. It lists wh
 - **The list on the left** is every plugin with how many settings it has, e.g. `Yu-Gi-Oh-AnimeCards (23)`.
 - **The grid** has `Setting`, `Value`, `Default` and `Set in Config.ini` (whether the line is actually in the file, or you're just seeing the default). The first row, **Load this plugin**, switches the whole plugin on or off.
 - **The box underneath** explains the setting you've clicked.
-- `Reset to default`, `Discard changes` and `Save`.
+- `Reset plugin` puts **every** setting of the plugin picked on the left back to its default (not its "Load this plugin" line). `Reset to default` does the same for just the setting you've clicked. `Discard changes` and `Save`.
+- **A setting at its default is taken out of `Config.ini` when you save.** Not set means the plugin's own default (vanilla), so your file only holds what you actually changed. The status line says how many lines it took out.
+- **Settings in blue** are being set by a mod you have switched on: the mod's value is used instead of yours while it's on. Hover over its last column to see which mod.
+- **While you're editing a mod** (`File -> Edit a mod`), the Config Editor edits **that mod's own** `Config.ini` instead of yours. The last column becomes `Set by the mod`, and settings a mod isn't allowed to change (plugin switches, multiplayer, save slots) aren't shown. See [Making A Mod](WolfX-‐-Making-A-Mod#step-3-settings-the-mod-needs).
 
 *Plugins that ship a manifest (`<DLL>.json`) bring their own settings with them, so a new plugin shows up here without WolfX needing an update. If you make plugins, see [Making My Own Stuff](Yu‐Gi‐Oh‐GUI-Plugins-vs-Yu‐Gi‐Oh_Loader-Plugins-‐-What-Do-They-Do).*
 
@@ -142,7 +158,7 @@ WolfX also keeps a **`content.json`** in there up to date by itself. It lists wh
 | **Konami id** | `4007` | The id everything in WolfX and the plugins uses. The game's cards are 3900 - 14968. |
 | **internal id** | `101` | The row in the game's card files. The [Card Ids](WolfX-‐-Card-Ids) page maps Konami ids to these. |
 | **password** | `89631139` | The 8 digits printed on the card, for the in-game password machine. |
-| **custom card id** | `15300` - `19999` | Your new cards. **Don't use 14969 - 15234**: the game keeps effect data for those "ghost" ids. |
+| **custom card id** | `15300` - `65534` | Your new cards. **Don't use 14969 - 15234**: the game keeps effect data for those "ghost" ids. 65535 means "no card" to the game. |
 
 ## Languages
 

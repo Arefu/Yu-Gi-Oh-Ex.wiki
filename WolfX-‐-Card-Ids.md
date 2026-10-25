@@ -19,7 +19,7 @@ You'll Need
 | Control | What it does |
 |---|---|
 | `Save` | Saves the table into the game data (`Ctrl+S`). |
-| `Copy next free id` | Copies the first Konami id in the custom range (**15300 - 19999**) that no card in `cards.json` uses yet. Handy for a new card. |
+| `Copy next free id` | Copies the first Konami id in the custom range (**15300 - 65534**) that no card in `cards.json` uses yet. Handy for a new card. |
 | `Show:` | `All ids`, `Cards`, `Reserved ids (no card)`, `Problems`, or `Your cards (cards.json)`. |
 | `Find:` | A Konami id, an internal id or part of a name. |
 | The list | `Konami id`, `Internal id`, `Name`. |

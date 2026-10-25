@@ -25,6 +25,7 @@ The page is split into three parts.
 |---|---|
 | `Find:` | Type a **Konami id** (`4007`) or part of a name (`blue-eyes`). The list filters as you type. |
 | Show box | `All cards`, `Game cards`, `Custom cards` or `Changed`. `Changed` is the quick way to see everything you've edited before you save. |
+| `Kinds` | Every kind of card in the list (Normal, Effect, Fusion, Synchro, Spell, Trap, Token...), each ticked. Untick one to hide those cards, e.g. untick Tokens to get them out of your way. It only changes what this list shows, nothing is saved. When something is hidden it says so, e.g. `Kinds (2 hidden)`, and `Show all` brings them back. |
 | The list | `Id`, `Name` and `Kind`. Custom cards are listed after the game's. |
 
 The line under the list tells you how many game cards and custom cards are loaded, and which languages the card text was found in (`E F G I J R S`).
@@ -163,7 +164,9 @@ Changing a game card's requirements saves to `Yu-Gi-Oh-Ex\summoning.json`, which
 
 ### Synchro
 
-`Tuner:` and `non-Tuners:` (each can be any monster, a Type, an Attribute, an archetype, a kind, or one named card), and `Materials in all (the Tuner + the non-Tuners):`, with an "exactly" option so no more non-Tuners can be used. `Read card text` fills it from the text, and `Use the generic rule` goes back to the game's normal rule (1 Tuner + 1 or more non-Tuners). A line underneath reads it back to you in plain English, e.g. *"Reads: 1 Tuner + 1 or more non-Tuner monsters"*.
+![WolfX -> Card Manager -> Summoning (Synchro)](.RES/WolfX_CardManager_Summoning_Synchro.png)
+
+`Tuners:` is **how many** Tuners (1 or 2) and what they have to be, and `non-Tuners:` is what the rest have to be (each can be any monster, a Type, an Attribute, an archetype, a kind, or one named card). With 2 Tuners, *both* have to meet the Tuner condition, like the game's own 2-Tuner Synchros. `Materials in all (the Tuners + the non-Tuners):` is the total, with an "exactly" option so no more non-Tuners can be used. `Read card text` fills it from the text (it understands "2 Tuners + ..." too), and `Use the generic rule` goes back to the game's normal rule (1 Tuner + 1 or more non-Tuners, or 2 Tuners for the cards that need two). A line underneath reads it back to you in plain English, e.g. *"Reads: 1 Tuner + 1 or more non-Tuner monsters"*.
 
 ### Xyz
 
@@ -174,6 +177,8 @@ Changing a game card's requirements saves to `Yu-Gi-Oh-Ex\summoning.json`, which
 Konami puts things like "2+ Effect Monsters" or "except Tokens" in the first slot and "1 Normal Monster" / "2 Spellcaster monsters" in the second, and the game tests **both** on every material. The third, `Including at least one:`, only has to be true for one material ("including a Link Monster"). How *many* materials is the Link Rating's business. `Any monsters` clears it.
 
 Each material box has the same picker: `Game rule`, `Any monster`, `Type`, `Attribute`, `Archetype`, `Kind`, `Level` (Link only) or `Card` (with `Pick card...`).
+
+*The `Archetype` lists on Synchro, Xyz and Link include **your own archetypes** too (the ones you made with `Edit archetypes...`, 419 and up), not just the game's. **Yu-Gi-Oh-Effects** makes the game's checks understand them.*
 
 ## Genres, Related cards and Links
 

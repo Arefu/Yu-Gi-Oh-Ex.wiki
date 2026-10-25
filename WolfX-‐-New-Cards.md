@@ -21,7 +21,7 @@ It's laid out like the [Card Manager](WolfX-‐-Card-Manager): your cards on the
 
 ### The Card List
 
-`Find:` filters by id or name. The list shows `Id`, `Name` and `Kind`, and the line under it tells you how many custom cards are in which `cards.json`.
+`Find:` filters by id or name, and the `Kinds` drop-down hides kinds of card you don't want to see (the same as on the [Card Manager](WolfX-‐-Card-Manager#the-card-list-left)). The list shows `Id`, `Name` and `Kind`, and the line under it tells you how many custom cards are in which `cards.json`.
 
 ### The Toolbar
 
@@ -43,7 +43,7 @@ Drawn exactly the way a game card is drawn, frame, stars, icons and all. Under i
 
 | Field | What it means |
 |---|---|
-| `Card id:` | **15300 to 19999.** `New card` picks the next free one for you. Don't use 14969 - 15234, the game keeps effect data for those. |
+| `Card id:` | **15300 to 65534**, so room for just over 50,000 cards. `New card` picks the next free one for you. Don't use 14969 - 15234, the game keeps effect data for those. *The game's save only has room for card ids up to 19999; Yu-Gi-Oh-Core keeps who owns the higher ones in your save for you, so you don't need to do anything.* |
 | `Kind:` | Every kind the game has (46 of them). **The kind decides the frame**, so an Xyz Effect is drawn as one, and which other fields apply. |
 | `Attribute:` / `Type:` | LIGHT, DARK... and Warrior, Dragon... Spells and Traps have neither, the plugin fills those in. |
 | `Level:` / `Rank:` / `Link rating:` | The label follows the kind. |
@@ -99,7 +99,7 @@ These four tabs work exactly as they do on the [Card Manager](WolfX-‐-Card-Man
 
 - *"ID 15300 is used by more than one card."*
 - *"Password 12345678 is used by more than one card: ..."*
-- *"... : the ID must be between 15300 and 19999."*
+- *"... : the ID must be between 15300 and 65534."*
 - *"ID 15301: the name is empty."*
 - *"... : ATK and DEF must be multiples of 10."*
 - *"... : a password has at most 8 digits."*

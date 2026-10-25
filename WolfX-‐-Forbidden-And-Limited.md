@@ -40,7 +40,7 @@ How many cards are on each list right now: `Forbidden:`, `Limited:` and `Semi Li
 
 | Button | What it does |
 |---|---|
-| `Save as...` | Saves the list you're looking at to `Yu-Gi-Oh-Ex\banlists\<name>.json`. The **Yu-Gi-Oh-MP** plugin offers every list in that folder as a "Ban list" choice when you host a lobby. |
+| `Save as...` | Saves the list you're looking at to `Yu-Gi-Oh-Ex\banlists\<name>.json`. The **Yu-Gi-Oh-MP** plugin lists it in its ban list picker when you host a casual match (`Create Match -> More Options -> Ban list`), next to the 82 TCG and 88 OCG lists it ships with. |
 | `Open...` | Opens one of those lists. *Pressing `Save` afterwards writes it as the game's own list.* |
 
 ### The Tabs
@@ -60,5 +60,6 @@ How many cards are on each list right now: `Forbidden:`, `Limited:` and `Semi Li
 ## Things To Know
 
 - The game's list (`Save`) is what plays everywhere in single player. It ships in your patch archive, so `Export as mod...` includes it.
-- An MP ban list JSON looks like `{ "name": "...", "forbidden": [ids], "limited": [ids], "semiLimited": [ids] }`, with Konami ids.
+- An MP ban list JSON looks like `{ "name": "...", "forbidden": [ids], "limited": [ids], "semiLimited": [ids] }`, with Konami ids. The lists that ship with Yu-Gi-Oh-MP also have `date`, `era`, `category` (TCG / OCG) and `allowed` (the card pool of the time; anything else is Forbidden), which the picker filters by. A list without them still works, it just shows up under every filter's "all".
+- Want one of those real lists in **single player**? The **Ban Lists** mod has every one of them as a small mod (`PD Limits\TCG` / `PD Limits\OCG`). Copy the one you want into the game's `Mods` folder and switch it on in the [Mod Manager](Mod-Manager).
 - The `Tools -> Language` menu picks the language this page's card names are shown in.

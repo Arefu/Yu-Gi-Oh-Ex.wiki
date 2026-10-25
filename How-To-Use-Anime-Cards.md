@@ -4,34 +4,14 @@ You might be like me and have fond memories of the Yu-Gi-Oh anime, and as a resu
 This is possible using these tools, first off ensure you have the [latest Canary release](https://github.com/Arefu/Yu-Gi-Oh-Ex/archive/refs/heads/main.zip), I don't often do version control so patches may take a few weeks to end up as a tagged release. Extract this ZIP to anywhere you would like to run the game from. If you do not own the game on Steam, or have moved it out of the normal install location without getting Steam to do so; be sure to check out the home page for what [Launcher does](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki) to find where the game is installed.
 
 <img width="679" height="631" alt="image" src="https://github.com/user-attachments/assets/829a5d0c-0276-443c-9f20-b428f79df4c3" />
-Navigate into `Binaries\Release` for simplicity, we will also remove the other all other non-essential plug-ins to this guide. Go into the Plugins folder, and remove the `YGO-Ex` folder, you should also remove `Yu-Gi-Oh-Effects.dll`, `Yu-Gi-Oh-GUI.dll`, `Yu-Gi-Oh-MoreCards.dll`, `Yu-Gi-Oh-PatchMeOut.dll`, and finally `Yu-Gi-Oh-Tracer.dll` - all of these plugins serve a purpose not relevant to us. 
-<img width="658" height="146" alt="image" src="https://github.com/user-attachments/assets/a1b81899-8f9d-4162-b5e1-1466b2ac0a96" />
+Navigate into `Binaries\Release`. You don't need to remove any plugins any more, just make sure `Yu-Gi-Oh-AnimeCards` is switched on (in game under Help & Options > Plugins, or in WolfX's Config Editor).
 
-You should be left with those three files. Navigate to the root of the ZIP again, and go into the `Mods` folder and go into `Anime Frames` and copy the YGO_2020 folder, paste it into your game's installation directory like so
-<img width="729" height="630" alt="image" src="https://github.com/user-attachments/assets/3e258343-f310-4f5a-88c5-f62c586b190a" />
+Now install the mod: copy the `Anime Frames` folder from the ZIP's `Mods` folder into your game's `Mods` folder (so you have `<game>\Mods\Anime Frames\mod.json`), then open `Binaries\Release\Tools\ModManager.exe` and tick **Anime Frames** on. Mods are off until you switch them on.
 
 
-Create/Open a file called "Config.ini" in this directory, and put the following content:
+You **don't** need to touch your `Config.ini`. The mod brings its own settings (its `Config.ini`, which moves the ATK/DEF text and the art to fit the frames), and Yu-Gi-Oh-Core uses them instead of yours while the mod is on. Switch the mod off and your own settings come back.
 
-```
-[Yu-Gi-Oh-BetterLoad]
-LooseLoading=1
-Folder=YGO_2020
-```
-```
-[Yu-Gi-Oh-AnimeCards]
-CustomAtkX=135.0
-CustomAtkY=507.0
-CustomDefX=250.0
-CustomDefY=500.0
-AtkTextScale=2.5
-DefTextScale=2.5
-CardArtScale=1.3
-CardArtOffsetX=0.0
-CardArtOffsetY=-50.0
-```
-
-If you already have these sections, remove them, and put this in. You can read more in [Archiveless Loading](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Archiveless-Loading) for what BetterLoad is doing, and [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation) for any other config flags you might find useful.
+If you want to tweak where things sit, edit `Mods\Anime Frames\Config.ini`, or in WolfX use `File -> Edit a mod`, pick Anime Frames, then `Tools -> Config Editor`. The [Feature Glossary](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/GLOSSARY.md#mod-settings-configini) has the details, and [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation) has other config flags you might find useful.
 
 
 Now return to the extracted ZIP again, and go back into `Binaries\Release` and open Yu-Gi-Oh_Loader. This will open a command window with various logs that is happening in the game. You will see warnings about missing files, this is an expected warning as we are only overriding the card frame cards and the rest are falling back to be loaded from the game's default DAT file.

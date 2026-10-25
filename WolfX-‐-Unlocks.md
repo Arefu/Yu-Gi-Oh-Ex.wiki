@@ -1,4 +1,4 @@
-Cards every profile owns: the player has at least this many copies, from the start and in every save. It works for the game's own cards (3900 - 14968) and your custom cards (15300 - 19999).
+Cards every profile owns: the player has at least this many copies, from the start and in every save. It works for the game's own cards (3900 - 14968) and your custom cards (15300 - 65534).
 
 This page is **additional content**: `Yu-Gi-Oh-Ex\unlocks.json`, applied by **Yu-Gi-Oh-MoreCards**.
 
@@ -35,6 +35,6 @@ The grid lists `Card id`, `Card` (its name) and **`Owned at least (0 - 3)`**.
 
 ## Things To Know
 
-- `Save` refuses a card listed twice, an id outside 3900 - 19999, or copies outside 0 - 3, and lists them all.
+- `Save` refuses a card listed twice, an id outside 1 - 65534, or copies outside 0 - 3, and lists them all.
 - **Test with a spare save slot.** Editing what a profile owns is the kind of thing you want to try somewhere safe first.
 - For one custom card you can also use `Owned from the start:` on [New Cards](WolfX-‐-New-Cards).

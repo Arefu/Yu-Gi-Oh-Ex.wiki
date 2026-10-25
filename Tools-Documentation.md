@@ -10,22 +10,23 @@ You you should have the `Config.ini` file where the game is installed. E.G. `C:\
 
 The Plugin is the name of the section for the INI file, E.G. Yu-Gi-Oh-GUI is [Yu-Gi-Oh-GUI].
 
+This table only has the older, noteworthy ones. WolfX's Config Editor (`Tools -> Config Editor`) has every setting of every plugin with a description, and the [Feature Glossary](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/GLOSSARY.md) says what each plugin does. A mod can also bring its own `Config.ini`, so you don't edit yours for it.
+
 | Name | Values | Description | _Plugin_
 |---|---|---|---|
-|PluginsPath| String | This should be where the WolfX tools are being executed from, Yu-Gi-Oh_Launcher _should_ set this **IT IS MANDATORY** | Yu-Gi-Oh-GUI |
+|PluginsPath| String | This should be where the WolfX tools are being executed from, Yu-Gi-Oh_Launcher _should_ set this **IT IS MANDATORY** | Yu-Gi-Oh-Core |
 |Speed | INT | Desired Speed Hacks default Speed | Yu-Gi-Oh-SpeedHacks |
 |NoAnimations | INT | Disable Duel Phase Animations | Yu-Gi-Oh-SpeedHacks |
 |NoMovies| INT | Disable Movie Animations | Yu-Gi-Oh-SpeedHacks |
-|FreeStore| BOOL | Disables Charging for Card Shop | Yu-Gi-Oh-PatchMeOut |
-|NoBan| BOOL | Disables PDLimits | Yu-Gi-Oh-PatchMeOut |
-|AutoPause| BOOL | Stops the game pausing on loss of focus | Yu-Gi-Oh-PatchMeOut |
-|UseJP| BOOL | Forces the JP Logo on title screen (does not set font) disabled by default. | Yu-Gi-Oh-PatchMeOut |
+|PauseInBackground| BOOL | Pause the game when its window loses focus (off by default = it keeps running). Was AutoPause in PatchMeOut | Yu-Gi-Oh-Core |
+|JapaneseVersion| BOOL | Acts as the Japanese release (the JP logo and Japanese-only text layouts). Was UseJP in PatchMeOut | Yu-Gi-Oh-Core |
+|ModConfig| BOOL | On by default: switched-on mods can set plugin settings from their own Config.ini, so you don't edit yours. 0 = only your Config.ini is read | Yu-Gi-Oh-Core |
 | NoJanken | BOOL | Disables the Rock, Paper, Scissor, mini-game to decide who starts a duel | Yu-Gi-Oh-PatchMeOut |
 | StartingLP | INT | Determines the starting LP of each player in a SP Duel. | Yu-Gi-Oh-PatchMeOut |
-|Archive| STRING | Tells the game which Archive to use, E.G. YGO_2020, or say, if you wanted to have [Requiem](https://www.nexusmods.com/yugiohlegacyoftheduelistlinkevolution/mods/2) installed alongside the vanilla game, or another visual overhaul you can change this to match what you call the TOC/DAT files.| Yu-Gi-Oh-BetterLoad |
-| AllowMultiInstance | BOOL | Removes the Mutex Call in WinMain, you can have as many instances open as you like. | Yu-Gi-Oh-BetterLoad |
-| LooseLoading| BOOL | Lets you run the game from a folder not the DAT | Yu-Gi-Oh-BetterLoad |
-| Folder| STRING | The name of the folder you want to run from | Yu-Gi-Oh-BetterLoad |
+|Archive| STRING | Tells the game which Archive to use, E.G. YGO_2020, or say, if you wanted to have [Requiem](https://www.nexusmods.com/yugiohlegacyoftheduelistlinkevolution/mods/2) installed alongside the vanilla game, or another visual overhaul you can change this to match what you call the TOC/DAT files.| Yu-Gi-Oh-Core |
+| AllowMultiInstance | BOOL | Removes the Mutex Call in WinMain, you can have as many instances open as you like. | Yu-Gi-Oh-Core |
+| LooseLoading| BOOL | Lets you run the game from a folder not the DAT | Yu-Gi-Oh-Core |
+| FolderName| STRING | The name of the folder you want to run from (was `Folder` in the old BetterLoad plugin) | Yu-Gi-Oh-Core |
 | LoadOrder | String | Determines which order to inject DLLs^ | Yu-Gi-Oh-Loader |
 
 
