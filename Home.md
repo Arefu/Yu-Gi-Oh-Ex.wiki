@@ -8,6 +8,8 @@ If you don’t own the game through proper means (e.g., [Steam](https://store.st
 
 For the `InstallLocation` key and set it to wherever your game is installed. This is required if you want the launcher to run the game without needing to manually specify a path. **You must do this** if you don't own a legit copy. Once that’s done, the game’s your oyster. Check out the sidebar for all the important info.
 
+Everything in Yu-Gi-Oh-Ex is optional, and [How To: Optional Features](How-To-‐-Optional-Features) says how to turn each thing on or off, as a player or from a mod.
+
 A great place to start is [Opening The Game In WolfX](WolfX-‐-Opening-The-Game), which explains where your changes go, and then the guide for whichever page you want:
 
 - **Cards:** [Card Manager](WolfX-‐-Card-Manager) · [New Cards](WolfX-‐-New-Cards) · [Effects](WolfX-‐-Effects) · [Effect Library](WolfX-‐-Effect-Library) · [Card Genres](WolfX-‐-Card-Genres) · [Related Cards](WolfX-‐-Related-Cards) · [Card Links](WolfX-‐-Card-Links) · [Card Ids](WolfX-‐-Card-Ids) · [Name Sort](WolfX-‐-Name-Sort) · [Forbidden & Limited](WolfX-‐-Forbidden-And-Limited)

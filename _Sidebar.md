@@ -1,6 +1,7 @@
 **Start Here**
 - [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
 - [Opening The Game In WolfX](WolfX-‐-Opening-The-Game)
+- [How To: Optional Features](How-To-‐-Optional-Features) (turning everything on and off, for players and mods)
 - **Mods:** [Making A Mod](WolfX-‐-Making-A-Mod) · [Mod Manager](Mod-Manager)
 - [Content Structure](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content)
 
