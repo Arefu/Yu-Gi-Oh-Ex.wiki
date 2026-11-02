@@ -29,7 +29,7 @@ struct YGO::Effects::CardsThatRequireFourPlusMonstersToFusionSummon
 ```
 
 
-If you're unsure what a Requirement means, check out the [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes) Page, or the [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards) Page.
+If you're unsure what a Requirement means, check out the [material codes](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/docs/EffectSystem.md#36-fusion-materials-generic-codes-combined-materials-recipes-from-card-text-2026-10-02), or the [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/Dependencies/Yu-Gi-Oh-Ex/Cards.h) list.
 
 E.G. 1 Is a [Dragon](https://yugipedia.com/wiki/Dragon) Monster.
 | Address |  Summons | Requirement #1 | Requirement #2 | Requirement #3 | Requirement #4 | Requirement #5 |

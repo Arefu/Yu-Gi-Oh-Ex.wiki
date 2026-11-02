@@ -16,7 +16,7 @@ Most of these are either taken from the Cheat Table that is a part of this repos
 | `0x140C8D1C9` | g_bEngineRules | 1 = 2020 / 0 = 2019 Engine Rules |
 | `0x140C8D370` | g_iStartLifePoints | Determines the solo starting life points |
 | `0x140C8D1EA` | g_bIsTutorialDuel | 1 = Yes / 0 = No will determine if duel is a tutorial |
-| `0x1429275D8` | g_YGOInstance | [Global YGOInstance struct](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/YGOInstance-Structure)|
+| `0x1429275D8` | g_YGOInstance | Global YGOInstance struct |
 | `0x14332A391` |  g_IsRunning | Is the game currently 'running' |
 | `0x140C8D364` | YGO::DuelSetup::_DuelTimerIncrement | The "step" for the timer setup function, if >0 the timer is enabled. |
 | `0x140C8D368` | YGO::Duel::g_DuelTimeLimt | The time limit value (milliseconds)

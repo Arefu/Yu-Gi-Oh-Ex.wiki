@@ -1,6 +1,6 @@
 Starting at `0x140ACCAD0` until `0x140ACD4C8` there is a list of 320 Cards that require more then 3 Monsters to Summon, they are not all targeting direct cards, some use Attributes and types. There are two interpretations of the struct that you can use to represent them depending on which one you're wishing to use.
 
-Check [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards) for what means what.
+Check [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/Dependencies/Yu-Gi-Oh-Ex/Cards.h) for what means what.
 
 Needs Specific Cards:
 ```cpp

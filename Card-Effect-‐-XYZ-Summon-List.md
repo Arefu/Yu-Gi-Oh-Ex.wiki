@@ -9,7 +9,7 @@ struct YGO::Cards::XYZSummonRequirements
 };
 ```
 
-For the Required Type my assumed structure is [YGO::Cards::CardEffectRestrictions](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-YGO::Cards::CardEffectRestrictions).  
+For the Required Type, the values are the same [material codes](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/docs/EffectSystem.md#36-fusion-materials-generic-codes-combined-materials-recipes-from-card-text-2026-10-02) Fusion uses.  
 
 | *Address* | Card Name | Required Type | Number Required |
 | ------------- | ------------- | ------------- | ------------- |

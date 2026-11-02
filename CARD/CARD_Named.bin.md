@@ -1,4 +1,4 @@
-CARD_Named.bin contains all Archetype information in the game, it has a list of 419 ARchetypes specifically. It appears the first entryi n this list however is reserved for the internal Konami ID `0000`, the rest starrt from `Toon` as `0x1`.
+CARD_Named.bin contains all Archetype information in the game, it has a list of 419 Archetypes specifically. It appears the first entry in this list however is reserved for the internal Konami ID `0000`, the rest start from `Toon` as `0x1`.
 
 ***
 

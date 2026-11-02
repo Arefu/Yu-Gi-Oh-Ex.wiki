@@ -14,7 +14,7 @@ These DLLs are also loaded and thus executed before any of the game has loaded, 
 
 ## Yu-Gi-Oh-GUI Plugins
 
-These plugins can be as complex as you want them to be. Yu-Gi-Oh-GUi is shipped alongside the Yu-Gi-Oh_Loader and exposes multiple things to allow programs to not only draw their own Dear Im-Gui window, but also setup their own Detours.
+These plugins can be as complex as you want them to be. Yu-Gi-Oh-GUI is shipped alongside the Yu-Gi-Oh_Loader and exposes multiple things to allow programs to not only draw their own Dear Im-Gui window, but also setup their own Detours.
 
 There are **_3 Functions_** you MUST export in order for the DLL to be successfully loaded by Yu-Gi-Oh-GUI. They should be put in the `Plugins\YGO-Ex` Folder. They will NOT operated as expected if you leave them in the Plugins folder.
 

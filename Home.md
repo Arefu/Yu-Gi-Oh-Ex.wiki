@@ -24,4 +24,4 @@ The older [WolfX - Tool Guide](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-T
 
 Get familiar with how the game stores its content — the [File Structure for Content](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content) page covers that. Also, keep an eye on any sidebar links that seem relevant to what you're trying to do.
 
-If you get stuck, either open an issue on the GitHub or check out the Requiem Discord.
+If you get stuck, either open an issue on the GitHub or check out [Arefu's Den](https://discord.gg/rr3zDhWRkZ) on Discord.

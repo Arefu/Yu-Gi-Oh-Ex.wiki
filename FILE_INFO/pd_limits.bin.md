@@ -25,4 +25,4 @@ There are three categories in the file.
 Each start with the number of cards in that category, so when you're parsing the file, you should only read the amount that is returned by this read to not include over top of other ban lists.
 
 
-The file is encoded using Big Endian, and should be converted to Little when parsing data, and all Card IDs are Yu-Gi-Oh's, Not the game's [INTL](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh-Card-IDs-to-Internal-IDs) one.
+The file is encoded using Big Endian, and should be converted to Little when parsing data, and all Card IDs are Yu-Gi-Oh's, Not the game's [INTL](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/docs/Card%20Lists/Game%20Cards.csv) one.

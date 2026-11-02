@@ -19,13 +19,15 @@
 - [How to Use WolfX](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/WolfX-Tool-Guide) · [Tools Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Tools-Documentation)
 - [Archiveless Loading](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Archiveless-Loading)
 - [YGO_Loader vs YGO-GUI Plugins](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Yu%E2%80%90Gi%E2%80%90Oh%E2%80%90GUI-Plugins-vs-Yu%E2%80%90Gi%E2%80%90Oh_Loader-Plugins-%E2%80%90-What-Do-They-Do)
+- [How To Use Anime Cards](How-To-Use-Anime-Cards)
 
 **Reverse Engineering**
-- [Function Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Function-Documentation) · [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
+- [Functions](Functions) · [Address Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Address-Documentation)
 - [Duel State Documentation](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Player's-Duel-State-Structure-Documentation)
 - [Card Effects](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Card-Effects-%E2%80%90-Overview)
-- **Game Types:** [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Custom-Data-Types-%E2%80%90-Cards) · [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Types-&-Attributes)
+- [Decks Used In Game](Decks-Used-In‐Game)
+- **Game Types:** [Cards](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/Dependencies/Yu-Gi-Oh-Ex/Cards.h) · [Types & Attributes](https://github.com/Arefu/Yu-Gi-Oh-Ex/blob/main/File%20Type%20Libraries/CARD_Props/CARD_Props.cs#L13)
 
 **File Formats**
 - [DAT / TOC](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DAT---TOC-Documentation) · [ZIB](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/ZIB-Files) · [DFYMOO](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/DFYMOO-Files) · [AnimList](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Animlist-Files) · [BND](<https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/BND-Files-(UI-Strings)>) · [PDLimits](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/pd_limits.bin)
-- **Card Props:** [CARD_Prop](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Prop.bin) · [CARD_Same](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Same.bin) · [CARD_Indx](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Indx.bin) · [CARD_Pass](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Pass.bin) · [CARD_Kana](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Kana.bin) · [CARD_PackID](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_PackID.bin)
+- **Card Props:** [CARD_Prop](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Prop.bin) · [CARD_Same](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Same.bin) · [CARD_Indx](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Indx.bin) · [CARD_Pass](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Pass.bin) · [CARD_Kana](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Kana.bin) · [CARD_PackID](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_PackID.bin) · [CARD_Named](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/CARD_Named.bin)
