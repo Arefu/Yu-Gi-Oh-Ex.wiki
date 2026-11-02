@@ -3,14 +3,14 @@ Genres are the little effect categories the game tags cards with: "Recover LP", 
 This page edits both kinds of content:
 
 - **Standard:** every card the game has goes into `bin\CARD_Genre.bin` (in the patch).
-- **Additional:** a custom card's genres go into its own entry in `cards.json`. Anything else the game has no place for goes into `Yu-Gi-Oh-Ex\genres.json`. Both need **Yu-Gi-Oh-MoreCards**.
+- **Additional:** a custom card's genres go into its own entry in `cards.json`. Anything else the game has no place for goes into `Yu-Gi-Oh-Ex\genres.json`. Both need **Yu-Gi-Oh-Cards**.
 
 ---
 
 You'll Need
 
 - **WolfX**, with the game open
-- **Yu-Gi-Oh-MoreCards**, for custom cards' genres
+- **Yu-Gi-Oh-Cards**, for custom cards' genres
 
 ---
 

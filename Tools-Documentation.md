@@ -52,6 +52,6 @@ void SetupLogger()
 }
 ```
 
-You can then call `WriteLog` with the Message you want, the Module it's coming from, E.G. `Yu-Gi-Oh-MoreCards`, and then the Message Level, valid values are 0 for Info (Light Blue), 1 for Warn (Light Yellow), and 2 for Error (Light red).
+You can then call `WriteLog` with the Message you want, the Module it's coming from, E.G. `Yu-Gi-Oh-Cards`, and then the Message Level, valid values are 0 for Info (Light Blue), 1 for Warn (Light Yellow), and 2 for Error (Light red).
 
 

@@ -5,14 +5,14 @@ There are two kinds of card you can give effects to:
 - **New cards** (your custom cards) — the effect is saved with the card in `Yu-Gi-Oh-Ex\cards.json`.
 - **Game cards** — you can **override** a game card's own effect with your own. That's saved in `Yu-Gi-Oh-Ex\effects.json`.
 
-Both need **Yu-Gi-Oh-Effects** (and custom cards also need **Yu-Gi-Oh-MoreCards**).
+Both need **Yu-Gi-Oh-Effects** (and custom cards also need **Yu-Gi-Oh-Cards**).
 
 ---
 
 You'll Need
 
 - **WolfX**, with the game open
-- **Yu-Gi-Oh-Effects** and **Yu-Gi-Oh-MoreCards** turned on
+- **Yu-Gi-Oh-Effects** and **Yu-Gi-Oh-Cards** turned on
 - Some custom cards made on [New cards](WolfX-‐-New-Cards), or a game card you want to change
 - *For the Blocks tab:* the **Edge WebView2 Runtime**. Windows 10 and 11 already have it. If the Blocks tab shows a "needs WebView2" note, install it from Microsoft.
 

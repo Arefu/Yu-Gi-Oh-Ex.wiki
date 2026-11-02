@@ -2,7 +2,7 @@ This is an advanced page. It edits `bin\CARD_IntID.bin`, the table that maps eve
 
 Most people only need it for one thing: `Copy next free id`, when you want an id for a new card. Or to un-delete a card you deleted on the [Card Manager](WolfX-‐-Card-Manager).
 
-**Custom cards never go in this table.** Yu-Gi-Oh-MoreCards gives them their own slots. This page only *lists* them, from `cards.json`.
+**Custom cards never go in this table.** Yu-Gi-Oh-Cards gives them their own slots. This page only *lists* them, from `cards.json`.
 
 ---
 

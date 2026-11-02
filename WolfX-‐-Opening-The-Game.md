@@ -22,7 +22,7 @@ Everything in WolfX saves by one rule, and every page tells you which one it use
 | **Standard** | A change to something the game already has: Blue-Eyes' ATK, a deck's cards, a menu string | Back into the game's own file, in the game's own format, inside WolfX's **patch archive** | Only Yu-Gi-Oh-Core, which is always on |
 | **Additional** | Something the game's files can't hold: a new card id, a 241st character, a brand new pack | JSON files in the **`Yu-Gi-Oh-Ex`** folder | Yes, the page header names it |
 
-For example, changing Blue-Eyes' ATK on the [Card Manager](WolfX-‐-Card-Manager) is standard, and works with nothing but Core. Making a brand new card on [New cards](WolfX-‐-New-Cards) is additional, and needs **Yu-Gi-Oh-MoreCards**.
+For example, changing Blue-Eyes' ATK on the [Card Manager](WolfX-‐-Card-Manager) is standard, and works with nothing but Core. Making a brand new card on [New cards](WolfX-‐-New-Cards) is additional, and needs **Yu-Gi-Oh-Cards**.
 
 ## Step 1: Opening The Game
 

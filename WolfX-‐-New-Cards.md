@@ -1,13 +1,13 @@
 This is where you make your own cards: brand new cards with their own ids, art, text and effects, that the game never shipped with.
 
-This page is **additional content**. Your cards are saved in `Yu-Gi-Oh-Ex\cards.json`, with their art copied next to it, and **Yu-Gi-Oh-MoreCards** adds them to the game when it starts. Nothing in the game's own files is changed. If you haven't read [Opening The Game In WolfX](WolfX-‐-Opening-The-Game) yet, please do: it explains the difference between standard and additional content.
+This page is **additional content**. Your cards are saved in `Yu-Gi-Oh-Ex\cards.json`, with their art copied next to it, and **Yu-Gi-Oh-Cards** adds them to the game when it starts. Nothing in the game's own files is changed. If you haven't read [Opening The Game In WolfX](WolfX-‐-Opening-The-Game) yet, please do: it explains the difference between standard and additional content.
 
 ---
 
 You'll Need
 
 - **WolfX**, with the game open
-- **Yu-Gi-Oh-MoreCards** turned on (the [Config Editor](WolfX-‐-Opening-The-Game#the-config-editor) or the in-game Plugins menu)
+- **Yu-Gi-Oh-Cards** turned on (the [Config Editor](WolfX-‐-Opening-The-Game#the-config-editor) or the in-game Plugins menu)
 - **Yu-Gi-Oh-Effects** too, if your card does anything (see [Effects](WolfX-‐-Effects))
 - An image editing program, for the art (Photoshop, GIMP, Paint.NET...)
 
@@ -65,7 +65,7 @@ Drawn exactly the way a game card is drawn, frame, stars, icons and all. Under i
 |---|---|
 | `Language:` | English is the card's own name and text. Another language left empty shows the English one, so you only need to fill in the ones you translate. |
 | Name / text | The card's name and its card text. |
-| `Sort as:` | The name the deck editor sorts it under (empty = its name). Yu-Gi-Oh-MoreCards places it among the game's cards by this. |
+| `Sort as:` | The name the deck editor sorts it under (empty = its name). Yu-Gi-Oh-Cards places it among the game's cards by this. |
 | `Index letters:` + `From name` | The first 3 letters of the name (Japanese: of its reading, in hiragana). Empty = worked out from the name. Only the Japanese build reads them. |
 
 ## Art

@@ -2,6 +2,7 @@
 - [Home](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki)
 - [Opening The Game In WolfX](WolfX-‐-Opening-The-Game)
 - [How To: Optional Features](How-To-‐-Optional-Features) (turning everything on and off, for players and mods)
+- [Updating To 1.6.1](Updating-To-1.6.1) (More Cards is now Cards, and the left over plugins box)
 - **Mods:** [Making A Mod](WolfX-‐-Making-A-Mod) · [Mod Manager](Mod-Manager)
 - [Content Structure](https://github.com/Arefu/Yu-Gi-Oh-Ex/wiki/Game's-File-Strucutre-for-Content)
 

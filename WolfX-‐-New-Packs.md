@@ -10,7 +10,7 @@ You'll Need
 
 - **WolfX**, with the game open (**and the game closed** if your pack goes in one of the game's rows)
 - **Yu-Gi-Oh-Core** (always on)
-- **Yu-Gi-Oh-MoreCards**, if your pack has custom cards
+- **Yu-Gi-Oh-Cards**, if your pack has custom cards
 
 ---
 

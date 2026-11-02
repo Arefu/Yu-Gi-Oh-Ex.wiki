@@ -52,7 +52,7 @@ This is the one I get asked about, so here it is end to end.
 
 **What it does:** in the Card Shop, when you can afford more than one of a pack, the buy box gets a count: `«  ‹  3 packs  ›  »`. Click the single arrows (or Left / Right) for one more or less, the double arrows (or Up / Down) for ten. Hold an arrow to keep going. It wraps round at both ends. **Yes** opens them all at once: one wrapper, one flip of eight cards (no extra wait before the rare any more), then a grid with every card you pulled listed **once**, new cards first, then rares, then the ones you got most of. The grid has a page bar under it, the mouse wheel scrolls it, and everything wraps.
 
-It's part of **Core**, so it's on out of the box, up to **999** packs a purchase.
+It's part of **Cards** (`Yu-Gi-Oh-Cards`), so it's on whenever that plugin is, up to **999** packs a purchase.
 
 ### As A Player
 
@@ -88,7 +88,7 @@ MaxPacksPerPurchase=10
 
 ![Config Editor while editing a mod](.RES/WolfX_ConfigEditor_Mod.png)
 
-You don't need `"requires"` for this one: Core is always there.
+The setting stays under `[Yu-Gi-Oh-Core]`, but the feature needs Cards on, so add `"requires": ["Yu-Gi-Oh-Cards"]` if your mod counts on it.
 
 ---
 
@@ -102,7 +102,6 @@ Each table is: the feature, what it does, how **you** switch it, and how a **mod
 |---|---|---|---|
 | **Your own save** | Plays on `savegame-ex.dat` in the game folder, never your Steam save | Always on (`GameSaveName` renames the file) | Can't |
 | **Save slots** | A save-select screen after the title, up to 99 saves with names and pictures | `SaveSlot=0` shows the screen, `SaveSlot=1`-`99` always loads that slot and skips it | Can't (it's your save). A mod that needs a fresh save says `"newSave"` in `mod.json` |
-| **Buying many packs** | See the [worked example](#worked-example-buying-many-booster-packs) | `MaxPacksPerPurchase` (`1` = off) | Its `Config.ini` |
 | **New and changed booster packs** | Cards added to the game's packs, brand new packs, new shop rows | Content: `packs.json` (WolfX `Shop -> Packs / New packs`) | Content: its own `packs.json` |
 | **Deck size limits** | Fewest / most Main Deck cards, most Extra and Side Deck cards | `MinMainDeck`, `MaxMainDeck`, `MaxExtraDeck`, `MaxSideDeck` | Its `Config.ini` (e.g. Speed Duel: `20` / `30` / `5`) |
 | **Speed / Rush Duels** | The duel engine's own Speed and Rush rules (offline duels) | `DuelFormat=master` / `speed` / `rush` | Its `Config.ini` |
@@ -124,15 +123,16 @@ Each table is: the feature, what it does, how **you** switch it, and how a **mod
 | **Pages** | Brand new screens made of the game's own widgets (the Card Store is one) | Content: `pages\` (WolfX `Pages` / `Page scripts`) | Content: its own `pages\` |
 | **Plugins list** | `Help & Options -> Plugins` | Always there; `PluginsPerPage` (3-5) | Its `Config.ini` |
 
-### More Cards (`Yu-Gi-Oh-MoreCards`)
+### Cards (`Yu-Gi-Oh-Cards`)
 
 | Feature | What it does | You | A mod |
 |---|---|---|---|
-| **New cards, changed game cards** | Custom cards with art, text, archetypes; tweaks to Konami's cards | Plugin on + content: `cards.json` (WolfX `New cards`, `Card Manager`) | `"requires": ["Yu-Gi-Oh-MoreCards"]` + its `cards.json` |
+| **New cards, changed game cards** | Custom cards with art, text, archetypes; tweaks to Konami's cards | Plugin on + content: `cards.json` (WolfX `New cards`, `Card Manager`) | `"requires": ["Yu-Gi-Oh-Cards"]` + its `cards.json` |
 | **Card pool** | Only the listed cards exist | Content: `cardpool.json` | Its `cardpool.json` |
 | **Unlocks, starter decks** | Own cards from the start, random starters | Content: `unlocks.json` (WolfX `Unlocks`) | Its `unlocks.json` |
 | **Genres, related cards, text tables** | Card details page, deck editor panel, game text | Content: `genres.json`, `relatedcards.json`, `text.json` | Its own files |
-| **Keep cards from a switched-off mod** | Saved copies of a mod's cards survive switching it off | `PreserveUnavailableCards=1` | Its `Config.ini` |
+| **Buying many packs** | See the [worked example](#worked-example-buying-many-booster-packs) | `MaxPacksPerPurchase` (`1` = off) | Its `Config.ini` |
+| **Keep cards from a switched-off mod** | Saved copies of a mod's cards survive switching it off | `PreserveUnavailableCards=1` under `[Yu-Gi-Oh-MoreCards]` (the old name, on purpose) | Its `Config.ini` |
 
 ### Effects (`Yu-Gi-Oh-Effects`)
 

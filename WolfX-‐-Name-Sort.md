@@ -1,6 +1,6 @@
 When you sort by name in the game's deck editor, the order doesn't come from the names. It comes from two files per language, `bin\CARD_Sort_<lang>.bin` and `bin\CARD_Sort2_<lang>.bin`. So **if you rename cards, the order goes out of date**, and this page fixes it.
 
-**Custom cards don't go in these files.** Yu-Gi-Oh-MoreCards places them among the game's cards from their `cards.json` names (or their `Sort as:` name on [New cards](WolfX-‐-New-Cards)).
+**Custom cards don't go in these files.** Yu-Gi-Oh-Cards places them among the game's cards from their `cards.json` names (or their `Sort as:` name on [New cards](WolfX-‐-New-Cards)).
 
 ---
 

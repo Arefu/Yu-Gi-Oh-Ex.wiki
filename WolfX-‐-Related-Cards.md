@@ -8,14 +8,14 @@ It's built from two things:
 Where it's saved:
 
 - **Standard:** the game's tags and the game's cards' lists go into `bin\tagdata.bin` and `bin\taginfo_<lang>.bin`.
-- **Additional:** a custom card's related cards go into its `cards.json` entry; new tags, and related cards that are custom or use a new tag, go into `Yu-Gi-Oh-Ex\relatedcards.json`. Both need **Yu-Gi-Oh-MoreCards**.
+- **Additional:** a custom card's related cards go into its `cards.json` entry; new tags, and related cards that are custom or use a new tag, go into `Yu-Gi-Oh-Ex\relatedcards.json`. Both need **Yu-Gi-Oh-Cards**.
 
 ---
 
 You'll Need
 
 - **WolfX**, with the game open
-- **Yu-Gi-Oh-MoreCards**, for anything custom
+- **Yu-Gi-Oh-Cards**, for anything custom
 
 ---
 

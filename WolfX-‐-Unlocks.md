@@ -1,13 +1,13 @@
 Cards every profile owns: the player has at least this many copies, from the start and in every save. It works for the game's own cards (3900 - 14968) and your custom cards (15300 - 65534).
 
-This page is **additional content**: `Yu-Gi-Oh-Ex\unlocks.json`, applied by **Yu-Gi-Oh-MoreCards**.
+This page is **additional content**: `Yu-Gi-Oh-Ex\unlocks.json`, applied by **Yu-Gi-Oh-Cards**.
 
 ---
 
 You'll Need
 
 - **WolfX**, with the game open
-- **Yu-Gi-Oh-MoreCards**
+- **Yu-Gi-Oh-Cards**
 - *Ideally* a spare save slot to test with (see [Save Editor](WolfX-‐-Save-Editor))
 
 ---
